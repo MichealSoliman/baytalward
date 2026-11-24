@@ -42,7 +42,8 @@
     <!-- CSS & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/dist/output.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -273,12 +274,15 @@
             <div class="container mx-auto flex justify-between items-center">
                 <div class="flex items-center gap-4">
                     <span><i class="fas fa-map-marker-alt ml-1"></i> جدة، المملكة العربية السعودية</span>
-                    <span class="hidden sm:inline"><i class="fas fa-clock ml-1"></i> السبت - الخميس: 8:00 ص - 9:00 م</span>
+                    <span class="hidden sm:inline"><i class="fas fa-clock ml-1"></i> السبت - الخميس: 8:00 ص - 9:00
+                        م</span>
                 </div>
                 <div class="flex items-center gap-3">
-                    <a href="tel:+966568524590" class="hover:text-amber-400 transition-colors"><i class="fas fa-phone ml-1"></i> اتصل بنا</a>
+                    <a href="tel:+966568524590" class="hover:text-amber-400 transition-colors"><i
+                            class="fas fa-phone ml-1"></i> اتصل بنا</a>
                     <span>|</span>
-                    <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="hover:text-green-400 transition-colors"><i class="fab fa-whatsapp ml-1"></i> واتساب</a>
+                    <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-green-400 transition-colors"><i class="fab fa-whatsapp ml-1"></i> واتساب</a>
                 </div>
             </div>
         </div>
@@ -304,14 +308,18 @@
                         المنتجات
                         <i class="fas fa-chevron-down text-xs mr-1 text-gray-400"></i>
                     </a>
-                    <div class="dropdown-menu absolute top-full right-0 w-64 bg-white shadow-xl rounded-xl border border-gray-100 p-2 z-50">
-                        <a href="/products/insulation/" class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                    <div
+                        class="dropdown-menu absolute top-full right-0 w-64 bg-white shadow-xl rounded-xl border border-gray-100 p-2 z-50">
+                        <a href="/products/insulation/"
+                            class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                             <i class="fas fa-shield-alt ml-2 text-primary"></i> مواد العزل المائي والحراري
                         </a>
-                        <a href="/products/concrete-repair/" class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                        <a href="/products/concrete-repair/"
+                            class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                             <i class="fas fa-tools ml-2 text-amber-600"></i> مواد إصلاح وترميم الخرسانة
                         </a>
-                        <a href="/products/construction-chemicals/" class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                        <a href="/products/construction-chemicals/"
+                            class="block px-4 py-2.5 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                             <i class="fas fa-flask ml-2 text-green-600"></i> الكيماويات الإنشائية
                         </a>
                     </div>
@@ -324,13 +332,15 @@
 
             <!-- Actions CTA -->
             <div class="hidden lg:flex items-center gap-3">
-                <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2 shadow-sm transition-all hover:shadow-md">
+                <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer"
+                    class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2 shadow-sm transition-all hover:shadow-md">
                     <i class="fab fa-whatsapp"></i> طلب استشارة
                 </a>
             </div>
 
             <!-- Mobile Hamburger Button -->
-            <button id="mobileMenuBtn" aria-label="فتح القائمة الرئيسية" class="md:hidden text-gray-700 text-2xl focus:outline-none p-1">
+            <button id="mobileMenuBtn" aria-label="فتح القائمة الرئيسية"
+                class="md:hidden text-gray-700 text-2xl focus:outline-none p-1">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
@@ -338,40 +348,50 @@
 
     <!-- Mobile Drawer & Overlay -->
     <div id="menuOverlay" class="menu-overlay fixed inset-0 bg-black/50 z-50"></div>
-    <div id="mobileDrawer" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-white z-50 shadow-2xl flex flex-col justify-between p-6 overflow-y-auto">
+    <div id="mobileDrawer"
+        class="mobile-menu fixed top-0 right-0 w-80 h-full bg-white z-50 shadow-2xl flex flex-col justify-between p-6 overflow-y-auto">
         <div>
             <div class="flex justify-between items-center pb-4 border-b border-gray-100">
                 <div class="flex items-center gap-2">
                     <img src="/img/logo.webp" alt="بيت ورد" class="h-10 w-auto">
                     <span class="font-bold text-lg text-primary">بيت ورد</span>
                 </div>
-                <button id="closeMobileMenuBtn" aria-label="إغلاق القائمة" class="text-gray-500 hover:text-red-600 text-2xl p-1">
+                <button id="closeMobileMenuBtn" aria-label="إغلاق القائمة"
+                    class="text-gray-500 hover:text-red-600 text-2xl p-1">
                     <i class="fas fa-times"></i>
                 </button>
             </div>
 
             <nav class="flex flex-col gap-2 mt-6 font-semibold text-gray-700">
                 <a href="/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">الرئيسية</a>
-                <a href="/products/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">جميع المنتجات</a>
-                <a href="/products/insulation/" class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                <a href="/products/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">جميع
+                    المنتجات</a>
+                <a href="/products/insulation/"
+                    class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                     <i class="fas fa-shield-alt ml-2 text-primary"></i> مواد العزل المائي والحراري
                 </a>
-                <a href="/products/concrete-repair/" class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                <a href="/products/concrete-repair/"
+                    class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                     <i class="fas fa-tools ml-2 text-amber-600"></i> مواد إصلاح الخرسانة
                 </a>
-                <a href="/products/construction-chemicals/" class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
+                <a href="/products/construction-chemicals/"
+                    class="p-2.5 pr-6 rounded-lg text-sm hover:bg-blue-50 hover:text-primary transition-colors">
                     <i class="fas fa-flask ml-2 text-green-600"></i> الكيماويات الإنشائية
                 </a>
-                <a href="/about/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">من نحن</a>
-                <a href="/contact/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">اتصل بنا</a>
+                <a href="/about/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">من
+                    نحن</a>
+                <a href="/contact/" class="p-2.5 rounded-lg hover:bg-blue-50 hover:text-primary transition-colors">اتصل
+                    بنا</a>
             </nav>
         </div>
 
         <div class="pt-6 border-t border-gray-100 flex flex-col gap-3">
-            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-sm transition-all text-center">
+            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer"
+                class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-sm transition-all text-center">
                 <i class="fab fa-whatsapp text-lg"></i> تواصل عبر واتساب
             </a>
-            <a href="tel:+966568524590" class="w-full bg-primary hover:bg-blue-900 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-sm transition-all text-center">
+            <a href="tel:+966568524590"
+                class="w-full bg-primary hover:bg-blue-900 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-sm transition-all text-center">
                 <i class="fas fa-phone-alt"></i> اتصال فوري
             </a>
         </div>
@@ -401,13 +421,15 @@
 
                 <!-- Article Header -->
                 <div class="space-y-4">
-                    <div class="inline-flex items-center gap-2 bg-blue-100 text-primary text-xs font-bold px-3 py-1.5 rounded-full">
+                    <div
+                        class="inline-flex items-center gap-2 bg-blue-100 text-primary text-xs font-bold px-3 py-1.5 rounded-full">
                         <i class="fas fa-shield-alt"></i> هندسة العزل وحماية الخرسانة
                     </div>
                     <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-950 leading-tight">
                         ما هو الوتر ستوب؟ دليلك الشامل لشريط منع تسرب فواصل الخرسانة
                     </h1>
-                    <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-gray-500 border-t border-gray-200 pt-4">
+                    <div
+                        class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-gray-500 border-t border-gray-200 pt-4">
                         <span class="flex items-center gap-1.5 font-medium text-gray-700">
                             <i class="fas fa-user-edit text-primary"></i> بواسطة فريق بيت ورد
                         </span>
@@ -423,15 +445,23 @@
         </section>
 
         <!-- Article Body -->
-        <article class="container mx-auto px-4 max-w-4xl py-10 space-y-12 leading-relaxed text-gray-700 text-base sm:text-lg">
+        <article
+            class="container mx-auto px-4 max-w-4xl py-10 space-y-12 leading-relaxed text-gray-700 text-base sm:text-lg">
 
             <!-- المقدمة -->
             <section class="space-y-4">
                 <p>
-                    تُعد فواصل الصب الإنشائية في العناصر الخرسانية الملامسة للمياه والتربة واحدة من أكثر النقاط حساسية وضعفاً في أي مبنى. فعند صب الخرسانة على مراحل منفصلة—كما يحدث عند صب لبشة البدروم ثم جدرانه، أو قاعدة خزان المياه ثم حوائطه—تتكون نقطة التقاء تسمى "الفاصل البارد". هذه النقطة تفتقر للترابط الهيكلي المتماسك، وتصبح ممراً سهلاً للمياه الجوفية المتجمعة تحت ضغط عالٍ، مما يهدد بتسربات خطيرة وصدأ لحديد التسليح.
+                    تُعد فواصل الصب الإنشائية في العناصر الخرسانية الملامسة للمياه والتربة واحدة من أكثر النقاط حساسية
+                    وضعفاً في أي مبنى. فعند صب الخرسانة على مراحل منفصلة—كما يحدث عند صب لبشة البدروم ثم جدرانه، أو
+                    قاعدة خزان المياه ثم حوائطه—تتكون نقطة التقاء تسمى "الفاصل البارد". هذه النقطة تفتقر للترابط الهيكلي
+                    المتماسك، وتصبح ممراً سهلاً للمياه الجوفية المتجمعة تحت ضغط عالٍ، مما يهدد بتسربات خطيرة وصدأ لحديد
+                    التسليح.
                 </p>
                 <p>
-                    من هنا تبرز الأهمية القصوى لشريط منع التسرب المعروف هندسياً باسم <strong>الوتر ستوب (Waterstop)</strong>. يهدف هذا المقال التوضيحي إلى الإجابة الشاملة عن سؤال "ما هو الوتر ستوب؟"، وفهم طريقة عمله ومواقع استخدامه، والفرق بينه وبين العزل المائي التقليدي، مع استعراض أهم القواعد الهندسية اللازمة لتركيبه بشكل سليم يمنع المشكلات قبل وقوعها.
+                    من هنا تبرز الأهمية القصوى لشريط منع التسرب المعروف هندسياً باسم <strong>الوتر ستوب
+                        (Waterstop)</strong>. يهدف هذا المقال التوضيحي إلى الإجابة الشاملة عن سؤال "ما هو الوتر ستوب؟"،
+                    وفهم طريقة عمله ومواقع استخدامه، والفرق بينه وبين العزل المائي التقليدي، مع استعراض أهم القواعد
+                    الهندسية اللازمة لتركيبه بشكل سليم يمنع المشكلات قبل وقوعها.
                 </p>
 
                 <!-- الإجابة السريعة (Callout Box) -->
@@ -440,7 +470,9 @@
                         <i class="fas fa-info-circle text-xl"></i> الإجابة السريعة والموجزة:
                     </h3>
                     <p class="text-sm sm:text-base text-gray-800 leading-relaxed font-medium">
-                        الوتر ستوب هو شريط مرن مانع لنفاذ المياه، يُدمج في منتصف الكتلة الخرسانية عند فواصل الصب والتوقف بين العناصر الإنشائية المتجاورة. يعمل كحاجز ميكانيكي مستمر يقطع أي مسار لتسرب المياه عبر الفاصل تحت الضغط الهيدروستاتيكي، لحماية البدرومات والخزانات والمنشآت المائية من التسرب وصدأ الحديد.
+                        الوتر ستوب هو شريط مرن مانع لنفاذ المياه، يُدمج في منتصف الكتلة الخرسانية عند فواصل الصب والتوقف
+                        بين العناصر الإنشائية المتجاورة. يعمل كحاجز ميكانيكي مستمر يقطع أي مسار لتسرب المياه عبر الفاصل
+                        تحت الضغط الهيدروستاتيكي، لحماية البدرومات والخزانات والمنشآت المائية من التسرب وصدأ الحديد.
                     </p>
                 </div>
             </section>
@@ -451,16 +483,40 @@
                     <i class="fas fa-list-ul text-primary"></i> محتويات الدليل:
                 </h2>
                 <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm sm:text-base font-medium text-gray-700">
-                    <li><a href="#what-is-waterstop" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> ما هو الوتر ستوب؟</a></li>
-                    <li><a href="#why-water-leaks" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> لماذا تتسرب المياه من الفواصل؟</a></li>
-                    <li><a href="#joint-diagram" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> مخطط توضيحي لمقطع فاصل الصب</a></li>
-                    <li><a href="#where-is-it-used" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> أين يُستخدم الوتر ستوب؟</a></li>
-                    <li><a href="#common-types" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> أنواع الوتر ستوب الشائعة</a></li>
-                    <li><a href="#waterstop-vs-expansion-joint" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> الوتر ستوب أم فاصل التمدد؟</a></li>
-                    <li><a href="#how-to-install" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> خطوات التركيب والتثبيت السليم</a></li>
-                    <li><a href="#common-mistakes" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> 6 أخطاء شائعة في التنفيذ</a></li>
-                    <li><a href="#replaces-waterproofing" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> هل يغني عن العزل المائي؟</a></li>
-                    <li><a href="#faq-section" class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-primary"></i> الأسئلة الشائعة وإجاباتها</a></li>
+                    <li><a href="#what-is-waterstop"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> ما هو الوتر ستوب؟</a></li>
+                    <li><a href="#why-water-leaks"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> لماذا تتسرب المياه من الفواصل؟</a>
+                    </li>
+                    <li><a href="#joint-diagram"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> مخطط توضيحي لمقطع فاصل الصب</a>
+                    </li>
+                    <li><a href="#where-is-it-used"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> أين يُستخدم الوتر ستوب؟</a></li>
+                    <li><a href="#common-types"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> أنواع الوتر ستوب الشائعة</a></li>
+                    <li><a href="#waterstop-vs-expansion-joint"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> الوتر ستوب أم فاصل التمدد؟</a>
+                    </li>
+                    <li><a href="#how-to-install"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> خطوات التركيب والتثبيت السليم</a>
+                    </li>
+                    <li><a href="#common-mistakes"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> 6 أخطاء شائعة في التنفيذ</a></li>
+                    <li><a href="#replaces-waterproofing"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> هل يغني عن العزل المائي؟</a></li>
+                    <li><a href="#faq-section"
+                            class="hover:text-primary hover:underline transition-colors flex items-center gap-2"><i
+                                class="fas fa-chevron-left text-xs text-primary"></i> الأسئلة الشائعة وإجاباتها</a></li>
                 </ul>
             </section>
 
@@ -471,19 +527,28 @@
                     ما هو الوتر ستوب؟ (Waterstop)
                 </h2>
                 <p>
-                    الوتر ستوب هو عنصر إنشائي مخصص لمنع تسرب المياه عبر المفاصل والفواصل في الهياكل الخرسانية المسلحة. يُصنع الشريط عادةً من مواد بوليمرية مرنة ومقاومة للمواد الكيميائية مثل كلوريد متعدد الفاينيل (PVC) عالي الجودة، أو من مركبات مطاطية لدنة ذات خواص ميكانيكية مصممة لتدوم طويلاً داخل البيئات الرطبة والقاسية.
+                    الوتر ستوب هو عنصر إنشائي مخصص لمنع تسرب المياه عبر المفاصل والفواصل في الهياكل الخرسانية المسلحة.
+                    يُصنع الشريط عادةً من مواد بوليمرية مرنة ومقاومة للمواد الكيميائية مثل كلوريد متعدد الفاينيل (PVC)
+                    عالي الجودة، أو من مركبات مطاطية لدنة ذات خواص ميكانيكية مصممة لتدوم طويلاً داخل البيئات الرطبة
+                    والقاسية.
                 </p>
                 <p>
-                    لا يُوضع شريط الوتر ستوب كطبقة خارجية، بل يُغمر بعناية في قلب المقطع الخرساني أثناء مراحل الصب؛ حيث يمتد نصف عرضه داخل الخرسانة الأولى المتصلبة جزئياً، بينما يُحاط نصفه الآخر بالخرسانة اللاحقة. بفضل هذا الوضع المحوري، يشكل الشريط سداً فيزيائياً وميكانيكياً صلباً يمنع تدفق المياه من الجانب المعرض للرطوبة إلى الجانب الجاف للمبنى.
+                    لا يُوضع شريط الوتر ستوب كطبقة خارجية، بل يُغمر بعناية في قلب المقطع الخرساني أثناء مراحل الصب؛ حيث
+                    يمتد نصف عرضه داخل الخرسانة الأولى المتصلبة جزئياً، بينما يُحاط نصفه الآخر بالخرسانة اللاحقة. بفضل
+                    هذا الوضع المحوري، يشكل الشريط سداً فيزيائياً وميكانيكياً صلباً يمنع تدفق المياه من الجانب المعرض
+                    للرطوبة إلى الجانب الجاف للمبنى.
                 </p>
                 <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 mt-3">
                     <h3 class="font-bold text-gray-900 mb-2 text-base flex items-center gap-2">
                         <i class="fas fa-check-circle text-green-600"></i> الخصائص الجوهرية لشريط الوتر ستوب:
                     </h3>
                     <ul class="list-disc list-inside space-y-1.5 text-sm sm:text-base text-gray-700 pr-2">
-                        <li><strong>المرونة العالية:</strong> القدرة على التكيف مع حركات الانكماش والتشوهات الحرارية الطبيعية في الخرسانة دون أن ينفصم أو يفقد قدرته على الإحكام.</li>
-                        <li><strong>الزعانف والتضاريس السطحية:</strong> تصميمه بأضلاع وبروزات جانبية تطيل المسار الفيزيائي الذي قد تحاول المياه قطعه، مما يجعل اختراقه شبه مستحيل.</li>
-                        <li><strong>مقاومة البيئات القلوية:</strong> الخرسانة بيئة قلوية بطبيعتها، ولذلك تُصنع خامات الوتر ستوب من بوليمرات مقاومة للتآكل والتحلل الكيميائي.</li>
+                        <li><strong>المرونة العالية:</strong> القدرة على التكيف مع حركات الانكماش والتشوهات الحرارية
+                            الطبيعية في الخرسانة دون أن ينفصم أو يفقد قدرته على الإحكام.</li>
+                        <li><strong>الزعانف والتضاريس السطحية:</strong> تصميمه بأضلاع وبروزات جانبية تطيل المسار
+                            الفيزيائي الذي قد تحاول المياه قطعه، مما يجعل اختراقه شبه مستحيل.</li>
+                        <li><strong>مقاومة البيئات القلوية:</strong> الخرسانة بيئة قلوية بطبيعتها، ولذلك تُصنع خامات
+                            الوتر ستوب من بوليمرات مقاومة للتآكل والتحلل الكيميائي.</li>
                     </ul>
                 </div>
             </section>
@@ -495,10 +560,15 @@
                     لماذا تتسرب المياه من فواصل الصب في الخرسانة؟
                 </h2>
                 <p>
-                    من المستحيل عملياً صب المنشآت الخرسانية الضخمة ككتلة صماء واحدة في وقت واحد؛ إذ توجد محددات تشغيلية كحجم شاحنات الخرسانة وساعات العمل وحدود طاقة الشد بالقوالب. لذلك، يضطر المهندسون إلى التوقف عند مستويات معينة، ثم استئناف الصب في اليوم التالي أو بعد فترة زمنية محددة.
+                    من المستحيل عملياً صب المنشآت الخرسانية الضخمة ككتلة صماء واحدة في وقت واحد؛ إذ توجد محددات تشغيلية
+                    كحجم شاحنات الخرسانة وساعات العمل وحدود طاقة الشد بالقوالب. لذلك، يضطر المهندسون إلى التوقف عند
+                    مستويات معينة، ثم استئناف الصب في اليوم التالي أو بعد فترة زمنية محددة.
                 </p>
                 <p>
-                    وعندما تُصب الخرسانة الجديدة الطازجة فوق خرسانة قديمة بدأت في التصلب والشك، لا يحدث تمازج جزيئي كامل بين السطحين. وينتج عن ذلك خط ضعف مجهري أو مرئي يُعرف بـ <em>الفاصل البارد (Cold Joint)</em>. مع انكماش الخرسانة أثناء الجفاف وتأثير الضغط الهيدروستاتيكي للمياه الجوفية المحيطة، تجد المياه في هذا الخط مساراً سهلاً ومفتوحاً للتدفق إلى داخل المنشأة، مسببة مشاكل تسرب كارثية.
+                    وعندما تُصب الخرسانة الجديدة الطازجة فوق خرسانة قديمة بدأت في التصلب والشك، لا يحدث تمازج جزيئي كامل
+                    بين السطحين. وينتج عن ذلك خط ضعف مجهري أو مرئي يُعرف بـ <em>الفاصل البارد (Cold Joint)</em>. مع
+                    انكماش الخرسانة أثناء الجفاف وتأثير الضغط الهيدروستاتيكي للمياه الجوفية المحيطة، تجد المياه في هذا
+                    الخط مساراً سهلاً ومفتوحاً للتدفق إلى داخل المنشأة، مسببة مشاكل تسرب كارثية.
                 </p>
             </section>
 
@@ -510,106 +580,131 @@
                         مخطط توضيحي: كيف يقطع الوتر ستوب مسار تسرب المياه؟
                     </h2>
                     <p class="text-sm sm:text-base text-gray-600 mt-2">
-                        يوضح الرسم الهندسي أدناه مقطعاً عرضياً لفاصل صب خرساني مع شريط وتر ستوب مدمج في المنتصف لإيقاف تدفق المياه بالكامل:
+                        يوضح الرسم الهندسي أدناه مقطعاً عرضياً لفاصل صب خرساني مع شريط وتر ستوب مدمج في المنتصف لإيقاف
+                        تدفق المياه بالكامل:
                     </p>
                 </div>
 
-                <div class="bg-white p-4 sm:p-6 rounded-2xl border border-gray-200 shadow-sm overflow-hidden flex flex-col items-center">
-                    <svg viewBox="0 0 800 480" class="w-full max-w-2xl h-auto font-sans" xmlns="http://www.w3.org/2000/svg">
+                <div
+                    class="bg-white p-4 sm:p-6 rounded-2xl border border-gray-200 shadow-sm overflow-hidden flex flex-col items-center">
+                    <svg viewBox="0 0 800 480" class="w-full max-w-2xl h-auto font-sans"
+                        xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <!-- نمط تظليل الخرسانة -->
                             <pattern id="concretePattern" width="20" height="20" patternUnits="userSpaceOnUse">
-                                <circle cx="4" cy="4" r="1.5" fill="#9ca3af" opacity="0.6"/>
-                                <circle cx="14" cy="12" r="1.2" fill="#9ca3af" opacity="0.5"/>
-                                <circle cx="10" cy="18" r="0.8" fill="#6b7280" opacity="0.4"/>
-                                <circle cx="18" cy="6" r="1" fill="#6b7280" opacity="0.5"/>
+                                <circle cx="4" cy="4" r="1.5" fill="#9ca3af" opacity="0.6" />
+                                <circle cx="14" cy="12" r="1.2" fill="#9ca3af" opacity="0.5" />
+                                <circle cx="10" cy="18" r="0.8" fill="#6b7280" opacity="0.4" />
+                                <circle cx="18" cy="6" r="1" fill="#6b7280" opacity="0.5" />
                             </pattern>
                             <!-- تدرج المياه -->
                             <linearGradient id="waterFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" stop-color="#0284c7" stop-opacity="0.8"/>
-                                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+                                <stop offset="0%" stop-color="#0284c7" stop-opacity="0.8" />
+                                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2" />
                             </linearGradient>
                             <!-- سهم التوجيه -->
-                            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                                <path d="M 0 0 L 10 5 L 0 10 z" fill="#0284c7"/>
+                            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"
+                                orient="auto-start-reverse">
+                                <path d="M 0 0 L 10 5 L 0 10 z" fill="#0284c7" />
                             </marker>
-                            <marker id="arrowRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                                <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+                            <marker id="arrowRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"
+                                orient="auto-start-reverse">
+                                <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626" />
                             </marker>
                         </defs>
 
                         <!-- خلفية المخطط -->
-                        <rect x="0" y="0" width="800" height="480" fill="#f8fafc" rx="16"/>
+                        <rect x="0" y="0" width="800" height="480" fill="#f8fafc" rx="16" />
 
                         <!-- الكتلة الخرسانية العلوية (الصبة الثانية) -->
-                        <rect x="180" y="50" width="440" height="150" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
-                        <rect x="180" y="50" width="440" height="150" fill="url(#concretePattern)"/>
-                        <text x="400" y="115" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle">الخرسانة اللاحقة (الصبة الثانية - الجدار)</text>
+                        <rect x="180" y="50" width="440" height="150" fill="#e2e8f0" stroke="#cbd5e1"
+                            stroke-width="2" />
+                        <rect x="180" y="50" width="440" height="150" fill="url(#concretePattern)" />
+                        <text x="400" y="115" font-size="16" font-weight="bold" fill="#334155"
+                            text-anchor="middle">الخرسانة اللاحقة (الصبة الثانية - الجدار)</text>
 
                         <!-- خط الفاصل الإنشائي (Cold Joint) -->
-                        <line x1="180" y1="200" x2="620" y2="200" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6,4"/>
+                        <line x1="180" y1="200" x2="620" y2="200" stroke="#94a3b8" stroke-width="3"
+                            stroke-dasharray="6,4" />
 
                         <!-- الكتلة الخرسانية السفلية (الصبة الأولى) -->
-                        <rect x="180" y="200" width="440" height="150" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
-                        <rect x="180" y="200" width="440" height="150" fill="url(#concretePattern)"/>
-                        <text x="400" y="295" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle">الخرسانة الأولى (الصبة السابقة - اللبشة أو القاعدة)</text>
+                        <rect x="180" y="200" width="440" height="150" fill="#cbd5e1" stroke="#94a3b8"
+                            stroke-width="2" />
+                        <rect x="180" y="200" width="440" height="150" fill="url(#concretePattern)" />
+                        <text x="400" y="295" font-size="16" font-weight="bold" fill="#334155"
+                            text-anchor="middle">الخرسانة الأولى (الصبة السابقة - اللبشة أو القاعدة)</text>
 
                         <!-- حديد التسليح الجانبي (رمزيا) -->
-                        <line x1="240" y1="60" x2="240" y2="340" stroke="#64748b" stroke-width="4"/>
-                        <line x1="560" y1="60" x2="560" y2="340" stroke="#64748b" stroke-width="4"/>
+                        <line x1="240" y1="60" x2="240" y2="340" stroke="#64748b" stroke-width="4" />
+                        <line x1="560" y1="60" x2="560" y2="340" stroke="#64748b" stroke-width="4" />
 
                         <!-- شريط الوتر ستوب في المنتصف -->
                         <!-- لمبة المركز وزعانف الشريط -->
                         <g transform="translate(370, 130)">
                             <!-- نصف علوي -->
-                            <rect x="25" y="0" width="10" height="70" fill="#1e3a8a" rx="2"/>
+                            <rect x="25" y="0" width="10" height="70" fill="#1e3a8a" rx="2" />
                             <!-- بروزات/زعانف علوية -->
-                            <rect x="15" y="15" width="30" height="6" fill="#1e3a8a" rx="2"/>
-                            <rect x="15" y="40" width="30" height="6" fill="#1e3a8a" rx="2"/>
-                            
+                            <rect x="15" y="15" width="30" height="6" fill="#1e3a8a" rx="2" />
+                            <rect x="15" y="40" width="30" height="6" fill="#1e3a8a" rx="2" />
+
                             <!-- النقطة المركزية (العقدة أو البصيلة) -->
-                            <circle cx="30" cy="70" r="12" fill="#ba1c1c" stroke="#ffffff" stroke-width="2"/>
+                            <circle cx="30" cy="70" r="12" fill="#ba1c1c" stroke="#ffffff" stroke-width="2" />
 
                             <!-- نصف سفلي -->
-                            <rect x="25" y="70" width="10" height="70" fill="#1e3a8a" rx="2"/>
+                            <rect x="25" y="70" width="10" height="70" fill="#1e3a8a" rx="2" />
                             <!-- بروزات/زعانف سفلية -->
-                            <rect x="15" y="95" width="30" height="6" fill="#1e3a8a" rx="2"/>
-                            <rect x="15" y="120" width="30" height="6" fill="#1e3a8a" rx="2"/>
+                            <rect x="15" y="95" width="30" height="6" fill="#1e3a8a" rx="2" />
+                            <rect x="15" y="120" width="30" height="6" fill="#1e3a8a" rx="2" />
                         </g>
 
                         <!-- تدفق المياه الخارجية من اليسار ومحاولة الدخول -->
                         <!-- ضغط المياه الجوفية -->
-                        <rect x="40" y="140" width="120" height="120" fill="url(#waterFlow)" rx="8" stroke="#0284c7" stroke-width="1.5"/>
-                        <text x="100" y="195" font-size="14" font-weight="bold" fill="#0369a1" text-anchor="middle">ضغط المياه</text>
-                        <text x="100" y="215" font-size="12" fill="#0369a1" text-anchor="middle">(تربة رطبة / مياه جوفية)</text>
+                        <rect x="40" y="140" width="120" height="120" fill="url(#waterFlow)" rx="8" stroke="#0284c7"
+                            stroke-width="1.5" />
+                        <text x="100" y="195" font-size="14" font-weight="bold" fill="#0369a1" text-anchor="middle">ضغط
+                            المياه</text>
+                        <text x="100" y="215" font-size="12" fill="#0369a1" text-anchor="middle">(تربة رطبة / مياه
+                            جوفية)</text>
 
                         <!-- مسار اختراق الماء حتى الشريط -->
-                        <path d="M 160 200 L 375 200" fill="none" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
-                        <circle cx="380" cy="200" r="6" fill="#dc2626"/>
+                        <path d="M 160 200 L 375 200" fill="none" stroke="#0284c7" stroke-width="4"
+                            marker-end="url(#arrow)" />
+                        <circle cx="380" cy="200" r="6" fill="#dc2626" />
 
                         <!-- علامة التوقف وحجز الماء -->
-                        <text x="270" y="185" font-size="12" font-weight="bold" fill="#0284c7">مسار تسرب الماء بالفاصل</text>
-                        <rect x="330" y="225" width="140" height="30" fill="#fee2e2" stroke="#dc2626" rx="6"/>
-                        <text x="400" y="245" font-size="12" font-weight="bold" fill="#b91c1c" text-anchor="middle">توقف الماء عند حاجز الوتر ستوب</text>
+                        <text x="270" y="185" font-size="12" font-weight="bold" fill="#0284c7">مسار تسرب الماء
+                            بالفاصل</text>
+                        <rect x="330" y="225" width="140" height="30" fill="#fee2e2" stroke="#dc2626" rx="6" />
+                        <text x="400" y="245" font-size="12" font-weight="bold" fill="#b91c1c" text-anchor="middle">توقف
+                            الماء عند حاجز الوتر ستوب</text>
 
                         <!-- الجانب الداخلي الجاف للمبنى -->
-                        <rect x="640" y="160" width="120" height="80" fill="#f0fdf4" rx="8" stroke="#16a34a" stroke-width="1.5"/>
-                        <text x="700" y="195" font-size="14" font-weight="bold" fill="#15803d" text-anchor="middle">الجانب الداخلي</text>
-                        <text x="700" y="218" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">جاف ومحمي بالكامل ✓</text>
+                        <rect x="640" y="160" width="120" height="80" fill="#f0fdf4" rx="8" stroke="#16a34a"
+                            stroke-width="1.5" />
+                        <text x="700" y="195" font-size="14" font-weight="bold" fill="#15803d"
+                            text-anchor="middle">الجانب الداخلي</text>
+                        <text x="700" y="218" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">جاف
+                            ومحمي بالكامل ✓</text>
 
                         <!-- تسميات إرشادية وتوضيحية -->
                         <!-- سهم يشير لشريط الوتر ستوب -->
-                        <path d="M 470 95 L 435 150" fill="none" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrow)"/>
-                        <text x="540" y="90" font-size="13" font-weight="bold" fill="#1e3a8a" text-anchor="middle">شريط وتر ستوب (نصف بالخرسانة العلوية)</text>
+                        <path d="M 470 95 L 435 150" fill="none" stroke="#1e3a8a" stroke-width="2"
+                            marker-end="url(#arrow)" />
+                        <text x="540" y="90" font-size="13" font-weight="bold" fill="#1e3a8a" text-anchor="middle">شريط
+                            وتر ستوب (نصف بالخرسانة العلوية)</text>
 
-                        <path d="M 470 305 L 435 250" fill="none" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrow)"/>
-                        <text x="540" y="315" font-size="13" font-weight="bold" fill="#1e3a8a" text-anchor="middle">شريط وتر ستوب (نصف بالخرسانة السفلية)</text>
+                        <path d="M 470 305 L 435 250" fill="none" stroke="#1e3a8a" stroke-width="2"
+                            marker-end="url(#arrow)" />
+                        <text x="540" y="315" font-size="13" font-weight="bold" fill="#1e3a8a" text-anchor="middle">شريط
+                            وتر ستوب (نصف بالخرسانة السفلية)</text>
 
                         <!-- تذييل المخطط -->
-                        <text x="400" y="440" font-size="13" fill="#64748b" text-anchor="middle">شكل توضيحي: انغماس شريط الوتر ستوب بمقدار النصف في كل صبة خرسانية يمنع اختراق المياه للفاصل البارد</text>
+                        <text x="400" y="440" font-size="13" fill="#64748b" text-anchor="middle">شكل توضيحي: انغماس شريط
+                            الوتر ستوب بمقدار النصف في كل صبة خرسانية يمنع اختراق المياه للفاصل البارد</text>
                     </svg>
                     <p class="text-xs sm:text-sm text-gray-500 mt-3 text-center">
-                        رسم تخطيطي يوضح كيفية اعتراض شريط الوتر ستوب لمسار تدفق المياه وحماية داخل المبنى من الرطوبة والتسرب.
+                        رسم تخطيطي يوضح كيفية اعتراض شريط الوتر ستوب لمسار تدفق المياه وحماية داخل المبنى من الرطوبة
+                        والتسرب.
                     </p>
                 </div>
             </section>
@@ -621,7 +716,9 @@
                     أين يُستخدم شريط الوتر ستوب؟
                 </h2>
                 <p>
-                    يُعد تركيب الوتر ستوب خطوة إلزامية في كافة العناصر الإنشائية المعرضة لضغط مائي هيدروستاتيكي، سواء كان هذا الضغط قادماً من المياه الجوفية الخارجية أو من سوائل مخزنة داخلياً. وتشمل أهم التطبيقات الإنشائية:
+                    يُعد تركيب الوتر ستوب خطوة إلزامية في كافة العناصر الإنشائية المعرضة لضغط مائي هيدروستاتيكي، سواء
+                    كان هذا الضغط قادماً من المياه الجوفية الخارجية أو من سوائل مخزنة داخلياً. وتشمل أهم التطبيقات
+                    الإنشائية:
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
                     <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-sm flex items-start gap-3">
@@ -629,16 +726,19 @@
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">خزانات المياه الأرضية والمسابح</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                يمنع تسرب المياه المخزنة إلى خارج الخزان، كما يحول دون اختراق المياه الجوفية الملوثة للمياه النقية عبر فاصل الصب بين القاعدة والجدران.
+                                يمنع تسرب المياه المخزنة إلى خارج الخزان، كما يحول دون اختراق المياه الجوفية الملوثة
+                                للمياه النقية عبر فاصل الصب بين القاعدة والجدران.
                             </p>
                         </div>
                     </div>
                     <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-sm flex items-start gap-3">
                         <i class="fas fa-warehouse text-primary text-xl mt-1"></i>
                         <div>
-                            <h3 class="font-bold text-gray-900 text-base mb-1">طوابق البدرومات والتسويات (Basements)</h3>
+                            <h3 class="font-bold text-gray-900 text-base mb-1">طوابق البدرومات والتسويات (Basements)
+                            </h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                يحمي الجدران الاستنادية وقواعد القبو من ارتشاح المياه الجوفية المحيطة، خصوصاً في المدن الساحلية مثل جدة ذات المناسيب المائية المرتفعة.
+                                يحمي الجدران الاستنادية وقواعد القبو من ارتشاح المياه الجوفية المحيطة، خصوصاً في المدن
+                                الساحلية مثل جدة ذات المناسيب المائية المرتفعة.
                             </p>
                         </div>
                     </div>
@@ -647,16 +747,19 @@
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">الجدران الاستنادية وحفر المصاعد</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                غرف ومصاعد البدرومات تكون منخفضة عن منسوب الأرض، ويضمن الشريط بقاء حفر المصاعد جافة تماماً لتجنب تلف التجهيزات الكهروميكانيكية.
+                                غرف ومصاعد البدرومات تكون منخفضة عن منسوب الأرض، ويضمن الشريط بقاء حفر المصاعد جافة
+                                تماماً لتجنب تلف التجهيزات الكهروميكانيكية.
                             </p>
                         </div>
                     </div>
                     <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-sm flex items-start gap-3">
                         <i class="fas fa-road text-primary text-xl mt-1"></i>
                         <div>
-                            <h3 class="font-bold text-gray-900 text-base mb-1">الأنفاق والقنوات المائية وسدود الحصاد</h3>
+                            <h3 class="font-bold text-gray-900 text-base mb-1">الأنفاق والقنوات المائية وسدود الحصاد
+                            </h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                المنشآت الهندسية الكبرى التي تتعامل مع تدفق مستمر للمياه تحتاج حماية دائمة للمفاصل الهيكلية لمنع تقويض التربة أو انهيار الفواصل.
+                                المنشآت الهندسية الكبرى التي تتعامل مع تدفق مستمر للمياه تحتاج حماية دائمة للمفاصل
+                                الهيكلية لمنع تقويض التربة أو انهيار الفواصل.
                             </p>
                         </div>
                     </div>
@@ -670,7 +773,8 @@
                     أنواع الوتر ستوب الشائعة هندسياً
                 </h2>
                 <p>
-                    تتوفر في الأسواق والمشاريع الهندسية أنواع متعددة من أشرطة إيقاف المياه، يحدد الاستشاري والمهندس المصمم النوع المناسب منها بناءً على طبيعة المنشأة ونوع الفاصل وضغط المياه المتوقع:
+                    تتوفر في الأسواق والمشاريع الهندسية أنواع متعددة من أشرطة إيقاف المياه، يحدد الاستشاري والمهندس
+                    المصمم النوع المناسب منها بناءً على طبيعة المنشأة ونوع الفاصل وضغط المياه المتوقع:
                 </p>
 
                 <div class="space-y-4 mt-2">
@@ -679,14 +783,20 @@
                             <h3 class="font-bold text-gray-900 text-lg flex items-center gap-2">
                                 <i class="fas fa-ribbon text-primary"></i> 1. أشرطة PVC البوليمرية التقليدية
                             </h3>
-                            <span class="text-xs bg-blue-100 text-primary font-bold px-3 py-1 rounded-full">الأوسع انتشاراً في المشاريع الإنشائية</span>
+                            <span class="text-xs bg-blue-100 text-primary font-bold px-3 py-1 rounded-full">الأوسع
+                                انتشاراً في المشاريع الإنشائية</span>
                         </div>
                         <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                            تُصنع من بلاستيك PVC المرن والمقاوم للأحماض والقلويات. تأتي بأشكال متعددة كالشرائط ذات الزعانف الجانبية (Ribbed) أو المزودة ببصيلة مركزية مرنة (Center Bulb) تسمح باستيعاب حركات الشد والتمدد. تُمتاز هذه الأشرطة بإمكانية لحام وصلاتها حرارياً لإنشاء شبكة حماية مائية مستمرة ومتصلة.
+                            تُصنع من بلاستيك PVC المرن والمقاوم للأحماض والقلويات. تأتي بأشكال متعددة كالشرائط ذات
+                            الزعانف الجانبية (Ribbed) أو المزودة ببصيلة مركزية مرنة (Center Bulb) تسمح باستيعاب حركات
+                            الشد والتمدد. تُمتاز هذه الأشرطة بإمكانية لحام وصلاتها حرارياً لإنشاء شبكة حماية مائية
+                            مستمرة ومتصلة.
                         </p>
                         <div class="pt-2">
-                            <a href="/products/insulation/waterstop-roll/" class="inline-flex items-center gap-2 text-primary font-bold hover:underline text-sm">
-                                <i class="fas fa-arrow-left"></i> تفضل بزيارة صفحة رول وتر ستوب لمزيد من التفاصيل وطلب عروض الأسعار
+                            <a href="/products/insulation/waterstop-roll/"
+                                class="inline-flex items-center gap-2 text-primary font-bold hover:underline text-sm">
+                                <i class="fas fa-arrow-left"></i> تفضل بزيارة صفحة رول وتر ستوب لمزيد من التفاصيل وطلب
+                                عروض الأسعار
                             </a>
                         </div>
                     </div>
@@ -694,29 +804,38 @@
                     <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
                         <div class="flex items-center justify-between flex-wrap gap-2">
                             <h3 class="font-bold text-gray-900 text-lg flex items-center gap-2">
-                                <i class="fas fa-expand text-primary"></i> 2. الأشرطة المنتفخة ذاتياً بالماء (Swelling Strips)
+                                <i class="fas fa-expand text-primary"></i> 2. الأشرطة المنتفخة ذاتياً بالماء (Swelling
+                                Strips)
                             </h3>
-                            <span class="text-xs bg-amber-100 text-amber-800 font-bold px-3 py-1 rounded-full">مناسبة لفواصل الصب المحدودة والمعالجات</span>
+                            <span class="text-xs bg-amber-100 text-amber-800 font-bold px-3 py-1 rounded-full">مناسبة
+                                لفواصل الصب المحدودة والمعالجات</span>
                         </div>
                         <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                            أشرطة مصنوعة من المطاط الصناعي الممزوج بمواد بنتونايت أو بوليمرات ماصة للرطوبة. تُثبت باللصق أو التثبيت الميكانيكي على الخرسانة المتصلبة قبل صب المرحلة التالية. وعندما تتسرب المياه إليها مستقبلاً، تتفاعل المواد وتنتفخ لملء أدق الشقوق والفجوات الهوائية داخل الفاصل.
+                            أشرطة مصنوعة من المطاط الصناعي الممزوج بمواد بنتونايت أو بوليمرات ماصة للرطوبة. تُثبت باللصق
+                            أو التثبيت الميكانيكي على الخرسانة المتصلبة قبل صب المرحلة التالية. وعندما تتسرب المياه
+                            إليها مستقبلاً، تتفاعل المواد وتنتفخ لملء أدق الشقوق والفجوات الهوائية داخل الفاصل.
                         </p>
                     </div>
 
                     <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
                         <h3 class="font-bold text-gray-900 text-lg flex items-center gap-2">
-                            <i class="fas fa-grip-lines text-primary"></i> 3. الشرائط السطحية والخارجية (External Waterstops)
+                            <i class="fas fa-grip-lines text-primary"></i> 3. الشرائط السطحية والخارجية (External
+                            Waterstops)
                         </h3>
                         <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                            تُثبت هذه الأشرطة على الوجه الخارجي للخرسانة الملاصق للتربة قبل صب اللبشة أو الجدران، وتعمل كحاجز صد أول للمياه الجوفية قبل وصولها إلى الفاصل الإنشائي.
+                            تُثبت هذه الأشرطة على الوجه الخارجي للخرسانة الملاصق للتربة قبل صب اللبشة أو الجدران، وتعمل
+                            كحاجز صد أول للمياه الجوفية قبل وصولها إلى الفاصل الإنشائي.
                         </p>
                     </div>
                 </div>
 
                 <div class="p-4 bg-amber-50 rounded-xl border-r-4 border-amber-500 text-amber-900 text-sm">
-                    <p class="font-bold mb-1"><i class="fas fa-exclamation-triangle ml-1"></i> تنويه هندسي من فريق بيت ورد:</p>
+                    <p class="font-bold mb-1"><i class="fas fa-exclamation-triangle ml-1"></i> تنويه هندسي من فريق بيت
+                        ورد:</p>
                     <p>
-                        تحديد النوع والشكل وسماكة وعرض شريط الوتر ستوب هو قرار هندسي تخصصي يقع على عاتق المهندس المصمم واستشاري المشروع المعتمد، بناءً على حسابات الضغوط المائية ونوع الفاصل المعتمد في المخططات الإنشائية.
+                        تحديد النوع والشكل وسماكة وعرض شريط الوتر ستوب هو قرار هندسي تخصصي يقع على عاتق المهندس المصمم
+                        واستشاري المشروع المعتمد، بناءً على حسابات الضغوط المائية ونوع الفاصل المعتمد في المخططات
+                        الإنشائية.
                     </p>
                 </div>
             </section>
@@ -728,7 +847,8 @@
                     الوتر ستوب أم فاصل التمدد؟ توضيح الفرق الجوهري
                 </h2>
                 <p>
-                    يخلط كثير من أصحاب المباني والمقاولين المبتدئين بين مصطلحي "شريط الوتر ستوب" و"فاصل التمدد"، معتقدين أنهما حلان بديلان لنفس الغرض. والحقيقة الهندسية هي أن لكل منهما وظيفة ومكاناً مختلفين تماماً:
+                    يخلط كثير من أصحاب المباني والمقاولين المبتدئين بين مصطلحي "شريط الوتر ستوب" و"فاصل التمدد"، معتقدين
+                    أنهما حلان بديلان لنفس الغرض. والحقيقة الهندسية هي أن لكل منهما وظيفة ومكاناً مختلفين تماماً:
                 </p>
 
                 <div class="overflow-x-auto bg-white rounded-xl shadow-sm border border-gray-200 mt-2">
@@ -768,56 +888,69 @@
                     كيف يتم تركيب شريط الوتر ستوب بطريقة صحيحة؟
                 </h2>
                 <p>
-                    فشل الوتر ستوب في منع تسرب المياه لا يعود في الغالب إلى عيب في خامة الشريط نفسه، بل إلى أخطاء شائعة أثناء التثبيت وصب الخرسانة. فيما يلي الخطوات الهندسية القياسية للتركيب:
+                    فشل الوتر ستوب في منع تسرب المياه لا يعود في الغالب إلى عيب في خامة الشريط نفسه، بل إلى أخطاء شائعة
+                    أثناء التثبيت وصب الخرسانة. فيما يلي الخطوات الهندسية القياسية للتركيب:
                 </p>
 
                 <div class="space-y-3 mt-4">
                     <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
-                        <span class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">1</span>
+                        <span
+                            class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">1</span>
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">تنظيف الفاصل والتحضير</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                إزالة أي مخلفات أو أتربة أو بقايا أخشاب وزيوت صب من موقع الفاصل لضمان التصاق وتلامس الخرسانة الكامل مع الشريط.
+                                إزالة أي مخلفات أو أتربة أو بقايا أخشاب وزيوت صب من موقع الفاصل لضمان التصاق وتلامس
+                                الخرسانة الكامل مع الشريط.
                             </p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
-                        <span class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">2</span>
+                        <span
+                            class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">2</span>
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">التوسيط الدقيق في منتصف المقطع</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                ضبط موضع الشريط بحيث ينغمس نصف عرضه بالضبط في الصبة الأولى، ويبقى النصف الآخر بارزاً ليدفن في الصبة اللاحقة دون انحراف.
+                                ضبط موضع الشريط بحيث ينغمس نصف عرضه بالضبط في الصبة الأولى، ويبقى النصف الآخر بارزاً
+                                ليدفن في الصبة اللاحقة دون انحراف.
                             </p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
-                        <span class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">3</span>
+                        <span
+                            class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">3</span>
                         <div>
-                            <h3 class="font-bold text-gray-900 text-base mb-1">التثبيت الميكانيكي الآمن دون ثقب الزعانف</h3>
+                            <h3 class="font-bold text-gray-900 text-base mb-1">التثبيت الميكانيكي الآمن دون ثقب الزعانف
+                            </h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                ربط حواف الشريط المخصصة مع أسياخ حديد التسليح باستخدام سلك رباط أو كليبسات معدنية، مع الامتناع التام عن ثقب جسم الشريط الأساسي أو زعانفه المانعة للمياه.
+                                ربط حواف الشريط المخصصة مع أسياخ حديد التسليح باستخدام سلك رباط أو كليبسات معدنية، مع
+                                الامتناع التام عن ثقب جسم الشريط الأساسي أو زعانفه المانعة للمياه.
                             </p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
-                        <span class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">4</span>
+                        <span
+                            class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">4</span>
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">اللحام الحراري المتقن للوصلات</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                عند انتهاء الرول والبدء برول جديد، يجب لحام نهايات أشرطة PVC بالحرارة باستخدام مكواة لحام مخصصة حتى تذوب المادة وتلتحم جزيئياً لمنع أي ثغرة، بدلاً من الاكتفاء بالتراكب السطحي.
+                                عند انتهاء الرول والبدء برول جديد، يجب لحام نهايات أشرطة PVC بالحرارة باستخدام مكواة
+                                لحام مخصصة حتى تذوب المادة وتلتحم جزيئياً لمنع أي ثغرة، بدلاً من الاكتفاء بالتراكب
+                                السطحي.
                             </p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
-                        <span class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">5</span>
+                        <span
+                            class="w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center flex-shrink-0 text-sm">5</span>
                         <div>
                             <h3 class="font-bold text-gray-900 text-base mb-1">الدمك الحذر بالهزاز الخرساني</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                صب الخرسانة وتشغيل الهزاز الميكانيكي بحذر شديد حول الشريط، لضمان ملء جميع الزوايا والتجاويف بدون إمالة الشريط أو ثنيه، مع الحذر من ملامسة رأس الهزاز مباشرة للشريط.
+                                صب الخرسانة وتشغيل الهزاز الميكانيكي بحذر شديد حول الشريط، لضمان ملء جميع الزوايا
+                                والتجاويف بدون إمالة الشريط أو ثنيه، مع الحذر من ملامسة رأس الهزاز مباشرة للشريط.
                             </p>
                         </div>
                     </div>
@@ -840,7 +973,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 1. ثقب الشريط بمسامير أو أسلاك
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            تثبيت الشريط عبر غرس مسامير في جسمه المانع يفتح ثقوباً مجهرية تنفذ منها المياه تحت الضغط العالي.
+                            تثبيت الشريط عبر غرس مسامير في جسمه المانع يفتح ثقوباً مجهرية تنفذ منها المياه تحت الضغط
+                            العالي.
                         </p>
                     </div>
 
@@ -849,7 +983,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 2. انطواء الشريط أثناء صب الخرسانة
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            عدم شد وتثبيت الشريط جيداً يجعله ينثني تحت ثقل الخرسانة المتدفقة فيفقد نصف فعاليته الميكانيكية.
+                            عدم شد وتثبيت الشريط جيداً يجعله ينثني تحت ثقل الخرسانة المتدفقة فيفقد نصف فعاليته
+                            الميكانيكية.
                         </p>
                     </div>
 
@@ -858,7 +993,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 3. إهمال اللحام الحراري للوصلات
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            اكتفاء العمال بتراكب طرفي الشريطين فوق بعضهما دون لحام حراري محكم يترك فجوة واضحة يمر منها الماء.
+                            اكتفاء العمال بتراكب طرفي الشريطين فوق بعضهما دون لحام حراري محكم يترك فجوة واضحة يمر منها
+                            الماء.
                         </p>
                     </div>
 
@@ -867,7 +1003,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 4. التعشيش الخرساني حول الشريط
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            ضعف الدمك والهز يترك فراغات وجيوباً هوائية تلتف حول الشريط، فتسلك المياه تلك التجاويف بسهولة.
+                            ضعف الدمك والهز يترك فراغات وجيوباً هوائية تلتف حول الشريط، فتسلك المياه تلك التجاويف
+                            بسهولة.
                         </p>
                     </div>
 
@@ -876,7 +1013,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 5. تلوث الشريط بالأتربة والزيوت
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            تراكم زيوت فك الشدات أو الغبار الكثيف على زعانف الشريط يمنع تماسك الخرسانة معه ويسمح بالارتشاح.
+                            تراكم زيوت فك الشدات أو الغبار الكثيف على زعانف الشريط يمنع تماسك الخرسانة معه ويسمح
+                            بالارتشاح.
                         </p>
                     </div>
 
@@ -885,7 +1023,8 @@
                             <i class="fas fa-times-circle text-red-600"></i> 6. عدم توسيط الشريط في الفاصل
                         </h3>
                         <p class="text-xs sm:text-sm text-red-900 leading-relaxed">
-                            غمر معظم الشريط في صبة وترك جزء ضئيل جداً للصبة التالية يضعف التثبيت ويقلل مقاومة الضغط المائي.
+                            غمر معظم الشريط في صبة وترك جزء ضئيل جداً للصبة التالية يضعف التثبيت ويقلل مقاومة الضغط
+                            المائي.
                         </p>
                     </div>
                 </div>
@@ -901,7 +1040,9 @@
                     <strong>الإجابة القاطعة هندسياً هي: لا.</strong>
                 </p>
                 <p>
-                    الوتر ستوب ليس بديلاً عن العزل المائي الشامل، بل هو عنصر تكميلي وخط دفاع داخلي محدد لنقاط الفواصل فقط. إذا تخيلنا المبنى كدرع واقٍ، فإن العزل المائي السطحي هو الغلاف الخارجي المستمر، بينما الوتر ستوب هو القفل الذي يمنع التسرب عند ثغرات ومفاصل هذا الدرع.
+                    الوتر ستوب ليس بديلاً عن العزل المائي الشامل، بل هو عنصر تكميلي وخط دفاع داخلي محدد لنقاط الفواصل
+                    فقط. إذا تخيلنا المبنى كدرع واقٍ، فإن العزل المائي السطحي هو الغلاف الخارجي المستمر، بينما الوتر
+                    ستوب هو القفل الذي يمنع التسرب عند ثغرات ومفاصل هذا الدرع.
                 </p>
                 <p>
                     لذلك، يتطلب تأمين المنشأة نظام عزل مائي متكاملاً:
@@ -911,25 +1052,32 @@
                         <li class="flex items-start gap-2">
                             <i class="fas fa-check text-primary mt-1"></i>
                             <span>
-                                في القواعد والبدرومات: يتم تركيب الوتر ستوب عند الفواصل، متبوعاً بحماية الأسطح الخرسانية الخارجية بالكامل باستخدام 
-                                <a href="/products/insulation/bitumen-membrane/" class="text-primary font-bold hover:underline">لفائف البيتومين المقاومة للماء</a>.
+                                في القواعد والبدرومات: يتم تركيب الوتر ستوب عند الفواصل، متبوعاً بحماية الأسطح الخرسانية
+                                الخارجية بالكامل باستخدام
+                                <a href="/products/insulation/bitumen-membrane/"
+                                    class="text-primary font-bold hover:underline">لفائف البيتومين المقاومة للماء</a>.
                             </span>
                         </li>
                         <li class="flex items-start gap-2">
                             <i class="fas fa-check text-primary mt-1"></i>
                             <span>
-                                في خزانات المياه والمسابح: بعد تأمين فواصل الصب، يتم دهان الأوجه الداخلية بـ 
-                                <a href="/products/insulation/cementitious-waterproofing/" class="text-primary font-bold hover:underline">العازل الاسمنتي المائي المعتمد</a>
+                                في خزانات المياه والمسابح: بعد تأمين فواصل الصب، يتم دهان الأوجه الداخلية بـ
+                                <a href="/products/insulation/cementitious-waterproofing/"
+                                    class="text-primary font-bold hover:underline">العازل الاسمنتي المائي المعتمد</a>
                                 لضمان حبس السوائل وتفادي التفاعل مع الخرسانة.
                             </span>
                         </li>
                         <li class="flex items-start gap-2">
                             <i class="fas fa-check text-primary mt-1"></i>
                             <span>
-                                يمكنك الاطلاع على كامل حلولنا في 
-                                <a href="/products/insulation/" class="text-primary font-bold hover:underline">قسم مواد العزل المائي والحراري</a>
-                                ، أو مراجعة 
-                                <a href="/blog/how-to-insulate-house-roof-jeddah/" class="text-red-700 font-bold hover:underline">دليل عزل أسطح المنازل بجدة</a> أو الاطلاع على <a href="/blog/waterproofing-materials-guide/" class="text-primary hover:underline font-bold">دليل مواد العزل المائي الشامل</a>
+                                يمكنك الاطلاع على كامل حلولنا في
+                                <a href="/products/insulation/" class="text-primary font-bold hover:underline">قسم مواد
+                                    العزل المائي والحراري</a>
+                                ، أو مراجعة
+                                <a href="/blog/how-to-insulate-house-roof-jeddah/"
+                                    class="text-red-700 font-bold hover:underline">دليل عزل أسطح المنازل بجدة</a> أو
+                                الاطلاع على <a href="/blog/waterproofing-materials-guide/"
+                                    class="text-primary hover:underline font-bold">دليل مواد العزل المائي الشامل</a>
                                 لفهم منظومة الحماية الكاملة.
                             </span>
                         </li>
@@ -951,89 +1099,129 @@
 
                 <div class="space-y-3">
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
-                            <span class="text-base sm:text-lg">هل يمكن تركيب الوتر ستوب بعد الانتهاء من صب الخرسانة؟</span>
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                            <span class="text-base sm:text-lg">هل يمكن تركيب الوتر ستوب بعد الانتهاء من صب
+                                الخرسانة؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            لا يمكن تثبيت شريط الوتر ستوب الغاطس التقليدي بعد اكتمال الصب، لأن تصميمه الهندسي يتطلب دمجه داخل الكتلة الخرسانية أثناء مرحلة الصب بحيث ينغمس نصفه في المرحلة الأولى ونصفه الآخر في المرحلة التالية. في حال نسيان تركيبه أو ظهور تسرب بعد الصب، يتم اللجوء إلى حلول علاجية كالحقن الإنشائي أو العوازل الموضعية المخصصة.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            لا يمكن تثبيت شريط الوتر ستوب الغاطس التقليدي بعد اكتمال الصب، لأن تصميمه الهندسي يتطلب دمجه
+                            داخل الكتلة الخرسانية أثناء مرحلة الصب بحيث ينغمس نصفه في المرحلة الأولى ونصفه الآخر في
+                            المرحلة التالية. في حال نسيان تركيبه أو ظهور تسرب بعد الصب، يتم اللجوء إلى حلول علاجية
+                            كالحقن الإنشائي أو العوازل الموضعية المخصصة.
                         </div>
                     </details>
 
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
-                            <span class="text-base sm:text-lg">هل يغني الوتر ستوب عن العزل المائي الخارجي أو الداخلي؟</span>
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                            <span class="text-base sm:text-lg">هل يغني الوتر ستوب عن العزل المائي الخارجي أو
+                                الداخلي؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            الوتر ستوب لا يغني بأي حال عن العزل المائي الشامل للمنشأة. دوره محدد بدقة كخط دفاع ميكانيكي داخلي مخصص لفواصل الصب فقط، بينما يتطلب حماية الهيكل الخرساني بالكامل تطبيق نظام عازل سطحي مستمر يغطي كامل المساحات الملامسة للتربة أو المياه.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            الوتر ستوب لا يغني بأي حال عن العزل المائي الشامل للمنشأة. دوره محدد بدقة كخط دفاع ميكانيكي
+                            داخلي مخصص لفواصل الصب فقط، بينما يتطلب حماية الهيكل الخرساني بالكامل تطبيق نظام عازل سطحي
+                            مستمر يغطي كامل المساحات الملامسة للتربة أو المياه.
                         </div>
                     </details>
 
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
-                            <span class="text-base sm:text-lg">ما الفرق بين شريط PVC والشريط القابل للانتفاخ (Swelling Strip)؟</span>
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                            <span class="text-base sm:text-lg">ما الفرق بين شريط PVC والشريط القابل للانتفاخ (Swelling
+                                Strip)؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            شريط PVC هو حاجز ميكانيكي مرن ذو زعانف يثبت في حديد التسليح ويُصب عليه مباشرة لقطع مسار الماء بمساره المتعرج، ويصلح لمعظم المنشآت الضخمة والمسابح والخزانات. أما الشريط القابل للانتفاخ فهو شريط مصمت يُثبت باللصق على سطح الخرسانة المتصلبة، وينتفخ ذاتياً عند ملامسته للماء ليغلق أي فراغات مجهرية بالفاصل.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            شريط PVC هو حاجز ميكانيكي مرن ذو زعانف يثبت في حديد التسليح ويُصب عليه مباشرة لقطع مسار
+                            الماء بمساره المتعرج، ويصلح لمعظم المنشآت الضخمة والمسابح والخزانات. أما الشريط القابل
+                            للانتفاخ فهو شريط مصمت يُثبت باللصق على سطح الخرسانة المتصلبة، وينتفخ ذاتياً عند ملامسته
+                            للماء ليغلق أي فراغات مجهرية بالفاصل.
                         </div>
                     </details>
 
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
                             <span class="text-base sm:text-lg">ما أهمية هز الخرسانة بعناية حول شريط الوتر ستوب؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            الدمك الخرساني الدقيق باستخدام الهزاز الميكانيكي يضمن سريان الخلطة الخرسانية وتغلغلها الكامل حول زعانف وبروزات الشريط دون ترك فراغات هوائية أو تعشيش. وإذا تُركت جيوب هوائية مجاورة للشريط، فإنها تتحول إلى ممرات سهلة ينفذ منها الماء متجاوزاً الحاجز الميكانيكي.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            الدمك الخرساني الدقيق باستخدام الهزاز الميكانيكي يضمن سريان الخلطة الخرسانية وتغلغلها الكامل
+                            حول زعانف وبروزات الشريط دون ترك فراغات هوائية أو تعشيش. وإذا تُركت جيوب هوائية مجاورة
+                            للشريط، فإنها تتحول إلى ممرات سهلة ينفذ منها الماء متجاوزاً الحاجز الميكانيكي.
                         </div>
                     </details>
 
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
                             <span class="text-base sm:text-lg">هل ينكسر الوتر ستوب بفعل حركة المبنى الطبيعية؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            صُنعت أشرطة الوتر ستوب من خامات عالية المرونة مثل مركبات كلوريد متعدد الفاينيل (PVC) أو اللدائن المطاطية المصممة لتحمل التمدد والانكماش الطبيعي للخرسانة دون تشقق أو تمزق. غير أن اختيار نوع الشريط وعرضه المناسبين يجب أن يتوافق مع توصيات المهندس المصمم وطبيعة الفاصل الإنشائي.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            صُنعت أشرطة الوتر ستوب من خامات عالية المرونة مثل مركبات كلوريد متعدد الفاينيل (PVC) أو
+                            اللدائن المطاطية المصممة لتحمل التمدد والانكماش الطبيعي للخرسانة دون تشقق أو تمزق. غير أن
+                            اختيار نوع الشريط وعرضه المناسبين يجب أن يتوافق مع توصيات المهندس المصمم وطبيعة الفاصل
+                            الإنشائي.
                         </div>
                     </details>
 
                     <details class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm group">
-                        <summary class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
-                            <span class="text-base sm:text-lg">كيف أحصل على استشارة لاختيار منتجات فواصل الصب والعزل؟</span>
+                        <summary
+                            class="flex justify-between items-center p-4 sm:p-5 font-bold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors">
+                            <span class="text-base sm:text-lg">كيف أحصل على استشارة لاختيار منتجات فواصل الصب
+                                والعزل؟</span>
                             <i class="fas fa-chevron-down text-primary transition-transform duration-300 faq-icon"></i>
                         </summary>
-                        <div class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
-                            يمكنك التواصل مباشرة مع فريق بيت ورد الفني عبر واتساب أو الاتصال الهاتفي، حيث يسعد مهندسونا بمراجعة احتياجات مشروعك في جدة وتوجيهك إلى المواد المعتمدة والمطابقة للمخططات الإنشائية لمشروعك.
+                        <div
+                            class="p-4 sm:p-5 pt-0 text-sm sm:text-base text-gray-600 border-t border-gray-100 leading-relaxed">
+                            يمكنك التواصل مباشرة مع فريق بيت ورد الفني عبر واتساب أو الاتصال الهاتفي، حيث يسعد مهندسونا
+                            بمراجعة احتياجات مشروعك في جدة وتوجيهك إلى المواد المعتمدة والمطابقة للمخططات الإنشائية
+                            لمشروعك.
                         </div>
                     </details>
                 </div>
             </section>
 
             <!-- 11) CTA ختامي -->
-            <section class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-2xl p-6 sm:p-10 text-center space-y-6 shadow-xl mt-12">
+            <section
+                class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-2xl p-6 sm:p-10 text-center space-y-6 shadow-xl mt-12">
                 <div class="max-w-2xl mx-auto space-y-3">
-                    <span class="inline-block bg-blue-700/60 text-amber-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                    <span
+                        class="inline-block bg-blue-700/60 text-amber-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
                         استشارة فنية وتوريد معتمد بجدة
                     </span>
                     <h2 class="text-2xl sm:text-3xl font-black">
                         هل تخطط لصب خزان أو بدروم وتحتاج منتجات فواصل صب معتمدة؟
                     </h2>
                     <p class="text-blue-100 text-sm sm:text-base leading-relaxed">
-                        فريق "بيت ورد" جاهز لمساعدتك في اختيار أشرطة الوتر ستوب ومواد العزل المائي المناسبة لمشروعك، وتقديم عروض أسعار تنافسية مع التوصيل الفوري لموقع العمل في جدة.
+                        فريق "بيت ورد" جاهز لمساعدتك في اختيار أشرطة الوتر ستوب ومواد العزل المائي المناسبة لمشروعك،
+                        وتقديم عروض أسعار تنافسية مع التوصيل الفوري لموقع العمل في جدة.
                     </p>
                 </div>
 
                 <div class="flex flex-wrap justify-center gap-4 pt-2">
-                    <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D9%88%D8%AA%D8%B1%20%D8%B3%D8%AA%D9%88%D8%A8" target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5" data-event="whatsapp_click">
+                    <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D9%88%D8%AA%D8%B1%20%D8%B3%D8%AA%D9%88%D8%A8"
+                        target="_blank" rel="noopener noreferrer"
+                        class="bg-green-600 hover:bg-green-700 text-white px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
+                        data-event="whatsapp_click">
                         <i class="fab fa-whatsapp text-xl"></i> تواصل عبر واتساب
                     </a>
-                    <a href="tel:+966568524590" class="bg-white hover:bg-gray-100 text-primary px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5" data-event="call_click">
+                    <a href="tel:+966568524590"
+                        class="bg-white hover:bg-gray-100 text-primary px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
+                        data-event="call_click">
                         <i class="fas fa-phone-alt"></i> اتصل بمهندسينا: 0568524590
                     </a>
-                    <a href="/products/insulation/waterstop-roll/" class="bg-blue-800 hover:bg-blue-700 text-white border border-blue-600 px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 transition-all">
+                    <a href="/products/insulation/waterstop-roll/"
+                        class="bg-blue-800 hover:bg-blue-700 text-white border border-blue-600 px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 transition-all">
                         <i class="fas fa-eye"></i> استعرض صفحة المنتج
                     </a>
                 </div>
@@ -1074,46 +1262,76 @@
                         نبني الثقة، نؤسس المستقبل
                     </p>
                     <p class="text-xs text-gray-400 leading-relaxed">
-                        مؤسسة بيت ورد المتخصصة في تجارة وتوريد مواد البناء وأنظمة العزل المائي والحراري ومواد الإيبوكسي ومعالجة الخرسانة في المملكة العربية السعودية.
+                        مؤسسة بيت ورد المتخصصة في تجارة وتوريد مواد البناء وأنظمة العزل المائي والحراري ومواد الإيبوكسي
+                        ومعالجة الخرسانة في المملكة العربية السعودية.
                     </p>
                     <div class="flex items-center gap-2 pt-2">
-                        <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://x.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                        <a href="https://www.tiktok.com/@beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="TikTok"><i class="fab fa-tiktok"></i></a>
-                        <a href="https://www.snapchat.com/add/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="Snapchat"><i class="fab fa-snapchat"></i></a>
+                        <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a https://www.tiktok.com/@beiiit_ward?lang=ar" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.tiktok.com/@beiit_ward" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.snapchat.com/add/beiit_ward" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" title="Snapchat"><i class="fab fa-snapchat"></i></a>
                     </div>
                 </div>
 
                 <!-- العمود 2: روابط سريعة -->
                 <div>
-                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">روابط سريعة</h3>
+                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">
+                        روابط سريعة</h3>
                     <ul class="space-y-2 text-sm text-gray-300">
-                        <li><a href="/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> الرئيسية</a></li>
-                        <li><a href="/products/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> جميع المنتجات</a></li>
-                        <li><a href="/about/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> من نحن</a></li>
-                        <li><a href="/services/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خدماتنا</a></li>
-                        <li><a href="/blog/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> المدونة</a></li>
-                        <li><a href="/products/insulation/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> مواد العزل</a></li>
-                        <li><a href="/blog/what-is-waterstop/" class="text-[#fabd23] font-bold transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> دليل الوتر ستوب</a></li>
-                        <li><a href="/contact/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> تواصل معنا</a></li>
+                        <li><a href="/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> الرئيسية</a></li>
+                        <li><a href="/products/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> جميع المنتجات</a></li>
+                        <li><a href="/about/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> من نحن</a></li>
+                        <li><a href="/services/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خدماتنا</a></li>
+                        <li><a href="/blog/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> المدونة</a></li>
+                        <li><a href="/products/insulation/"
+                                class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> مواد العزل</a></li>
+                        <li><a href="/blog/what-is-waterstop/"
+                                class="text-[#fabd23] font-bold transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> دليل الوتر ستوب</a></li>
+                        <li><a href="/contact/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i
+                                    class="fas fa-chevron-left text-xs text-[#fabd23]"></i> تواصل معنا</a></li>
                     </ul>
                 </div>
 
                 <!-- العمود 3: أقسام المنتجات -->
                 <div>
-                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">مجالات التوريد</h3>
+                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">
+                        مجالات التوريد</h3>
                     <ul class="space-y-2 text-sm text-gray-300">
-                        <li><a href="/products/insulation/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-tint text-xs text-[#fabd23]"></i> مواد العزل المائي والحراري</a></li>
-                        <li><a href="/products/insulation/waterstop-roll/" class="text-[#fabd23] font-bold transition flex items-center gap-2"><i class="fas fa-shield-alt text-xs text-[#fabd23]"></i> رول وتر ستوب للفواصل</a></li>
-                        <li><a href="/products/concrete-repair/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-hammer text-xs text-[#fabd23]"></i> مواد إصلاح الخرسانة والشقوق</a></li>
-                        <li><a href="/products/construction-chemicals/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-flask text-xs text-[#fabd23]"></i> الكيماويات الإنشائية والإيبوكسي</a></li>
-                        <li><a href="/products/concrete-repair/leakage-moisture-treatment/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-faucet text-xs text-[#fabd23]"></i> معالجة التسربات والرطوبة</a></li>
+                        <li><a href="/products/insulation/"
+                                class="hover:text-white transition flex items-center gap-2"><i
+                                    class="fas fa-tint text-xs text-[#fabd23]"></i> مواد العزل المائي والحراري</a></li>
+                        <li><a href="/products/insulation/waterstop-roll/"
+                                class="text-[#fabd23] font-bold transition flex items-center gap-2"><i
+                                    class="fas fa-shield-alt text-xs text-[#fabd23]"></i> رول وتر ستوب للفواصل</a></li>
+                        <li><a href="/products/concrete-repair/"
+                                class="hover:text-white transition flex items-center gap-2"><i
+                                    class="fas fa-hammer text-xs text-[#fabd23]"></i> مواد إصلاح الخرسانة والشقوق</a>
+                        </li>
+                        <li><a href="/products/construction-chemicals/"
+                                class="hover:text-white transition flex items-center gap-2"><i
+                                    class="fas fa-flask text-xs text-[#fabd23]"></i> الكيماويات الإنشائية والإيبوكسي</a>
+                        </li>
+                        <li><a href="/products/concrete-repair/leakage-moisture-treatment/"
+                                class="hover:text-white transition flex items-center gap-2"><i
+                                    class="fas fa-faucet text-xs text-[#fabd23]"></i> معالجة التسربات والرطوبة</a></li>
                     </ul>
                 </div>
 
                 <!-- العمود 4: معلومات الاتصال -->
                 <div>
-                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">اتصل بنا</h3>
+                    <h3 class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">اتصل
+                        بنا</h3>
                     <div class="space-y-3 text-xs sm:text-sm text-gray-300">
                         <div class="flex items-start gap-3">
                             <i class="fas fa-map-marker-alt text-[#fabd23] mt-1"></i>
@@ -1121,11 +1339,13 @@
                         </div>
                         <div class="flex items-center gap-3">
                             <i class="fas fa-phone text-[#fabd23]"></i>
-                            <a href="tel:+966568524590" class="hover:text-white" dir="ltr" data-event="call_click">+966 56 852 4590</a>
+                            <a href="tel:+966568524590" class="hover:text-white" dir="ltr" data-event="call_click">+966
+                                56 852 4590</a>
                         </div>
                         <div class="flex items-center gap-3">
                             <i class="fab fa-whatsapp text-green-400"></i>
-                            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="hover:text-white" dir="ltr" data-event="whatsapp_click">+966 56 852 4590</a>
+                            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer"
+                                class="hover:text-white" dir="ltr" data-event="whatsapp_click">+966 56 852 4590</a>
                         </div>
                         <div class="flex items-center gap-3">
                             <i class="fas fa-envelope text-[#fabd23]"></i>
@@ -1139,7 +1359,8 @@
                 </div>
             </div>
 
-            <div class="border-t border-gray-800 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+            <div
+                class="border-t border-gray-800 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400">
                 <p>© 2026 بيت ورد للمواد الإنشائية والعزل. جميع الحقوق محفوظة.</p>
                 <div class="flex items-center gap-4">
                     <span>جدة - المملكة العربية السعودية</span>
