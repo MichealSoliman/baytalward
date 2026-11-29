@@ -36,6 +36,7 @@
     <link rel="apple-touch-icon" href="/img/logo.webp">
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#1e3a8a">
+    <link rel="preload" as="image" href="/img/hero-3.webp" fetchpriority="high">
 
     <!-- Structured Data (Schema.org JSON-LD) -->
     <script type="application/ld+json">
@@ -1225,7 +1226,9 @@
 
         <!-- Slide 1 -->
         <div class="hero-final-slide active" id="slide-0">
-            <div class="hero-final-bg" style="background-image: url('/img/hero-3.webp');"></div>
+            <div class="hero-final-bg">
+                <img src="/img/hero-3.webp" alt="بيت ورد لمواد البناء والعزل في جدة" fetchpriority="high" decoding="sync" class="w-full h-full object-cover">
+            </div>
             <!-- إضافة طبقة الضباب -->
             <div class="hero-final-fog"></div>
             <div class="hero-final-overlay"></div>
@@ -1338,7 +1341,7 @@
             height: 800px;
             width: 100%;
             overflow: hidden;
-            background-color: #000;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
         }
 
         .hero-final-slide {
