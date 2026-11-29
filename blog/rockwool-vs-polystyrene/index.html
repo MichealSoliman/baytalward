@@ -687,13 +687,105 @@
         </div>
     </div>
 
-    <!-- Lightbox Overlay -->
+    <!-- Floating WhatsApp & Call Buttons -->
+    <div class="fixed bottom-6 left-6 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%81%D9%86%D9%8A%D8%A9%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%B2%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A"
+            target="_blank" rel="noopener noreferrer"
+            class="flex items-center justify-center w-14 h-14 rounded-full bg-green-500 text-white shadow-2xl hover:scale-110 transition duration-300"
+            aria-label="تواصل فوري عبر واتساب" data-event="whatsapp_click">
+            <i class="fab fa-whatsapp text-3xl"></i>
+        </a>
+        <a href="tel:+966568524590"
+            class="flex items-center justify-center w-14 h-14 rounded-full bg-gray-900 text-white shadow-2xl hover:scale-110 transition duration-300"
+            aria-label="اتصال هاتف مباشر" data-event="call_click">
+            <i class="fas fa-phone-alt text-xl"></i>
+        </a>
+    </div>
 
-    
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- العمود 1: الشعار والتعريف -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="/img/logo.webp" alt="بيت ورد" class="w-14 h-14 object-contain" width="56" height="56">
+                        <div>
+                            <div class="text-2xl font-black text-[#ba1c1c] leading-tight">بيت ورد</div>
+                            <p class="text-xs font-bold text-[#fabd23]">للمواد الإنشائية والعزل</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed italic border-r-2 border-red-700 pr-3">
+                        نبني الثقة، نؤسس المستقبل
+                    </p>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        مؤسسة بيت ورد المتخصصة في تجارة وتوريد مواد البناء وأنظمة العزل المائي والحراري ومواد الإيبوكسي ومعالجة وإصلاح الخرسانة في المملكة العربية السعودية.
+                    </p>
+                    <div class="flex items-center gap-2 pt-2">
+                        <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" target="_blank" rel="noopener noreferrer" class="social-btn" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.snapchat.com/add/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" title="Snapchat"><i class="fab fa-snapchat"></i></a>
+                    </div>
+                </div>
 
+                <!-- العمود 2: روابط سريعة -->
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">روابط سريعة</div>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> الرئيسية</a></li>
+                        <li><a href="/about/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> من نحن</a></li>
+                        <li><a href="/services/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خدماتنا</a></li>
+                        <li><a href="/products/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> منتجاتنا</a></li>
+                        <li><a href="/blog/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> المدونة</a></li>
+                        <li><a href="/contact/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> تواصل معنا</a></li>
+                        <li><a href="/sitemap.xml" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خريطة الموقع</a></li>
+                    </ul>
+                </div>
 
-    <!-- Mobile Menu Overlay -->
-    
+                <!-- العمود 3: أقسام المنتجات -->
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">مجالات التوريد</div>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="/products/insulation/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-shield-alt text-xs text-[#fabd23]"></i> مواد العزل</a></li>
+                        <li><a href="/products/insulation/rockwool/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-mountain text-xs text-[#fabd23]"></i> الصوف الصخري</a></li>
+                        <li><a href="/products/insulation/polystyrene-insulation-boards/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-th-large text-xs text-[#fabd23]"></i> ألواح البولسترين</a></li>
+                        <li><a href="/products/concrete-repair/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-tools text-xs text-[#fabd23]"></i> مواد الإصلاح</a></li>
+                        <li><a href="/products/construction-chemicals/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-flask text-xs text-[#fabd23]"></i> الكيماويات الإنشائية</a></li>
+                    </ul>
+                </div>
+
+                <!-- العمود 4: معلومات الاتصال -->
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">تواصل معنا</div>
+                    <div class="space-y-3 text-xs sm:text-sm text-gray-300">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-[#fabd23] mt-1"></i>
+                            <p>المملكة العربية السعودية، جدة، حي النزهة، طريق المدينة، مجمع مدينة البناء، معرض B50</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-phone text-[#fabd23]"></i>
+                            <a href="tel:+966568524590" class="hover:text-white" dir="ltr" data-event="call_click">+966 56 852 4590</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-green-400"></i>
+                            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="hover:text-white" dir="ltr" data-event="whatsapp_click">+966 56 852 4590</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-[#fabd23]"></i>
+                            <a href="mailto:sales@baytalward.com" class="hover:text-white">sales@baytalward.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>© 2026 بيت ورد للمواد الإنشائية والعزل. جميع الحقوق محفوظة.</p>
+                <div class="flex items-center gap-4">
+                    <span>جدة - المملكة العربية السعودية</span>
+                </div>
+            </div>
+        </div>
     </footer>
 
     <!-- Interactive Scripts -->
@@ -703,30 +795,9 @@
             const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
             const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
             const scrolled = (winScroll / height) * 100;
-            document.getElementById('progressBar').style.width = scrolled + '%';
+            const bar = document.getElementById('progressBar');
+            if (bar) bar.style.width = scrolled + '%';
         });
-
-        // Mobile Menu Drawer Controls
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const closeMobileMenuBtn = document.getElementById('closeMobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const menuOverlay = document.getElementById('menuOverlay');
-
-        function openMenu() {
-            mobileMenu.classList.add('active');
-            menuOverlay.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeMenu() {
-            mobileMenu.classList.remove('active');
-            menuOverlay.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-
-        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMenu);
-        if (closeMobileMenuBtn) closeMobileMenuBtn.addEventListener('click', closeMenu);
-        if (menuOverlay) menuOverlay.addEventListener('click', closeMenu);
     </script>
     
 
