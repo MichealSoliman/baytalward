@@ -9,8 +9,6 @@
     <!-- SEO Meta Tags -->
     <meta name="description"
         content="مؤسسة بيت ورد الرائدة في تجارة وتوريد مواد البناء وأنظمة العزل المائي والحراري ومواد الإيبوكسي ومعالجة الخرسانة بأعلى معايير الجودة في المملكة العربية السعودية.">
-    <meta name="keywords"
-        content="بيت ورد, مواد بناء, عزل مائي, عزل حراري, لفائف بيتومين, ايبوكسي, معالجة خرسانة, سيكا, فوسام, سافيتو, عزل اسطح, السعودية, جدة">
     <meta name="robots" content="index, follow">
     <meta name="author" content="بيت ورد">
     <link rel="canonical" href="https://beit-ward.com/">
@@ -43,42 +41,59 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeAndConstructionBusiness",
-      "name": "بيت ورد لمواد البناء والعزل",
-      "image": "https://beit-ward.com/img/logo.webp",
-      "url": "https://beit-ward.com",
-      "telephone": "+966568524590",
-      "email": "sales@baytalward.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "جدة",
-        "addressCountry": "SA"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 21.6200166,
-        "longitude": 39.1558525
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Saturday",
-          "Sunday",
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday"
-        ],
-        "opens": "08:00",
-        "closes": "22:00"
-      },
-      "sameAs": [
-        "https://www.instagram.com/beiit_ward",
-        "https://x.com/beiit_ward",
-        "https://www.tiktok.com/@beiiit_ward?lang=ar",
-        "https://www.snapchat.com/add/beiit_ward"
-      ],
-      "priceRange": "$$"
+      "@graph": [
+        {
+          "@type": ["LocalBusiness", "HardwareStore"],
+          "@id": "https://beit-ward.com/#store",
+          "name": "بيت ورد لمواد البناء والعزل",
+          "image": "https://beit-ward.com/img/logo.webp",
+          "url": "https://beit-ward.com/",
+          "telephone": "+966568524590",
+          "email": "sales@baytalward.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "حي النزهة، طريق المدينة، مجمع مدينة البناء، معرض B50",
+            "addressLocality": "جدة",
+            "addressRegion": "منطقة مكة المكرمة",
+            "addressCountry": "SA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 21.6200166,
+            "longitude": 39.1558525
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Sunday",
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "opens": "08:00",
+              "closes": "17:00"
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/beiit_ward",
+            "https://x.com/beiit_ward",
+            "https://www.tiktok.com/@beiiit_ward?lang=ar",
+            "https://www.snapchat.com/add/beiit_ward"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://beit-ward.com/#website",
+          "url": "https://beit-ward.com/",
+          "name": "بيت ورد لمواد البناء والعزل",
+          "inLanguage": "ar-SA",
+          "publisher": {
+            "@id": "https://beit-ward.com/#store"
+          }
+        }
+      ]
     }
     </script>
     <link rel="stylesheet" href="/dist/output.css">
@@ -404,7 +419,7 @@
                 <span><i class="fas fa-envelope ml-2"></i> sales@baytalward.com</span>
             </div>
             <div class="text-center">
-                افضل مؤسسة مواد بناء وتشطيب وعزل
+                مؤسسة مواد بناء وتشطيب وعزل في جدة
             </div>
         </div>
     </div>
@@ -867,11 +882,11 @@
             // مواد العزل
             bitumen_rolls: {
                 title: "لفائف البيتومين",
-                description: "لفائف بيتومين عازلة للماء بجودة عالية ومقاومة للحرارة والرطوبة. مثالية لعزل الأسطح والأساسات.",
+                description: "لفائف بيتومين عازلة للماء ومقاومة للحرارة والرطوبة، مناسبة لعزل الأسطح والأساسات.",
                 category: "مواد العزل",
-                specs: "سمك 3-4 مم، عرض 1م، طول 10م، مقاومة عالية",
+                specs: "تتوفر بسماكات ومقاسات متنوعة حسب الحاجة",
                 applications: "عزل الأسطح، الأساسات، الحمامات، المسابح",
-                quality: "مطابقة للمواصفات العالمية",
+                quality: "مخصصة لأعمال العزل المائي",
                 image: "./img/Bitumen-rolls.webp"
             },
             cement_material: {
@@ -945,11 +960,11 @@
             },
             primer: {
                 title: "البرايمر",
-                description: "برايمر عالي الجودة لتحضير الأسطح قبل الطلاء. يضمن التصاق ممتاز للدهانات.",
+                description: "برايمر لتأسيس الأسطح قبل العزل أو الطلاء لتحسين الالتصاق.",
                 category: "المواد الأخرى",
-                specs: "تغطية 10-12 م²/لتر، وقت جفاف 2-4 ساعات",
+                specs: "مادة تأسيس وسد مسامات الأسطح",
                 applications: "الأسطح الخرسانية، المعدنية، الخشبية",
-                quality: "مقاوم للقلوية والرطوبة",
+                quality: "تحضير وتأسيس الأسطح",
                 image: "./img/Primer.webp"
             },
             bond: {
@@ -981,11 +996,11 @@
             },
             fiber_mesh: {
                 title: "شبك لياسة فايبر",
-                description: "شبك لياسة من الألياف الزجاجية لتقوية الطبقات ومنع التشققات.",
+                description: "شبك لياسة من الألياف الزجاجية لتقوية الطبقات والحد من التشققات.",
                 category: "المواد الأخرى",
-                specs: "مقاس شبكة 5×5 مم، مقاوم للقلوية، خفيف الوزن",
+                specs: "شبك فايبر مقاوم للقلوية وخفيف الوزن",
                 applications: "اللياسة الخارجية والداخلية، الإصلاحات",
-                quality: "زيادة المتانة بنسبة 30%",
+                quality: "يدعم تماسك طبقات اللياسة",
                 image: "./img/Fiber-plastering-mesh.webp"
             },
             roll_mesh: {
@@ -1037,11 +1052,11 @@
             },
             fosam: {
                 title: "جميع مواد فوسام",
-                description: "مجموعة متكاملة من منتجات فوسام للبناء والتشطيبات بجودة عالمية.",
+                description: "مجموعة متكاملة من منتجات فوسام للبناء والتشطيبات.",
                 category: "قسم مواد البناء والتشطيب",
                 specs: "جبس، معجون، مواد لاصقة، دهانات",
                 applications: "جميع مراحل البناء والتشطيب",
-                quality: "علامة تجارية معروفة",
+                quality: "تشكيلة متنوعة لمشاريع البناء",
                 image: "./img/Fossam-materials.webp"
             }
         };
@@ -1152,6 +1167,10 @@
         // Event Listeners for Product Links
         productLinks.forEach(link => {
             link.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href && href !== '#') {
+                    return;
+                }
                 e.preventDefault();
                 e.stopPropagation();
 
@@ -1218,30 +1237,12 @@
                 <div class="animate-item delay-2 w-24 h-1 bg-gradient-to-l from-red-500 to-amber-500 my-6"></div>
                 <div class="animate-item delay-3">
                     <p class="hero-final-desc">
-                        <span class="text-white font-bold">بيت ورد</span> - مؤسسة رائدة في مجال مواد البناء والعزل لأكثر
-                        من 50 عاماً. نقدم حلولاً متكاملة من جميع مواد البناء ومواد العزل الحراري والصوتي.
+                        <span class="text-white font-bold">بيت ورد</span> - مؤسسة متخصصة في توريد مواد البناء والعزل في جدة. نقدم حلولاً متكاملة من مواد البناء ومواد العزل المائي والحراري والصوتي.
+                    </p>
                 </div>
                 <div class="animate-item delay-4 flex flex-wrap gap-4 mb-10">
                     <a href="/products/" class="btn-primary">منتجاتنا</a>
                     <a href="https://wa.me/966568524590" class="btn-secondary">طلب عرض سعر</a>
-                </div>
-                <div class="animate-item delay-5 grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div class="stat-card">
-                        <div class="text-2xl font-bold text-white">50+</div>
-                        <div class="text-xs text-gray-300">سنة خبرة</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="text-2xl font-bold text-white">1200+</div>
-                        <div class="text-xs text-gray-300">مشروع ناجح</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="text-2xl font-bold text-white">500+</div>
-                        <div class="text-xs text-gray-300">عميل راضي</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="text-2xl font-bold text-white">ISO</div>
-                        <div class="text-xs text-gray-300">جودة معتمدة</div>
-                    </div>
                 </div>
             </div>
         </div>
@@ -1258,12 +1259,11 @@
                 </div>
                 <div class="animate-item delay-2 w-24 h-1 bg-gradient-to-l from-red-500 to-amber-500 my-6"></div>
                 <div class="animate-item delay-3">
-                    <p class="hero-final-desc">نقدم أفضل تقنيات العزل التي تضمن حماية منشآتكم وتوفير الطاقة، مع الالتزام
-                        التام بالمواصفات القياسية السعودية.</p>
+                    <p class="hero-final-desc">نوفر تقنيات ومواد العزل التي تساعد في حماية منشآتكم وتقليل انتقال الحرارة، وفق المواصفات الفنية للمنتجات.</p>
                 </div>
                 <div class="animate-item delay-4 flex flex-wrap gap-4">
-                    <a href="tel:0568524590" class="btn-primary">خدمات العزل</a>
-                    <a href="https://wa.me/966568524590" class="btn-secondary">استشارة مجانية</a>
+                    <a href="/products/insulation/" class="btn-primary">مواد العزل</a>
+                    <a href="https://wa.me/966568524590" class="btn-secondary">استشارة فنية</a>
                 </div>
             </div>
         </div>
@@ -1276,12 +1276,11 @@
             <div class="hero-final-overlay"></div>
             <div class="hero-final-content">
                 <div class="animate-item delay-1">
-                    <h1 class="hero-final-title">جودة <span class="text-[#dc2626]">لا تضاهى</span><br>في كل تفصيلة</h1>
+                    <h1 class="hero-final-title">خيارات <span class="text-[#dc2626]">متنوعة</span><br>في كل تفصيلة</h1>
                 </div>
                 <div class="animate-item delay-2 w-24 h-1 bg-gradient-to-l from-red-500 to-amber-500 my-6"></div>
                 <div class="animate-item delay-3">
-                    <p class="hero-final-desc">من الحديد الإنشائي إلى أدق تفاصيل التشطيب، نحن نضمن لك مواد بناء تدوم
-                        طويلاً وتتحمل أقسى الظروف.</p>
+                    <p class="hero-final-desc">من مواد التأسيس إلى تفاصيل التشطيب، نوفر لك مواد بناء وعزل تلبي احتياجات مشروعك.</p>
                 </div>
                 <div class="animate-item delay-4 flex flex-wrap gap-4">
                     <a href="tel:0568524590" class="btn-primary">تواصل معنا</a>
@@ -1577,17 +1576,16 @@
                         من نحن
                     </div>
                     <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800 mb-6 leading-tight delay-2">
-                        مؤسستك الموثقة في<br />
+                        مؤسستك المتخصصة في<br />
                         <span class="gradient-text">مواد البناء والعزل</span>
                     </h2>
                     <p class="text-gray-600 text-lg leading-relaxed mb-6 delay-3">
-                        بيت ورد هي واحدة من أبرز المؤسسات الرائدة في مجال توريد مواد البناء والعزل في المملكة العربية
-                        السعودية.
-                        منذ تأسيسنا ، نفخر بتقديم أعلى معايير الجودة والخدمة لعملائنا.
+                        بيت ورد مؤسسة متخصصة في مجال توريد مواد البناء والعزل في جدة، المملكة العربية السعودية،
+                        ونحرص على تقديم منتجات متوافقة مع احتياجات المشاريع الإنشائية.
                     </p>
                     <p class="text-gray-600 text-lg leading-relaxed mb-8 delay-4">
-                        نحن نخدم أكثر من 160 موقعاً على مستوى المملكة، ونوفر مجموعة شاملة من المنتجات التي تلبي
-                        جميع احتياجات مشاريع البناء من كافة المواد الازمة.
+                        نوفر مجموعة شاملة من المنتجات التي تلبي احتياجات مشاريع البناء والتشطيب والعزل من المواد
+                        الأساسية والتكميلية.
                     </p>
 
                     <!-- قائمة المميزات مع تحريك متدرج -->
@@ -1598,8 +1596,8 @@
                                 <i class="fas fa-check text-xl"></i>
                             </div>
                             <div class="transform transition-all duration-500 delay-100">
-                                <h4 class="font-bold text-gray-800 mb-1">منتجات عالية الجودة</h4>
-                                <p class="text-gray-600">نوفر أفضل المنتجات من علامات تجارية موثوقة ومعتمدة دولياً</p>
+                                <h4 class="font-bold text-gray-800 mb-1">منتجات متنوعة</h4>
+                                <p class="text-gray-600">نوفر مجموعة من مواد البناء والعزل لمختلف التطبيقات الإنشائية</p>
                             </div>
                         </div>
 
@@ -1609,8 +1607,8 @@
                                 <i class="fas fa-truck text-xl"></i>
                             </div>
                             <div class="transform transition-all duration-500 delay-200">
-                                <h4 class="font-bold text-gray-800 mb-1">توصيل سريع وموثوق</h4>
-                                <p class="text-gray-600">شبكة توزيع واسعة تضمن وصول طلباتك في الوقت المحدد</p>
+                                <h4 class="font-bold text-gray-800 mb-1">تنسيق التوريد</h4>
+                                <p class="text-gray-600">نرتب توفير وتجهيز الطلبات بالتنسيق مع فريق المبيعات حسب موقع المشروع</p>
                             </div>
                         </div>
 
@@ -1620,17 +1618,17 @@
                                 <i class="fas fa-users text-xl"></i>
                             </div>
                             <div class="transform transition-all duration-500 delay-300">
-                                <h4 class="font-bold text-gray-800 mb-1">فريق خبراء محترف</h4>
-                                <p class="text-gray-600">أكثر من 600 استشاري متخصص لمساعدتك في اختيار المنتجات المناسبة
+                                <h4 class="font-bold text-gray-800 mb-1">فريق استشارات فنية</h4>
+                                <p class="text-gray-600">فريق متخصص لمساعدتك في اختيار المنتجات المناسبة لاحتياج مشروعك
                                 </p>
                             </div>
                         </div>
                     </div>
 
                     <!-- الزر مع تأثير خاص -->
-                    <a href="tel:0568524590"
+                    <a href="/about/"
                         class="scroll-animate delay-5 bg-red-700 hover:bg-red-800 text-white px-8 py-3 rounded-lg font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105 inline-block transform hover:-translate-y-1 active:scale-95">
-                        <i class="fas fa-phone-alt ml-2"></i> اعرف المزيد عنا
+                        <i class="fas fa-info-circle ml-2"></i> اعرف المزيد عنا
                     </a>
                 </div>
             </div>
@@ -1756,8 +1754,8 @@
 
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">خدماتنا الاحترافية</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto text-lg">نقدم حلولاً متكاملة تلبي كافة احتياجاتكم في قطاع
-                    البناء والمقاولات بأعلى معايير الجودة.</p>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">نقدم حلولاً متكاملة تلبي احتياجاتكم في قطاع
+                    البناء والمقاولات.</p>
             </div>
 
             <div class="services-grid">
@@ -1771,8 +1769,7 @@
                         </div>
                         <div class="p-6">
                             <h3>توريد مواد البناء</h3>
-                            <p>نوفر أجود أنواع مواد البناء الأساسية والتكميلية من أفضل المصادر العالمية والمحلية بأسعار
-                                تنافسية.</p>
+                            <p>نوفر مواد البناء الأساسية والتكميلية من مصادر محلية وخارجية بأسعار تنافسية.</p>
 
                             <div class="flex gap-3">
                                 <a href="tel:0568524590" class="serv-v3-btn-call">
@@ -1841,7 +1838,7 @@
                         </div>
                         <div class="p-6">
                             <h3>أدوات العزل المتكاملة</h3>
-                            <p>نوفر أحدث أدوات العزل الحراري والمائي والصوتي التي تضمن حماية المباني من تسربات المياه
+                            <p>نوفر أدوات ومواد العزل الحراري والمائي والصوتي التي تساعد في حماية المباني من تسربات المياه
                                 ودرجات الحرارة المرتفعة.</p>
 
                             <div class="flex gap-3">
@@ -2278,14 +2275,16 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">لفائف البيتومين</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/bitumen-membrane/" class="hover:text-red-700 transition">لفائف البيتومين</a>
+                                </h3>
                                 <p class="product-description">
-                                    لفائف عازلة للماء بجودة عالية، مقاومة للحرارة والرطوبة. مثالية لعزل الأسطح والأساسات
+                                    لفائف عازلة للماء مقاومة للرطوبة والحرارة، مناسبة لعزل الأسطح والأساسات
                                     والمباني.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/bitumen-membrane/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2301,13 +2300,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">المادة الاسمنتية العازلة</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/cementitious-waterproofing/" class="hover:text-red-700 transition">المادة الاسمنتية العازلة</a>
+                                </h3>
                                 <p class="product-description">
-                                    مادة اسمنتية عازلة للحرارة والرطوبة، سهلة التطبيق ومقاومة للعوامل الجوية.
+                                    مادة اسمنتية للعزل المائي، سهلة التطبيق وتناسب الأسطح الخرسانية والأماكن الرطبة.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/cementitious-waterproofing/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2323,13 +2324,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">العازل المطاطي</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/rubber-waterproofing/" class="hover:text-red-700 transition">العازل المطاطي</a>
+                                </h3>
                                 <p class="product-description">
-                                    عازل مطاطي مرن ومقاوم للماء، مثالي للأسطح المعرضة للتقلبات الحرارية.
+                                    عازل مطاطي مرن ومقاوم للماء، مناسب للأسطح المعرضة للتقلبات الحرارية.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/rubber-waterproofing/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2345,13 +2348,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">رول وتر ستوب</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/waterstop-roll/" class="hover:text-red-700 transition">رول وتر ستوب</a>
+                                </h3>
                                 <p class="product-description">
-                                    رول عالي الجودة لمنع تسرب المياه في الفواصل الإنشائية والمباني والمنشآت.
+                                    رول مخصص لمنع تسرب المياه في الفواصل الإنشائية والمباني والمنشآت.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/waterstop-roll/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2368,13 +2373,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">لوحة العزل الحراري من البولسترين</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/polystyrene-insulation-boards/" class="hover:text-red-700 transition">لوحة العزل الحراري من البولسترين</a>
+                                </h3>
                                 <p class="product-description">
-                                    ألواح عزل حراري ممتازة، توفر عزل حراري فعال وتوفير في استهلاك الطاقة.
+                                    ألواح عزل حراري للأسطح والجدران تساعد على تقليل انتقال الحرارة.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/polystyrene-insulation-boards/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2390,13 +2397,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">الصوف الصخري</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/rockwool/" class="hover:text-red-700 transition">الصوف الصخري</a>
+                                </h3>
                                 <p class="product-description">
-                                    صوف صخري عازل للحرارة والصوت، مقاوم للحريق والرطوبة، مناسب لجميع الأغراض.
+                                    صوف صخري للعزل الحراري والصوتي حسب نوع المنتج ونشرته، ويناسب الجدران والأسقف والمنشآت.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/rockwool/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2412,13 +2421,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">البيتومين (الزفت)</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/insulation/bitumen/" class="hover:text-red-700 transition">البيتومين (الزفت)</a>
+                                </h3>
                                 <p class="product-description">
-                                    بيتومين عالي الجودة للعزل المائي، مقاوم للعوامل الجوية والتآكل والصدا.
+                                    بيتومين للعزل المائي، مناسب للأساسات والجدران المدفونة ومقاوم للرطوبة.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/insulation/bitumen/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2468,8 +2479,7 @@
                                         class="hover:text-red-700 transition">إصلاح الشقوق والتصدعات</a>
                                 </h3>
                                 <p class="product-description">
-                                    مواد متخصصة لمعالجة شقوق الخرسانة وإيقاف تمددها
-                                    مع ضمان قوة تماسك عالية.
+                                    مواد متخصصة لمعالجة شقوق الخرسانة وحشوها حسب نوع الشق وسببه، ويُنصح بالفحص الهندسي للشقوق الإنشائية.
                                 </p>
                                 <a href="/products/concrete-repair/crack-repair-materials/" class="prod-carousel-btn">
                                     <i class="fas fa-eye ml-2"></i>
@@ -2494,8 +2504,7 @@
                                         class="hover:text-red-700 transition">معالجة التسربات والرطوبة</a>
                                 </h3>
                                 <p class="product-description">
-                                    حلول فعالة لعزل المياه ومعالجة الرطوبة
-                                    وحماية المباني من التلف المستقبلي.
+                                    مواد لمعالجة التسربات والرطوبة بعد تحديد مصدرها، مع استشارة فنية.
                                 </p>
                                 <a href="/products/concrete-repair/leakage-moisture-treatment/"
                                     class="prod-carousel-btn">
@@ -2603,13 +2612,15 @@
                                 </button>
                             </div>
                             <div class="content-container">
-                                <h3 class="product-title">البرايمر</h3>
+                                <h3 class="product-title">
+                                    <a href="/products/construction-chemicals/primer/" class="hover:text-red-700 transition">البرايمر</a>
+                                </h3>
                                 <p class="product-description">
-                                    برايمر عالي الجودة لتحضير الأسطح قبل الطلاء، يضمن التصاق ممتاز للدهانات.
+                                    برايمر لتأسيس الأسطح الخرسانية والمعدنية قبل العزل أو الطلاء لتحسين الالتصاق.
                                 </p>
-                                <a href="tel:0568524590" class="prod-carousel-btn">
-                                    <i class="fas fa-phone-alt ml-2"></i>
-                                    اطلب المنتج
+                                <a href="/products/construction-chemicals/primer/" class="prod-carousel-btn">
+                                    <i class="fas fa-eye ml-2"></i>
+                                    عرض التفاصيل
                                 </a>
                             </div>
                         </div>
@@ -2784,7 +2795,7 @@
                 <div>
                     <h2 class="prod-carousel-section-title">قسم مواد البناء والتشطيب</h2>
                     <p class="prod-carousel-section-desc">
-                        مواد بناء وتشطيب أساسية لمشاريعك بجودة عالمية وأسعار منافسة وضمان على المنتجات
+                        مواد بناء وتشطيب أساسية لمشاريعك بتشكيلة متنوعة وأسعار منافسة
                     </p>
                 </div>
                 <div class="flex gap-3">
@@ -2855,7 +2866,7 @@
                             <div class="content-container">
                                 <h3 class="product-title">جميع مواد فوسام</h3>
                                 <p class="product-description">
-                                    مجموعة متكاملة من منتجات فوسام للبناء والتشطيبات بجودة عالمية وموثوقة.
+                                    مجموعة متكاملة من منتجات فوسام للبناء والتشطيبات لتلبية احتياجات المشاريع.
                                 </p>
                                 <a href="tel:0568524590" class="prod-carousel-btn">
                                     <i class="fas fa-phone-alt ml-2"></i>
@@ -3185,175 +3196,6 @@
     </style>
 
 
-    <section class="final-stats-section py-20 px-4 border-t border-gray-50">
-        <div class="max-w-7xl mx-auto">
-
-            <!-- Top Stats Row -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-20 text-center">
-                <div>
-                    <div class="final-stat-number">+1500</div>
-                    <div class="final-stat-label">عميل يثق بنا</div>
-                </div>
-                <div>
-                    <div class="final-stat-number">+250</div>
-                    <div class="final-stat-label">مشروع تم تنفيذه</div>
-                </div>
-                <div>
-                    <div class="final-stat-number">20</div>
-                    <div class="final-stat-label">عاماً من التميز</div>
-                </div>
-                <div>
-                    <div class="final-stat-number">+50</div>
-                    <div class="final-stat-label">ماركة عالمية</div>
-                </div>
-            </div>
-
-            <!-- Partners with Side Content -->
-            <div class="bg-gray-50 rounded-3xl p-8 md:p-12 flex flex-col lg:flex-row items-center gap-12">
-
-                <!-- Side Content -->
-                <div class="lg:w-1/3 text-right">
-                    <span class="content-badge">شركاؤنا</span>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">نتعاون مع الأفضل عالمياً</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        نحن فخورون بشراكتنا مع نخبة من العلامات التجارية الرائدة التي تضمن لعملائنا الحصول على أعلى
-                        معايير الجودة والمتانة في كل منتج نقدمه.
-                    </p>
-                </div>
-
-                <!-- Infinite Slider -->
-                <div class="lg:w-2/3 w-full">
-                    <div class="partners-container">
-                        <div class="partners-fade-overlay fade-right"></div>
-                        <div class="partners-fade-overlay fade-left"></div>
-
-                        <div class="partners-track">
-                            <!-- Original Logos -->
-                            <div class="partner-item"><img src="./img/download.webp" alt="Brand A"></div>
-                            <div class="partner-item"><img src="./img/dowsil.webp" alt="Brand B"></div>
-                            <div class="partner-item"><img src="./img/national.webp" alt="Brand C"></div>
-                            <div class="partner-item"><img src="./img/saveto.webp" alt="Brand D"></div>
-                            <div class="partner-item"><img src="./img/sika.webp" alt="Brand E"></div>
-                            <div class="partner-item"><img src="./img/tremco.webp" alt="Brand F"></div>
-
-                            <!-- Duplicated Logos for Seamless Loop -->
-                            <div class="partner-item"><img src="./img/download.webp" alt="Brand A"></div>
-                            <div class="partner-item"><img src="./img/dowsil.webp" alt="Brand B"></div>
-                            <div class="partner-item"><img src="./img/national.webp" alt="Brand C"></div>
-                            <div class="partner-item"><img src="./img/saveto.webp" alt="Brand D"></div>
-                            <div class="partner-item"><img src="./img/sika.webp" alt="Brand E"></div>
-                            <div class="partner-item"><img src="./img/tremco.webp" alt="Brand F"></div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-    <style>
-        /* body {
-            font-family: 'Tajawal', sans-serif;
-        } */
-
-        /* Unique namespace */
-        .final-stats-section {
-            background-color: #ffffff;
-            overflow: hidden;
-        }
-
-        .final-stat-number {
-            color: #991b1b;
-            font-weight: 800;
-            font-size: 3rem;
-            line-height: 1;
-        }
-
-        .final-stat-label {
-            color: #6b7280;
-            font-size: 0.875rem;
-            margin-top: 0.5rem;
-        }
-
-        /* Seamless Infinite Scroll */
-        @keyframes infiniteScroll {
-            from {
-                transform: translateX(0);
-            }
-
-            to {
-                transform: translateX(50%);
-            }
-
-            /* Move by half because we duplicated the content */
-        }
-
-        .partners-container {
-            position: relative;
-            width: 100%;
-            overflow: hidden;
-            padding: 1rem 0;
-        }
-
-        .partners-track {
-            display: flex;
-            width: max-content;
-            animation: infiniteScroll 20s linear infinite;
-            gap: 3rem;
-            padding: 20px;
-        }
-
-        .partner-item {
-            flex-shrink: 0;
-            width: 140px;
-            height: 60px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            opacity: 0.5;
-            transition: all 0.3s ease;
-        }
-
-        .partner-item:hover {
-            filter: grayscale(0%);
-            opacity: 1;
-            transform: scale(1.1);
-        }
-
-        /* Gradient Overlays for smooth edges */
-        .partners-fade-overlay {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            width: 100px;
-            z-index: 2;
-            pointer-events: none;
-        }
-
-        .fade-right {
-            right: 0;
-            background: linear-gradient(to left, white, transparent);
-        }
-
-        .fade-left {
-            left: 0;
-            background: linear-gradient(to right, white, transparent);
-        }
-
-        .content-badge {
-            background-color: #fef2f2;
-            color: #991b1b;
-            padding: 4px 12px;
-            border-radius: 6px;
-            font-size: 0.75rem;
-            font-weight: 700;
-            display: inline-block;
-            margin-bottom: 1rem;
-        }
-    </style>
-
-
     <!-- قسم لماذا تختارنا -->
     <section class="wcu-section py-20 px-4">
         <!-- Decorative Background Blobs -->
@@ -3378,12 +3220,12 @@
 
                 <!-- Left Content: Text -->
                 <div class="wcu-text-content">
-                    <span class="wcu-badge">لماذا نحن الأفضل؟</span>
-                    <h2 class="wcu-title">نحن نقدم الجودة التي تستحقها لمشاريعك</h2>
+                    <span class="wcu-badge">لماذا تختار بيت ورد؟</span>
+                    <h2 class="wcu-title">نوفر المواد المناسبة لمشاريعك</h2>
                     <div class="wcu-accent-line"></div>
                     <p class="text-gray-600 text-lg mb-8 leading-relaxed">
-                        نحن لسنا مجرد مورد لمواد البناء، بل نحن شركاؤك في النجاح. نلتزم بتقديم أفضل المنتجات العالمية مع
-                        خدمة عملاء استثنائية تضمن سير عملك بسلاسة ودقة.
+                        نحن مورد متخصص لمواد البناء والعزل في جدة، نحرص على توفير منتجات مناسبة لمشاريعك مع
+                        خدمة عملاء ومتابعة تساعد في سير أعمالك بسلاسة ودقة.
                     </p>
 
                     <div class="space-y-6">
@@ -3396,9 +3238,8 @@
                                 </svg>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-900">خبرة تمتد لأكثر من 20 عاماً</h4>
-                                <p class="text-gray-500 text-sm">نمتلك المعرفة العميقة باحتياجات السوق المحلي والمعايير
-                                    الدولية.</p>
+                                <h4 class="font-bold text-gray-900">تشكيلة متكاملة من المواد</h4>
+                                <p class="text-gray-500 text-sm">نوفر مواد العزل والإصلاح والكيماويات الإنشائية في مكان واحد.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
@@ -3411,15 +3252,15 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900">دعم فني متواصل</h4>
-                                <p class="text-gray-500 text-sm">فريقنا متاح دائماً للإجابة على استفساراتكم وتقديم
-                                    الاستشارات الفنية.</p>
+                                <p class="text-gray-500 text-sm">فريقنا متاح للإجابة على استفساراتكم وتقديم
+                                    المشورة الفنية.</p>
                             </div>
                         </div>
                     </div>
 
-                    <a href="tel:0568524590"
+                    <a href="/products/"
                         class="mt-10 inline-flex items-center bg-gray-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-red-800 transition-colors duration-300 shadow-lg gap-3">
-                        اكتشف المزيد
+                        استعرض المنتجات
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2">
                             <line x1="19" y1="12" x2="5" y2="12"></line>
@@ -3439,9 +3280,8 @@
                                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                             </svg>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">جودة مضمونة</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">جميع منتجاتنا تخضع لفحوصات دقيقة لضمان مطابقتها
-                            لأعلى المواصفات العالمية.</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">مواصفات واضحة</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">نوفر منتجات ببيانات ونشرات فنية واضحة لمساعدتك في اختيار المادة المناسبة لمشروعك.</p>
                     </div>
 
                     <!-- Card 2 -->
@@ -3455,9 +3295,8 @@
                                 <circle cx="18.5" cy="18.5" r="2.5"></circle>
                             </svg>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">توصيل سريع</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">نمتلك أسطول نقل مجهز لضمان وصول طلباتكم في
-                            الوقت المحدد أينما كنتم.</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">تنسيق الطلبات</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">نعمل على تجهيز وتنسيق طلبات المشاريع في جدة وفق المواعيد المتفق عليها.</p>
                     </div>
 
                     <!-- Card 3 -->
@@ -3470,8 +3309,7 @@
                             </svg>
                         </div>
                         <h3 class="text-xl font-bold text-gray-900 mb-3">أسعار تنافسية</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">نوازن بين الجودة العالية والسعر العادل لنقدم
-                            لكم أفضل قيمة مقابل استثماركم.</p>
+                        <p class="text-gray-500 text-sm leading-relaxed">نوفر خيارات متعددة بأسعار واضحة تناسب احتياجات المشاريع المختلفة.</p>
                     </div>
 
                     <!-- Card 4 -->
@@ -3906,12 +3744,11 @@
                         <div class="tabs-v5-info">
                             <h3 class="tabs-v5-title">مواد الغِراء والمواد اللاصقة</h3>
                             <p class="tabs-v5-desc">
-                                نوفر مجموعة متكاملة من مواد الغِراء عالية الجودة،
+                                نوفر مجموعة من مواد الغِراء،
                                 تشمل غِراء الأخشاب، الإيبوكسي، السيليكون، الغِراء الصناعي
-                                ومواد اللصق المتخصصة، لضمان قوة التصاق عالية
-                                وثبات يدوم طويلاً لمختلف الاستخدامات.
+                                ومواد اللصق المتخصصة لمختلف الاستخدامات.
                             </p>
-                            <a href="#services-header" class="tabs-v5-btn">عرض كافة المنتجات</a>
+                            <a href="/products/" class="tabs-v5-btn">عرض كافة المنتجات</a>
                         </div>
                     </div>
 
@@ -3925,9 +3762,9 @@
                             <h3 class="tabs-v5-title">أدوات التشطيب</h3>
                             <p class="tabs-v5-desc">
                                 مجموعة متكاملة من أدوات التشطيب تشمل فرش الدهان، الرولات، المساطر، المناشير، أدوات
-                                الصنفرة، وأدوات الترميم لضمان إنهاء مثالي لكل مشاريع البناء والديكور.
+                                الصنفرة، وأدوات الترميم لإنجاز أعمال البناء والتشطيبات.
                             </p>
-                            <a href="#services-header" class="tabs-v5-btn">عرض كافة المنتجات</a>
+                            <a href="/products/" class="tabs-v5-btn">عرض كافة المنتجات</a>
                         </div>
                     </div>
 
@@ -3939,9 +3776,9 @@
                         </div>
                         <div class="tabs-v5-info">
                             <h3 class="tabs-v5-title">مواد البناء والعزل</h3>
-                            <p class="tabs-v5-desc">نقدم أفضل أنواع الأسمنت، الطوب، العوازل المائية والحرارية،
-                                والدهانات. حلولنا تضمن حماية المباني من الرطوبة والحرارة بكفاءة عالية.</p>
-                            <a href="#services-header" class="tabs-v5-btn">عرض كافة المنتجات</a>
+                            <p class="tabs-v5-desc">نوفر الأسمنت، الطوب، العوازل المائية والحرارية،
+                                والدهانات لمساعدة المباني في مقاومة الرطوبة والحرارة.</p>
+                            <a href="/products/" class="tabs-v5-btn">عرض كافة المنتجات</a>
                         </div>
                     </div>
 
@@ -4189,7 +4026,7 @@
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-gray-900 mb-2 ">البريد الإلكتروني</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">beiit.ward@gmail.com</p>
+                        <p class="text-gray-500 text-sm leading-relaxed">sales@baytalward.com</p>
                     </div>
 
                 </div>
@@ -4360,7 +4197,7 @@
                     <div class="social-links">
                         <a href="https://www.instagram.com/beiit_ward" class="social-btn" title="Instagram"><i
                                 class="fab fa-instagram"></i></a>
-                        <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" class="social-btn" title="X (Twitter)"><i
+                        <a href="https://x.com/beiit_ward" class="social-btn" title="X (Twitter)"><i
                                 class="fab fa-x-twitter"></i></a>
                         <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" class="social-btn" title="TikTok"><i
                                 class="fab fa-tiktok"></i></a>
@@ -4402,7 +4239,7 @@
                         <li><a href="/products/insulation/"><i class="fas fa-shield-alt text-amber-500 ml-1"></i> مواد العزل</a></li>
                         <li><a href="/products/concrete-repair/"><i class="fas fa-tools text-red-500 ml-1"></i> مواد الإصلاح</a></li>
                         <li><a href="/products/construction-chemicals/"><i class="fas fa-flask text-blue-500 ml-1"></i> الكيماويات الإنشائية</a></li>
-                        <li><a href="/products/"><i class="fas fa-boxes text-green-500 ml-1"></i> جميع المنتجات</a></li>
+                        <li><a href="/products/"><i class="fas fa-boxes text-green-500 ml-1"></i> المنتجات</a></li>
                     </ul>
                 </div>
 
@@ -4429,7 +4266,7 @@
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <h4>البريد الإلكتروني</h4>
-                                <p>beiit.ward@gmail.com</p>
+                                <p>sales@baytalward.com</p>
                             </div>
                         </div>
                         <div class="contact-item">
@@ -4468,27 +4305,13 @@
             <div class="footer-bottom">
                 <div class="footer-bottom-content">
                     <p class="copyright">
-                        © 2024 <span>بناء المستقبل</span> للمواد الإنشائية. جميع الحقوق محفوظة.
+                        © 2026 <span>بيت ورد</span> للمواد الإنشائية والعزل. جميع الحقوق محفوظة.
                     </p>
                     <div class="legal-links">
                         <a>الشروط والأحكام</a>
                         <a>سياسة الخصوصية</a>
                         <a>سياسة الاستبدال والاسترجاع</a>
-                        <a href="#map">خريطة الموقع</a>
-                    </div>
-                    <div class="stats">
-                        <div class="stat-item">
-                            <i class="fas fa-users"></i>
-                            <span>+5000 عميل</span>
-                        </div>
-                        <div class="stat-item">
-                            <i class="fas fa-boxes"></i>
-                            <span>+200 منتج</span>
-                        </div>
-                        <div class="stat-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>10+ سنوات خبرة</span>
-                        </div>
+                        <a href="/sitemap.xml">خريطة الموقع</a>
                     </div>
                 </div>
                 <div class="scroll-top">
