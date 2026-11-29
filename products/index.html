@@ -122,6 +122,14 @@
         .bg-primary { background-color: #1e3a8a !important; }
         .text-primary { color: #1e3a8a !important; }
         .border-primary { border-color: #1e3a8a !important; }
+    
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease; }
+        .dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .mobile-menu { transform: translateX(100%); transition: transform 0.3s ease; }
+        .mobile-menu.active { transform: translateX(0); }
+        .menu-overlay { display: none; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+        .menu-overlay.active { display: block; opacity: 1; visibility: visible; }
+
     </style>
 
     <!-- Schema.org JSON-LD -->
@@ -280,259 +288,420 @@
     </div>
 
     <!-- Header Section -->
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo -->
-                <div class="flex-shrink-0 flex items-center">
-                    <a href="/" class="flex items-center gap-3">
-                        <img src="/img/logo.webp" alt="بيت ورد لمواد البناء والعزل" width="160" height="50"
-                            class="h-12 w-auto">
-                    </a>
-                </div>
-
-                <!-- Desktop Navigation -->
-                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-700">
-                    <a href="/" class="hover:text-primary transition py-2">الرئيسية</a>
-                    <a href="/about/" class="hover:text-primary transition py-2">من نحن</a>
-                    <a href="/products/" class="text-primary font-bold transition py-2">المنتجات</a>
-
-                    <!-- Dropdown: مواد العزل -->
-                    <div class="relative dropdown py-2">
-                        <a href="/products/insulation/" class="flex items-center gap-1 hover:text-primary transition">
-                            <span>مواد العزل</span>
-                            <i class="fas fa-chevron-down text-xs mr-1"></i>
-                        </a> (طالع <a href="/blog/waterproofing-materials-guide/" class="text-primary hover:underline font-bold">دليل مواد العزل المائي</a>)
-                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-72 bg-white rounded-xl shadow-xl border border-gray-100 py-3 z-50">
-                            <a href="/products/insulation/" class="block px-4 py-2 text-primary font-bold hover:bg-blue-50 border-b border-gray-100 transition">
-                                <i class="fas fa-layer-group ml-2 text-primary"></i>
-                                تصفح كل مواد العزل
-                            </a>
-                            <a href="/products/insulation/bitumen-membrane/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-scroll text-primary"></i>
-                                <div>
-                                    <div class="font-bold">لفائف بيتومين</div>
-                                    <div class="text-xs text-gray-500">عزل مائي مخصص للأسطح والقواعد</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/cementitious-waterproofing/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-tint text-primary"></i>
-                                <div>
-                                    <div class="font-bold">عازل اسمنتي</div>
-                                    <div class="text-xs text-gray-500">عزل مائي للخزانات والمسابح</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/polystyrene-insulation-boards/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-th-large text-primary"></i>
-                                <div>
-                                    <div class="font-bold">ألواح بولسترين</div>
-                                    <div class="text-xs text-gray-500">عزل حراري للأسطح والجدران</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/rockwool/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-mountain text-primary"></i>
-                                <div>
-                                    <div class="font-bold">صوف صخري</div>
-                                    <div class="text-xs text-gray-500">عزل حراري للجدران والأسقف</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/rubber-waterproofing/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-shield-alt text-primary"></i>
-                                <div>
-                                    <div class="font-bold">عازل مطاطي مرن</div>
-                                    <div class="text-xs text-gray-500">غشاء سائل متصل بدون فواصل</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/bitumen/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-fill-drip text-primary"></i>
-                                <div>
-                                    <div class="font-bold">بيتومين سائل / زفت</div>
-                                    <div class="text-xs text-gray-500">عزل أساسات وبدرومات ودهانات باردة</div>
-                                </div>
-                            </a>
-                            <a href="/products/insulation/waterstop-roll/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-water text-primary"></i>
-                                <div>
-                                    <div class="font-bold">رول وتر ستوب</div>
-                                    <div class="text-xs text-gray-500">شريط عزل فواصل صب الخرسانة</div>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Dropdown: مواد الإصلاح -->
-                    <div class="relative dropdown py-2">
-                        <a href="/products/concrete-repair/" class="flex items-center gap-1 hover:text-primary transition">
-                            <span>مواد الإصلاح</span>
-                            <i class="fas fa-chevron-down text-xs mr-1"></i>
-                        </a>
-                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-72 bg-white rounded-xl shadow-xl border border-gray-100 py-3 z-50">
-                            <a href="/products/concrete-repair/" class="block px-4 py-2 text-primary font-bold hover:bg-blue-50 border-b border-gray-100 transition">
-                                <i class="fas fa-hammer ml-2 text-primary"></i>
-                                تصفح كل مواد الإصلاح
-                            </a>
-                            <a href="/products/concrete-repair/crack-repair-materials/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-crutch text-primary"></i>
-                                <div>
-                                    <div class="font-bold">إصلاح الشقوق والتصدعات</div>
-                                    <div class="text-xs text-gray-500">مون وحقن ومعالجة الشروخ</div>
-                                </div>
-                            </a>
-                            <a href="/products/concrete-repair/leakage-moisture-treatment/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-tint-slash text-primary"></i>
-                                <div>
-                                    <div class="font-bold">معالجة التسربات والرطوبة</div>
-                                    <div class="text-xs text-gray-500">سدادات مائية وعزل نشط</div>
-                                </div>
-                            </a>
-                            <a href="/products/concrete-repair/concrete-rehabilitation/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-cubes text-primary"></i>
-                                <div>
-                                    <div class="font-bold">إعادة تأهيل وترميم الخرسانة</div>
-                                    <div class="text-xs text-gray-500">ترميم المقطع وحماية التسليح</div>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Dropdown: الكيماويات الإنشائية -->
-                    <div class="relative dropdown py-2">
-                        <a href="/products/construction-chemicals/" class="flex items-center gap-1 hover:text-primary transition">
-                            <span>الكيماويات الإنشائية</span>
-                            <i class="fas fa-chevron-down text-xs mr-1"></i>
-                        </a>
-                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-72 bg-white rounded-xl shadow-xl border border-gray-100 py-3 z-50">
-                            <a href="/products/construction-chemicals/" class="block px-4 py-2 text-primary font-bold hover:bg-blue-50 border-b border-gray-100 transition">
-                                <i class="fas fa-flask ml-2 text-primary"></i>
-                                تصفح كل الكيماويات الإنشائية
-                            </a>
-                            <a href="/products/construction-chemicals/primer/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-brush text-primary"></i>
-                                <div>
-                                    <div class="font-bold">البرايمر التحضيري</div>
-                                    <div class="text-xs text-gray-500">تأسيس الأسطح وسد المسامات</div>
-                                </div>
-                            </a>
-                            <a href="/products/construction-chemicals/concrete-bonding-agent/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-link text-primary"></i>
-                                <div>
-                                    <div class="font-bold">البوند ورابط الخرسانة</div>
-                                    <div class="text-xs text-gray-500">تحسين تماسك الطبقات والمونة</div>
-                                </div>
-                            </a>
-                            <a href="/products/construction-chemicals/epoxy/" class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-primary transition">
-                                <i class="fas fa-fill text-primary"></i>
-                                <div>
-                                    <div class="font-bold">مواد الإيبوكسي</div>
-                                    <div class="text-xs text-gray-500">أرضيات وتثبيت وطلاءات</div>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-
-                    <a href="/services/" class="hover:text-primary transition py-2">خدماتنا</a>
-                    <a href="/blog/" class="hover:text-primary transition py-2">المدونة</a>
-                    <a href="/contact/" class="hover:text-primary transition py-2">تواصل معنا</a>
-                </nav>
-
-                <!-- Action Button -->
-                <div class="hidden lg:flex items-center gap-3">
-                    <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A8%D9%8A%D8%AA%20%D9%88%D8%B1%D8%AF"
-                        target="_blank" rel="noopener noreferrer"
-                        class="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-2.5 rounded-lg flex items-center gap-2 shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5"
-                        data-event="whatsapp_click">
-                        <i class="fab fa-whatsapp text-lg"></i>
-                        <span>طلب عرض سعر</span>
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <div class="flex lg:hidden items-center">
-                    <button type="button" id="mobileMenuBtn" aria-label="فتح القائمة"
-                        class="text-gray-700 hover:text-primary focus:outline-none p-2">
-                        <i class="fas fa-bars text-2xl"></i>
-                    </button>
-                </div>
+    <!-- Top Bar -->
+    <div class="bg-red-700 text-white py-2 px-4">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center text-xs sm:text-sm gap-2">
+            <div class="flex items-center gap-4">
+                <span><i class="fas fa-phone ml-2"></i> 0568524590</span>
+                <span><i class="fas fa-envelope ml-2"></i> sales@baytalward.com</span>
             </div>
+            <div class="text-center">
+                مؤسسة مواد بناء وتشطيب وعزل في جدة
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="/" class="logo-container flex items-center">
+                    <img src="/img/logo.webp" alt="شعار بيت ورد" class="w-16 h-16">
+                    <div class="logo-text m-3">
+                        <div class="font-bold text-[#ba1c1c] text-lg"> بيت ورد</div>
+                        <p class="text-[#fabd23]">للمواد الإنشائية</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Icons -->
+                <div class="hidden md:flex items-center gap-4 text-gray-700">
+                    <!-- زر الاتصال -->
+                    <a href="tel:0568524590" class="hover:text-green-600 transition" title="اتصال">
+                        <i class="fas fa-phone-alt text-xl"></i>
+                    </a>
+
+                    <!-- زر واتساب -->
+                    <a href="https://wa.me/966568524590" target="_blank" class="hover:text-green-500 transition"
+                        title="واتساب">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+
+                    <!-- زر انستجرام -->
+                    <a href="https://www.instagram.com/beiit_ward" target="_blank"
+                        class="hover:text-pink-600 transition" title="انستجرام">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuBtn" class="md:hidden text-2xl text-gray-700 hover:text-red-700 transition">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Desktop Navigation Menu - القائمة المعدلة -->
+            <nav class="hidden md:block border-t border-gray-200">
+                <ul class="flex items-center justify-center gap-6 lg:gap-8 py-4 text-sm font-medium">
+                    <li>
+                        <a href="/"
+                            class="hover:text-red-700 transition flex items-center gap-1 py-2 font-bold text-red-700">
+                            الرئيسية
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/about/" class="hover:text-red-700 transition flex items-center gap-1 py-2">
+                            من نحن
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/services/" class="hover:text-red-700 transition flex items-center gap-1 py-2">
+                            خدماتنا
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/products/" class="hover:text-red-700 transition flex items-center gap-1 py-2 font-bold">
+                            منتجاتنا
+                        </a>
+                    </li>
+                    <!-- Menu Item 1 - مواد العزل -->
+                    <li class="dropdown relative group">
+                        <a href="/products/insulation/"
+                            class="category-link hover:text-red-700 cursor-pointer flex items-center gap-1 py-2">
+                            مواد العزل
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </a>
+                        <div
+                            class="dropdown-menu absolute top-full right-0 bg-white shadow-lg rounded-lg mt-2 w-64 py-2 z-50">
+                            <a href="/products/insulation/bitumen-membrane/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="bitumen_rolls">
+                                <i class="fas fa-roll-paper ml-2"></i>
+                                لفائف البيتومين
+                            </a>
+                            <a href="/products/insulation/cementitious-waterproofing/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="cement_material">
+                                <i class="fas fa-cube ml-2"></i>
+                                المادة الاسمنتية
+                            </a>
+                            <a href="/products/insulation/rubber-waterproofing/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="rubber_insulation">
+                                <i class="fas fa-tire ml-2"></i>
+                                العازل المطاطي
+                            </a>
+                            <a href="/products/insulation/waterstop-roll/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="water_stop">
+                                <i class="fas fa-water ml-2"></i>
+                                رول وتر ستوب
+                            </a>
+                            <a href="/products/insulation/polystyrene-insulation-boards/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="polystyrene">
+                                <i class="fas fa-th-large ml-2"></i>
+                                لوحة العزل الحراري من البولسترين
+                            </a>
+                            <a href="/products/insulation/rockwool/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="rock_wool">
+                                <i class="fas fa-mountain ml-2"></i>
+                                الصوف الصخري
+                            </a>
+                            <a href="/products/insulation/bitumen/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="bitumen">
+                                <i class="fas fa-oil-can ml-2"></i>
+                                البيتومين (الزفت)
+                            </a>
+                        </div>
+                    </li>
+
+                    <!-- Menu Item 2 - المواد الأخرى -->
+                    <li class="dropdown relative group">
+                        <a href="/products/construction-chemicals/"
+                            class="category-link hover:text-red-700 cursor-pointer flex items-center gap-1 py-2">
+                            المواد الأخرى
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </a>
+                        <div
+                            class="dropdown-menu absolute top-full right-0 bg-white shadow-lg rounded-lg mt-2 w-64 py-2 z-50">
+                            <a href="/products/construction-chemicals/"
+                                class="block px-4 py-2.5 text-primary font-bold hover:bg-red-50 border-b border-gray-100 transition">
+                                <i class="fas fa-flask ml-2 text-primary"></i>
+                                الكيماويات الإنشائية
+                            </a>
+                            <a href="/products/construction-chemicals/epoxy/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="epoxy">
+                                <i class="fas fa-flask ml-2"></i>
+                                الايبوكسي
+                            </a>
+                            <a href="/products/construction-chemicals/primer/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="primer">
+                                <i class="fas fa-paint-roller ml-2"></i>
+                                البرايمر
+                            </a>
+                            <a href="/products/construction-chemicals/concrete-bonding-agent/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="bond">
+                                <i class="fas fa-glue ml-2"></i>
+                                البوند
+                            </a>
+                            <a href="/products/finishing-materials/filler-board/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="filler_board">
+                                <i class="fas fa-clipboard ml-2"></i>
+                                الواح الفيلر بورد
+                            </a>
+                            <a href="/products/finishing-materials/expansion-joint/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="expansion_joint">
+                                <i class="fas fa-expand-alt ml-2"></i>
+                                فاصل التمدد
+                            </a>
+                            <a href="/products/finishing-materials/fiberglass-mesh/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="fiber_mesh">
+                                <i class="fas fa-th ml-2"></i>
+                                شبك لياسة فايبر
+                            </a>
+                            <a href="/products/finishing-materials/plastering-mesh-roll/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="roll_mesh">
+                                <i class="fas fa-roll-paper ml-2"></i>
+                                رول شبك لياسة
+                            </a>
+                            <a href="/products/finishing-materials/saveto-finishing-products/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="saveto">
+                                <i class="fas fa-paint-brush ml-2"></i>
+                                منتجات التشطيب سافيتو
+                            </a>
+                            <a href="/products/finishing-materials/binding-wire/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="binding_wire">
+                                <i class="fas fa-wire ml-2"></i>
+                                سلك التربيط
+                            </a>
+                        </div>
+                    </li>
+
+                    <!-- Menu Item 3 - قسم مواد البناء والتشطيب -->
+                    <li class="dropdown relative group">
+                        <a href="/products/building-materials/"
+                            class="category-link hover:text-red-700 cursor-pointer flex items-center gap-1 py-2">
+                            قسم مواد البناء والتشطيب
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </a>
+                        <div
+                            class="dropdown-menu absolute top-full right-0 bg-white shadow-lg rounded-lg mt-2 w-64 py-2 z-50">
+                            <a href="/products/building-materials/cementitious-materials/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="cement_materials">
+                                <i class="fas fa-cubes ml-2"></i>
+                                المواد الاسمنتية
+                            </a>
+                            <a href="/products/building-materials/paints-finishing-materials/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="paints_finishes">
+                                <i class="fas fa-paint-brush ml-2"></i>
+                                دهانات ومواد تشطيب
+                            </a>
+                            <a href="/products/building-materials/fosam-products/"
+                                class="product-link block px-4 py-3 hover:bg-red-50 hover:text-red-700 transition"
+                                data-product="fosam">
+                                <i class="fas fa-building ml-2"></i>
+                                جميع مواد فوسام
+                            </a>
+                        </div>
+                    </li>
+                    <!-- Menu Item - المدونة -->
+                    <li>
+                        <a href="/blog/" class="hover:text-blue-700 transition flex items-center gap-1 py-2">
+                            المدونة
+                        </a>
+                    </li>
+                    <!-- Menu Item - تواصل معنا -->
+                    <li>
+                        <a href="/contact/" class="hover:text-blue-700 transition flex items-center gap-1 py-2">
+                            تواصل معنا
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
         </div>
     </header>
 
     <!-- Mobile Menu Overlay -->
-    <div id="menuOverlay" class="menu-overlay fixed inset-0 bg-black/60 z-50"></div>
+    <div id="menuOverlay" class="menu-overlay fixed inset-0 bg-black bg-opacity-50 z-40"></div>
 
-    <!-- Mobile Navigation Drawer -->
-    <aside id="mobileMenu"
-        class="mobile-menu fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-white z-50 shadow-2xl flex flex-col">
-        <div class="p-5 border-b flex justify-between items-center bg-gray-50">
-            <span class="font-bold text-primary text-lg">قائمة الموقع</span>
-            <button type="button" id="closeMobileMenuBtn" aria-label="إغلاق القائمة"
-                class="text-gray-500 hover:text-red-600 p-2 text-xl">
-                <i class="fas fa-times"></i>
-            </button>
+    <!-- Mobile Menu Sidebar -->
+    <div id="mobileMenu"
+        class="mobile-menu fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-2xl z-50 overflow-y-auto">
+        <div class="p-6">
+            <!-- Close Button -->
+            <div class="flex justify-between items-center mb-6">
+                <div class="text-xl font-bold text-red-700">القائمة</div>
+                <button id="closeMobileMenu" class="text-2xl text-gray-700 hover:text-red-700">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Items المعدلة -->
+            <div class="space-y-2">
+                <!-- روابط أساسية -->
+                <div class="border-b border-gray-200 py-2">
+                    <a href="/" class="block py-2 text-gray-800 font-bold hover:text-red-700">الرئيسية</a>
+                    <a href="/about/" class="block py-2 text-gray-800 hover:text-red-700">من نحن</a>
+                    <a href="/services/" class="block py-2 text-gray-800 hover:text-red-700">خدماتنا</a>
+                    <a href="/products/" class="block py-2 text-gray-800 font-bold hover:text-red-700">منتجاتنا</a>
+                    <a href="/blog/" class="block py-2 text-gray-800 hover:text-red-700">المدونة</a>
+                    <a href="/contact/" class="block py-2 text-gray-800 hover:text-red-700">تواصل معنا</a>
+                </div>
+                <!-- مواد العزل -->
+                <div class="border-b border-gray-200">
+                    <button
+                        class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>مواد العزل</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/insulation/"
+                            class="block py-2 text-primary font-bold hover:text-red-700 border-b border-gray-100">
+                            عرض كافة مواد العزل المائي والحراري
+                        </a>
+                        <a href="/products/insulation/bitumen-membrane/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="bitumen_rolls">لفائف البيتومين</a>
+                        <a href="/products/insulation/cementitious-waterproofing/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="cement_material">المادة الاسمنتية</a>
+                        <a href="/products/insulation/rubber-waterproofing/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="rubber_insulation">العازل المطاطي</a>
+                        <a href="/products/insulation/waterstop-roll/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="water_stop">رول وتر ستوب</a>
+                        <a href="/products/insulation/polystyrene-insulation-boards/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="polystyrene">لوحة العزل الحراري من البولسترين</a>
+                        <a href="/products/insulation/rockwool/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="rock_wool">الصوف الصخري</a>
+                        <a href="/products/insulation/bitumen/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="bitumen">البيتومين (الزفت)</a>
+                    </div>
+                </div>
+
+                <!-- المواد الأخرى -->
+                <div class="border-b border-gray-200">
+                    <button
+                        class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>المواد الأخرى</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/construction-chemicals/"
+                            class="block py-2 text-primary font-bold hover:text-red-700 border-b border-gray-100">
+                            الكيماويات الإنشائية
+                        </a>
+                        <a href="/products/construction-chemicals/epoxy/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="epoxy">الايبوكسي</a>
+                        <a href="/products/construction-chemicals/primer/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="primer">البرايمر</a>
+                        <a href="/products/construction-chemicals/concrete-bonding-agent/"
+                            class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="bond">البوند</a>
+                        <a href="/products/finishing-materials/filler-board/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="filler_board">الواح الفيلر بورد</a>
+                        <a href="/products/finishing-materials/expansion-joint/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="expansion_joint">فاصل التمدد</a>
+                        <a href="/products/finishing-materials/fiberglass-mesh/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="fiber_mesh">شبك لياسة فايبر</a>
+                        <a href="/products/finishing-materials/plastering-mesh-roll/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="roll_mesh">رول شبك لياسة</a>
+                        <a href="/products/finishing-materials/saveto-finishing-products/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="saveto">منتجات التشطيب سافيتو</a>
+                        <a href="/products/finishing-materials/binding-wire/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="binding_wire">سلك التربيط</a>
+                    </div>
+                </div>
+
+                <!-- قسم مواد البناء والتشطيب -->
+                <div class="border-b border-gray-200">
+                    <button
+                        class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>قسم مواد البناء والتشطيب</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/building-materials/cementitious-materials/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="cement_materials">المواد الاسمنتية</a>
+                        <a href="/products/building-materials/paints-finishing-materials/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="paints_finishes">دهانات ومواد تشطيب</a>
+                        <a href="/products/building-materials/fosam-products/" class="product-link block py-2 text-gray-600 hover:text-red-700"
+                            data-product="fosam">جميع مواد فوسام</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200">
+                    <button
+                        class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-blue-700">
+                        <span>تواصل معنا</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+
+                        <!-- زر الاتصال -->
+                        <a href="tel:0568524590"
+                            class="product-link block py-2 text-gray-600 hover:text-blue-700 flex items-center gap-2">
+                            <i class="fas fa-phone-alt"></i> اتصل بنا
+                        </a>
+
+                        <!-- زر واتساب -->
+                        <a href="https://wa.me/966568524590" target="_blank"
+                            class="product-link block py-2 text-gray-600 hover:text-green-700 flex items-center gap-2">
+                            <i class="fab fa-whatsapp"></i> واتساب
+                        </a>
+
+                        <!-- أيقونات التواصل الاجتماعي -->
+                        <div class="flex justify-start gap-4 py-2 border-t border-gray-200">
+                            <a href="https://www.instagram.com/beiit_ward" target="_blank"
+                                class="text-pink-500 hover:text-pink-700" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" target="_blank"
+                                class="text-black hover:text-gray-800" title="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                            <a href="https://x.com/beiit_ward" target="_blank"
+                                class="text-black hover:text-gray-800" title="X (Twitter)">
+                                <i class="fab fa-x-twitter"></i>
+                            </a>
+                            <a href="https://www.snapchat.com/add/beiit_ward?share_id=GfO0r557jkc&locale=ar-EG"
+                                target="_blank" class="text-yellow-400 hover:text-yellow-600" title="Snapchat">
+                                <i class="fab fa-snapchat-ghost"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+
+            </div>
         </div>
-        <div class="overflow-y-auto flex-1 p-5 space-y-4">
-            <a href="/" class="block font-semibold text-gray-700 hover:text-primary py-2 border-b border-gray-100">الرئيسية</a>
-            <a href="/about/" class="block font-semibold text-gray-700 hover:text-primary py-2 border-b border-gray-100">من نحن</a>
-            <a href="/products/" class="block font-bold text-primary py-2 border-b border-gray-100">جميع المنتجات والأقسام</a>
+    </div>
 
-            <!-- قسم مواد العزل -->
-            <div class="py-2 border-b border-gray-100">
-                <a href="/products/insulation/" class="font-bold text-gray-800 hover:text-primary mb-2 flex items-center justify-between">
-                    <span>مواد العزل</span>
-                    <i class="fas fa-layer-group text-xs text-primary"></i>
-                </a>
-                <div class="pr-3 space-y-2 text-sm">
-                    <a href="/products/insulation/bitumen-membrane/" class="block py-1 text-gray-600 hover:text-primary">لفائف بيتومين عزل مائي</a>
-                    <a href="/products/insulation/cementitious-waterproofing/" class="block py-1 text-gray-600 hover:text-primary">عازل اسمنتي للخزانات</a>
-                    <a href="/products/insulation/polystyrene-insulation-boards/" class="block py-1 text-gray-600 hover:text-primary">ألواح بولسترين عزل حراري</a>
-                    <a href="/products/insulation/rockwool/" class="block py-1 text-gray-600 hover:text-primary">صوف صخري عازل</a>
-                    <a href="/products/insulation/rubber-waterproofing/" class="block py-1 text-gray-600 hover:text-primary">عازل مطاطي مرن</a>
-                    <a href="/products/insulation/bitumen/" class="block py-1 text-gray-600 hover:text-primary">بيتومين سائل وزفت بارد</a>
-                    <a href="/products/insulation/waterstop-roll/" class="block py-1 text-gray-600 hover:text-primary">رول وتر ستوب للفواصل</a>
-                </div>
-            </div>
-
-            <!-- قسم مواد الإصلاح -->
-            <div class="py-2 border-b border-gray-100">
-                <a href="/products/concrete-repair/" class="font-bold text-gray-800 hover:text-primary mb-2 flex items-center justify-between">
-                    <span>مواد الإصلاح والترميم</span>
-                    <i class="fas fa-hammer text-xs text-primary"></i>
-                </a>
-                <div class="pr-3 space-y-2 text-sm">
-                    <a href="/products/concrete-repair/crack-repair-materials/" class="block py-1 text-gray-600 hover:text-primary">مواد إصلاح الشقوق</a>
-                    <a href="/products/concrete-repair/leakage-moisture-treatment/" class="block py-1 text-gray-600 hover:text-primary">معالجة التسربات والرطوبة</a>
-                    <a href="/products/concrete-repair/concrete-rehabilitation/" class="block py-1 text-gray-600 hover:text-primary">إعادة تأهيل الخرسانة</a>
-                </div>
-            </div>
-
-            <!-- قسم الكيماويات الإنشائية -->
-            <div class="py-2 border-b border-gray-100">
-                <a href="/products/construction-chemicals/" class="font-bold text-gray-800 hover:text-primary mb-2 flex items-center justify-between">
-                    <span>الكيماويات الإنشائية</span>
-                    <i class="fas fa-flask text-xs text-primary"></i>
-                </a>
-                <div class="pr-3 space-y-2 text-sm">
-                    <a href="/products/construction-chemicals/primer/" class="block py-1 text-gray-600 hover:text-primary">البرايمر التحضيري</a>
-                    <a href="/products/construction-chemicals/concrete-bonding-agent/" class="block py-1 text-gray-600 hover:text-primary">البوند ورابط الخرسانة</a>
-                    <a href="/products/construction-chemicals/epoxy/" class="block py-1 text-gray-600 hover:text-primary">مواد الإيبوكسي</a>
-                </div>
-            </div>
-
-            <a href="/services/" class="block font-semibold text-gray-700 hover:text-primary py-2 border-b border-gray-100">خدماتنا</a>
-            <a href="/blog/bitumen-vs-cementitious-waterproofing/" class="block font-semibold text-gray-700 hover:text-primary py-2 border-b border-gray-100">المدونة والمقارنات</a>
-            <a href="/contact/" class="block font-semibold text-gray-700 hover:text-primary py-2">تواصل معنا</a>
-
-            <div class="pt-6">
-                <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A8%D9%8A%D8%AA%20%D9%88%D8%B1%D8%AF"
-                    target="_blank" rel="noopener noreferrer"
-                    class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 shadow"
-                    data-event="whatsapp_click">
-                    <i class="fab fa-whatsapp text-lg"></i>
-                    <span>طلب عرض سعر واتساب</span>
-                </a>
-            </div>
-        </div>
-    </aside>
+    <!-- Lightbox Overlay -->
 
     <main id="main-content">
         <!-- 1) Breadcrumbs -->
@@ -998,7 +1167,7 @@
                         أقسام ومواد الموقع
                     </div>
                     <ul class="space-y-2 text-xs sm:text-sm text-gray-400">
-                        <li><a href="/products/insulation/" class="hover:text-white transition">مواد العزل المائي والحراري</a></li>
+                        <li><a href="/products/insulation/" class="hover:text-white transition">مواد العزل</a></li>
                         <li><a href="/products/concrete-repair/" class="hover:text-white transition">مواد إصلاح وترميم الخرسانة</a></li>
                         <li><a href="/products/construction-chemicals/" class="hover:text-white transition">الكيماويات الإنشائية</a></li>
                         <li><a href="/products/" class="text-white font-bold hover:text-white transition">دليل جميع المنتجات</a></li>
@@ -1014,7 +1183,7 @@
                         <li><a href="/about/" class="hover:text-white transition">من نحن</a></li>
                         <li><a href="/services/" class="hover:text-white transition">خدماتنا الإنشائية</a></li>
                         <li><a href="/blog/bitumen-vs-cementitious-waterproofing/" class="hover:text-white transition">المقارنات والمدونة الفنية</a></li>
-                        <li><a href="/contact/" class="hover:text-white transition">اتصل بنا</a></li>
+                        <li><a href="/contact/" class="hover:text-white transition">تواصل معنا</a></li>
                     </ul>
                 </div>
 
@@ -1088,6 +1257,51 @@
         if (closeMobileMenuBtn) closeMobileMenuBtn.addEventListener('click', closeMenu);
         if (menuOverlay) menuOverlay.addEventListener('click', closeMenu);
     </script>
+
+    <script id="unified-nav-script">
+        (function() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const closeMobileMenu = document.getElementById('closeMobileMenu');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuOverlay = document.getElementById('menuOverlay');
+
+            function openMobileMenu() {
+                if (mobileMenu) mobileMenu.classList.add('active');
+                if (menuOverlay) menuOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMobileMenuFunc() {
+                if (mobileMenu) mobileMenu.classList.remove('active');
+                if (menuOverlay) menuOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            mobileMenuBtn?.addEventListener('click', openMobileMenu);
+            closeMobileMenu?.addEventListener('click', closeMobileMenuFunc);
+            menuOverlay?.addEventListener('click', closeMobileMenuFunc);
+
+            const mobileDropdownBtns = document.querySelectorAll('.mobile-dropdown-btn');
+            mobileDropdownBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    document.querySelectorAll('.mobile-dropdown-content').forEach(item => {
+                        if (item !== content) {
+                            item.classList.add('hidden');
+                            const prevIcon = item.previousElementSibling?.querySelector('i');
+                            if (prevIcon) prevIcon.style.transform = 'rotate(0deg)';
+                        }
+                    });
+                    content.classList.toggle('hidden');
+                    if (icon) {
+                        icon.style.transform = content.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+                    }
+                });
+            });
+        })();
+    </script>
+
 </body>
 
 </html>
