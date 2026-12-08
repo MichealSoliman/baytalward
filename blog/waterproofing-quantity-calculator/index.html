@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة كمية العزل المائي: لفائف وعازل اسمنتي | بيت ورد</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="احسب تقريبياً كمية لفائف العزل أو العازل الاسمنتي لسطحك: أدخل المساحة وبيانات المنتج من نشرته واحصل على تقدير للكمية، ثم اطلب استشارة فنية.">
+    <meta name="keywords"
+        content="حاسبة كمية العزل المائي, كيف أحسب كمية لفائف العزل, حساب كمية العزل المائي للسطح, كم رول بيتومين أحتاج, حساب استهلاك العازل الاسمنتي, حساب مساحة السطح للعزل">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="فريق بيت ورد">
+    <link rel="canonical" href="https://beit-ward.com/blog/waterproofing-quantity-calculator/">
+
+    <!-- Open Graph (Facebook / WhatsApp / LinkedIn) -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:site_name" content="بيت ورد لمواد البناء والعزل">
+    <meta property="og:url" content="https://beit-ward.com/blog/waterproofing-quantity-calculator/">
+    <meta property="og:title" content="حاسبة كمية العزل المائي: لفائف وعازل اسمنتي | بيت ورد">
+    <meta property="og:description"
+        content="احسب تقريبياً كمية لفائف العزل أو العازل الاسمنتي لسطحك: أدخل المساحة وبيانات المنتج من نشرته واحصل على تقدير للكمية، ثم اطلب استشارة فنية.">
+    <meta property="og:image" content="https://beit-ward.com/img/Bitumen-rolls.webp">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@beiit_ward">
+    <meta name="twitter:title" content="حاسبة كمية العزل المائي: لفائف وعازل اسمنتي | بيت ورد">
+    <meta name="twitter:description"
+        content="احسب تقريبياً كمية لفائف العزل أو العازل الاسمنتي لسطحك: أدخل المساحة وبيانات المنتج من نشرته واحصل على تقدير للكمية، ثم اطلب استشارة فنية.">
+    <meta name="twitter:image" content="https://beit-ward.com/img/Bitumen-rolls.webp">
+
+    <!-- Favicon & Manifest -->
+    <link rel="icon" type="image/png" href="/img/logo.webp">
+    <link rel="apple-touch-icon" href="/img/logo.webp">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#1e3a8a">
+
+    <!-- CSS & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/dist/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+
+        .menu-overlay {
+            display: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .menu-overlay.active {
+            display: block;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details[open] summary .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .progress-container {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #1e3a8a, #dc2626);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .main-footer {
+            background: linear-gradient(135deg, #1a2a3a 0%, #0d1520 100%);
+            color: #fff;
+            padding: 60px 0 0;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .social-btn:hover {
+            background: #ba1c1c;
+            transform: translateY(-3px);
+            color: #fff;
+        }
+
+        .bg-primary { background-color: #1e3a8a !important; }
+        .text-primary { color: #1e3a8a !important; }
+        .border-primary { border-color: #1e3a8a !important; }
+    </style>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://beit-ward.com/blog/waterproofing-quantity-calculator/#article",
+          "headline": "حاسبة كمية العزل المائي: كم لفة أو كيلو أحتاج لسطحي؟",
+          "description": "احسب تقريبياً كمية لفائف العزل أو العازل الاسمنتي لسطحك: أدخل المساحة وبيانات المنتج من نشرته واحصل على تقدير للكمية، ثم اطلب استشارة فنية.",
+          "inLanguage": "ar-SA",
+          "mainEntityOfPage": "https://beit-ward.com/blog/waterproofing-quantity-calculator/",
+          "datePublished": "2026-12-08T08:00:00+03:00",
+          "dateModified": "2026-12-08T08:00:00+03:00",
+          "author": {
+            "@type": "Organization",
+            "name": "بيت ورد",
+            "url": "https://beit-ward.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "بيت ورد",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://beit-ward.com/img/logo.webp"
+            }
+          },
+          "image": "https://beit-ward.com/img/Bitumen-rolls.webp",
+          "articleSection": "العزل المائي"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://beit-ward.com/blog/waterproofing-quantity-calculator/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "الرئيسية",
+              "item": "https://beit-ward.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "المدونة",
+              "item": "https://beit-ward.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "حاسبة كمية العزل المائي",
+              "item": "https://beit-ward.com/blog/waterproofing-quantity-calculator/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://beit-ward.com/blog/waterproofing-quantity-calculator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "كيف أحسب مساحة العزل لسطح منزلي؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "تبدأ بقياس طول أرضية السطح وعرضها للحصول على المساحة الأفقية، وإذا كان السطح غير منتظم الشكل يُقسّم إلى مستطيلات أو مربعات ثم تُجمع مساحاتها. بعد ذلك تُضاف مساحة الأحزمة أو الأجزاء الرأسية المحيطة عبر ضرب طولها في ارتفاع التنفيذ المطلوب للوصول إلى إجمالي المساحة."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هل أضيف الأحزمة والجدران الصغيرة حول السطح؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "نعم، يُوصى بإضافة الأجزاء الرأسية والأحزمة المحيطة بالسور أو قواعد الخزانات والمكيفات متى كان العزل سيمتد إليها، لأنها تستهلك جزءاً فعلياً من اللفائف أو العازل السائل. إغفال هذه المساحات الرأسية عند التقدير المبدئي هو من أكثر الأسباب شيوعاً لنقص المواد أثناء التنفيذ."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كم يجب أن أضيف للهدر؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "لا يوجد رقم واحد ثابت يناسب جميع المشاريع؛ فنسبة الهدر والتراكب يحددها المنفذ ونشرة المنتج الفنية بناءً على شكل السطح، وعدد الزوايا والفتحات، وطريقة الفرد أو الدهان. لذلك يُفضل مراجعة نشرة المنتج وتقدير الفني بعد معاينة الموقع قبل اعتماد النسبة."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "لماذا نقرّب عدد الرولات والعبوات لأعلى؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "تُباع لفائف العزل والعبوات الأسمنتية أو السائلة كوحدات كاملة وليست بأجزاء مجزأة أو مقطوعة، لذلك فإن وجود أي كسر عشري في الناتج يعني الحاجة العملية إلى وحدة إضافية كاملة لإتمام تغطية السطح دون انقطاع في الطبقات أو نقص مفاجئ في نهاية العمل."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هل تكفي نتيجة الحاسبة للطلب مباشرة؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "لا، فالحاسبة أداة إرشادية مساعدة تُعطي تقديراً تقريبياً فقط بناءً على الأرقام التي تُدخلها من قياساتك. أما الكمية النهائية المعتمدة للشراء والتنفيذ فيجب مراجعتها وتحديدها من قبل الفني أو المهندس المختص بعد المعاينة الميدانية للسطح وحسب مواصفات نشرة المنتج."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كيف أحصل على استشارة أو عرض سعر؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "يمكنك إرسال نتيجة الحاسبة مباشرة عبر زر واتساب الموجود أسفل النتيجة أو التواصل مع فريق بيت ورد عبر الاتصال على الرقم 0568524590. سيقوم فريقنا بمراجعة أبعاد مشروعك وطبيعة السطح وتزويدك بالتوجيه الفني وعرض السعر المناسب لاحتياجات موقعك في جدة."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-red-700 selection:text-white">
+    <!-- Top Bar -->
+    <div class="bg-red-700 text-white py-2 px-4">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center text-xs sm:text-sm gap-2">
+            <div class="flex items-center gap-4">
+                <span><i class="fas fa-phone ml-2"></i> 0568524590</span>
+                <span><i class="fas fa-envelope ml-2"></i> sales@baytalward.com</span>
+            </div>
+            <div class="text-center">
+                مؤسسة مواد بناء وتشطيب وعزل في جدة
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <a href="/" class="logo-container flex items-center">
+                    <img src="/img/logo.webp" alt="شعار بيت ورد" class="w-16 h-16" width="64" height="64">
+                    <div class="logo-text m-3">
+                        <div class="font-bold text-[#ba1c1c] text-lg"> بيت ورد</div>
+                        <p class="text-[#fabd23]">للمواد الإنشائية</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-4 text-gray-700">
+                    <a href="tel:0568524590" class="hover:text-green-600 transition" title="اتصال" data-event="call_click">
+                        <i class="fas fa-phone-alt text-xl"></i>
+                    </a>
+                    <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="hover:text-green-500 transition" title="واتساب" data-event="whatsapp_click">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                    <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="hover:text-pink-600 transition" title="انستجرام">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+
+                <button id="mobileMenuBtn" class="md:hidden text-2xl text-gray-700 hover:text-red-700 transition" aria-label="فتح القائمة">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Desktop Navigation Menu -->
+            <nav class="hidden md:block border-t border-gray-200">
+                <ul class="flex items-center justify-center gap-6 lg:gap-8 py-4 text-sm font-medium">
+                    <li><a href="/" class="hover:text-red-700 transition flex items-center gap-1 py-2">الرئيسية</a></li>
+                    <li><a href="/about/" class="hover:text-red-700 transition flex items-center gap-1 py-2">من نحن</a></li>
+                    <li><a href="/services/" class="hover:text-red-700 transition flex items-center gap-1 py-2">خدماتنا</a></li>
+                    <li><a href="/products/" class="hover:text-red-700 transition flex items-center gap-1 py-2">منتجاتنا</a></li>
+
+                    <!-- مواد العزل -->
+                    <li class="relative dropdown">
+                        <button class="hover:text-red-700 transition flex items-center gap-1 py-2">
+                            مواد العزل
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 py-2">
+                            <a href="/products/insulation/" class="block px-4 py-2.5 text-primary font-bold hover:bg-red-50 hover:text-red-700 transition border-b border-gray-100 flex items-center gap-2">
+                                <i class="fas fa-th-list text-primary"></i>
+                                عرض كافة مواد العزل
+                            </a>
+                            <a href="/products/insulation/bitumen-membrane/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="bitumen_rolls">
+                                <i class="fas fa-layer-group text-red-600"></i>
+                                لفائف البيتومين
+                            </a>
+                            <a href="/products/insulation/cementitious-waterproofing/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="cement_insulation">
+                                <i class="fas fa-cube text-gray-600"></i>
+                                المادة الاسمنتية
+                            </a>
+                            <a href="/products/insulation/rubber-waterproofing/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="rubber_insulation">
+                                <i class="fas fa-umbrella text-gray-800"></i>
+                                العازل المطاطي (الزفتة)
+                            </a>
+                            <a href="/products/insulation/waterstop/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="waterstop_roll">
+                                <i class="fas fa-border-all text-blue-600"></i>
+                                رول وترستوب
+                            </a>
+                            <a href="/products/insulation/polystyrene-insulation-boards/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="polystyrene">
+                                <i class="fas fa-th-large text-blue-500"></i>
+                                لوحة العزل الحراري من البولسترين
+                            </a>
+                            <a href="/products/insulation/rockwool/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="rock_wool">
+                                <i class="fas fa-mountain text-yellow-600"></i>
+                                الصوف الصخري
+                            </a>
+                            <a href="/products/insulation/liquid-bitumen/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="liquid_bitumen">
+                                <i class="fas fa-fill-drip text-gray-900"></i>
+                                البيتومين السائل (زفت)
+                            </a>
+                        </div>
+                    </li>
+
+                    <!-- المواد الأخرى -->
+                    <li class="relative dropdown">
+                        <button class="hover:text-red-700 transition flex items-center gap-1 py-2">
+                            المواد الأخرى
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 py-2">
+                            <div class="relative group">
+                                <a href="/products/construction-chemicals/" class="block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center justify-between">
+                                    <span class="flex items-center gap-2">
+                                        <i class="fas fa-flask text-blue-600"></i>
+                                        الكيماويات الإنشائية
+                                    </span>
+                                    <i class="fas fa-chevron-left text-xs"></i>
+                                </a>
+                                <div class="hidden group-hover:block absolute right-full top-0 w-56 bg-white rounded-lg shadow-xl border border-gray-100 py-2">
+                                    <a href="/products/construction-chemicals/epoxy/" class="product-link block px-4 py-2 hover:bg-red-50 hover:text-red-700 transition" data-product="epoxy">الايبوكسي</a>
+                                    <a href="/products/construction-chemicals/primer/" class="product-link block px-4 py-2 hover:bg-red-50 hover:text-red-700 transition" data-product="primer">البرايمر</a>
+                                    <a href="/products/construction-chemicals/concrete-bonding-agent/" class="product-link block px-4 py-2 hover:bg-red-50 hover:text-red-700 transition" data-product="bund">البوند</a>
+                                </div>
+                            </div>
+
+                            <a href="/products/concrete-repair/crack-repair-materials/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="crack_repair">
+                                <i class="fas fa-tools text-orange-600"></i>
+                                مواد إصلاح الشقوق
+                            </a>
+                            <a href="/products/finishing-materials/filler-board/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="filler_board">
+                                <i class="fas fa-square text-gray-600"></i>
+                                ألواح الفيلر بورد
+                            </a>
+                            <a href="/products/finishing-materials/expansion-joint/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="expansion_joint">
+                                <i class="fas fa-arrows-alt-h text-purple-600"></i>
+                                فاصل التمدد
+                            </a>
+                            <a href="/products/finishing-materials/fiberglass-mesh/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="fiber_mesh">
+                                <i class="fas fa-border-style text-teal-600"></i>
+                                شبك لياسة فايبر
+                            </a>
+                            <a href="/products/finishing-materials/fiberglass-mesh/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition" data-product="roll_mesh">رول شبك لياسة</a>
+                            <a href="/products/finishing-materials/saveto-finishing-products/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="saveto">
+                                <i class="fas fa-paint-roller text-green-600"></i>
+                                منتجات التشطيب سافيتو
+                            </a>
+                            <a href="/products/finishing-materials/binding-wire/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition" data-product="binding_wire">سلك التربيط</a>
+                        </div>
+                    </li>
+
+                    <!-- قسم مواد البناء والتشطيب -->
+                    <li class="relative dropdown">
+                        <button class="hover:text-red-700 transition flex items-center gap-1 py-2">
+                            قسم مواد البناء والتشطيب
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu absolute right-0 top-full mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 py-2">
+                            <a href="/products/building-materials/cementitious-materials/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="cement_materials">
+                                <i class="fas fa-cubes text-gray-700"></i>
+                                المواد الاسمنتية
+                            </a>
+                            <a href="/products/building-materials/paints-finishing-materials/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="paints_finishes">
+                                <i class="fas fa-paint-brush text-red-600"></i>
+                                دهانات ومواد تشطيب
+                            </a>
+                            <a href="/products/building-materials/fosam-products/" class="product-link block px-4 py-2.5 hover:bg-red-50 hover:text-red-700 transition flex items-center gap-2" data-product="fosam">
+                                <i class="fas fa-industry text-blue-700"></i>
+                                جميع مواد فوسام
+                            </a>
+                        </div>
+                    </li>
+
+                    <li><a href="/blog/" class="hover:text-red-700 transition flex items-center gap-1 py-2 font-bold text-red-700">المدونة</a></li>
+                    <li><a href="/contact/" class="hover:text-blue-700 transition flex items-center gap-1 py-2">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="menuOverlay" class="menu-overlay fixed inset-0 bg-black bg-opacity-50 z-40"></div>
+
+    <!-- Mobile Menu Sidebar -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 h-full w-80 max-w-full bg-white shadow-2xl z-50 overflow-y-auto">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-6">
+                <div class="text-xl font-bold text-red-700">القائمة</div>
+                <button id="closeMobileMenu" class="text-2xl text-gray-700 hover:text-red-700" aria-label="إغلاق القائمة">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="space-y-2">
+                <div class="border-b border-gray-200 py-2">
+                    <a href="/" class="block py-2 text-gray-800 font-bold hover:text-red-700">الرئيسية</a>
+                    <a href="/about/" class="block py-2 text-gray-800 hover:text-red-700">من نحن</a>
+                    <a href="/services/" class="block py-2 text-gray-800 hover:text-red-700">خدماتنا</a>
+                    <a href="/products/" class="block py-2 text-gray-800 font-bold hover:text-red-700">منتجاتنا</a>
+                    <a href="/blog/" class="block py-2 text-gray-800 hover:text-red-700">المدونة</a>
+                    <a href="/contact/" class="block py-2 text-gray-800 hover:text-red-700">تواصل معنا</a>
+                </div>
+                <div class="border-b border-gray-200">
+                    <button class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>مواد العزل</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/insulation/" class="block py-2 text-primary font-bold hover:text-red-700 border-b border-gray-100">عرض كافة مواد العزل المائي والحراري</a>
+                        <a href="/products/insulation/bitumen-membrane/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="bitumen_rolls">لفائف البيتومين</a>
+                        <a href="/products/insulation/cementitious-waterproofing/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="cement_insulation">المادة الاسمنتية</a>
+                        <a href="/products/insulation/rubber-waterproofing/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="rubber_insulation">العازل المطاطي (الزفتة)</a>
+                        <a href="/products/insulation/waterstop/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="waterstop_roll">رول وترستوب</a>
+                        <a href="/products/insulation/polystyrene-insulation-boards/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="polystyrene">لوحة العزل الحراري من البولسترين</a>
+                        <a href="/products/insulation/rockwool/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="rock_wool">الصوف الصخري</a>
+                        <a href="/products/insulation/liquid-bitumen/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="liquid_bitumen">البيتومين السائل (زفت)</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200">
+                    <button class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>المواد الأخرى</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/construction-chemicals/" class="block py-2 text-primary font-bold hover:text-red-700 border-b border-gray-100">الكيماويات الإنشائية</a>
+                        <a href="/products/construction-chemicals/epoxy/" class="product-link block py-2 text-gray-600 hover:text-red-700 pr-2" data-product="epoxy">• الايبوكسي</a>
+                        <a href="/products/construction-chemicals/primer/" class="product-link block py-2 text-gray-600 hover:text-red-700 pr-2" data-product="primer">• البرايمر</a>
+                        <a href="/products/construction-chemicals/concrete-bonding-agent/" class="product-link block py-2 text-gray-600 hover:text-red-700 pr-2" data-product="bund">• البوند</a>
+                        <a href="/products/concrete-repair/crack-repair-materials/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="crack_repair">مواد إصلاح الشقوق</a>
+                        <a href="/products/finishing-materials/filler-board/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="filler_board">ألواح الفيلر بورد</a>
+                        <a href="/products/finishing-materials/expansion-joint/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="expansion_joint">فاصل التمدد</a>
+                        <a href="/products/finishing-materials/fiberglass-mesh/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="fiber_mesh">شبك لياسة فايبر</a>
+                        <a href="/products/finishing-materials/fiberglass-mesh/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="roll_mesh">رول شبك لياسة</a>
+                        <a href="/products/finishing-materials/saveto-finishing-products/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="saveto">منتجات التشطيب سافيتو</a>
+                        <a href="/products/finishing-materials/binding-wire/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="binding_wire">سلك التربيط</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200">
+                    <button class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-red-700">
+                        <span>قسم مواد البناء والتشطيب</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="/products/building-materials/cementitious-materials/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="cement_materials">المواد الاسمنتية</a>
+                        <a href="/products/building-materials/paints-finishing-materials/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="paints_finishes">دهانات ومواد تشطيب</a>
+                        <a href="/products/building-materials/fosam-products/" class="product-link block py-2 text-gray-600 hover:text-red-700" data-product="fosam">جميع مواد فوسام</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200">
+                    <button class="mobile-dropdown-btn w-full flex justify-between items-center py-3 text-right font-medium hover:text-blue-700">
+                        <span>تواصل معنا</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pr-4 pb-3 space-y-2">
+                        <a href="tel:0568524590" class="product-link block py-2 text-gray-600 hover:text-blue-700 flex items-center gap-2" data-event="call_click">
+                            <i class="fas fa-phone-alt"></i> اتصل بنا
+                        </a>
+                        <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="product-link block py-2 text-gray-600 hover:text-green-700 flex items-center gap-2" data-event="whatsapp_click">
+                            <i class="fab fa-whatsapp"></i> واتساب
+                        </a>
+                        <div class="flex justify-start gap-4 py-2 border-t border-gray-200">
+                            <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="text-pink-500 hover:text-pink-700" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" target="_blank" rel="noopener noreferrer" class="text-black hover:text-gray-800" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://x.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="text-black hover:text-gray-800" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://www.snapchat.com/add/beiit_ward?share_id=GfO0r557jkc&locale=ar-EG" target="_blank" rel="noopener noreferrer" class="text-yellow-400 hover:text-yellow-600" title="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main id="main-content" class="py-8 md:py-12">
+        <article class="container mx-auto px-4 max-w-4xl space-y-8">
+
+            <!-- 1) Breadcrumb -->
+            <nav aria-label="مسار التصفح" class="text-xs sm:text-sm text-gray-500">
+                <ol class="flex items-center flex-wrap gap-2">
+                    <li><a href="/" class="hover:text-red-700 transition">الرئيسية</a></li>
+                    <li><span class="text-gray-400">‹</span></li>
+                    <li><a href="/blog/" class="hover:text-red-700 transition">المدونة</a></li>
+                    <li><span class="text-gray-400">‹</span></li>
+                    <li class="text-red-700 font-bold" aria-current="page">حاسبة كمية العزل المائي</li>
+                </ol>
+            </nav>
+
+            <!-- 2) Header + Byline -->
+            <header class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-5">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 text-primary rounded-full text-xs font-bold border border-blue-200">
+                    <i class="fas fa-calculator"></i> أداة حساب كميات العزل المائي
+                </div>
+                <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+                    حاسبة كمية العزل المائي: كم لفة أو كيلو أحتاج لسطحي؟
+                </h1>
+                <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-gray-500 border-t border-gray-100 pt-4">
+                    <span><i class="fas fa-users text-primary ml-1"></i> بواسطة فريق بيت ورد</span>
+                    <span>•</span>
+                    <span><i class="far fa-calendar-alt text-primary ml-1"></i> 8 ديسمبر 2026</span>
+                    <span>•</span>
+                    <span><i class="far fa-clock text-primary ml-1"></i> 6 دقائق قراءة</span>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-gray-200 bg-gray-100">
+                    <img src="/img/Bitumen-rolls.webp"
+                        alt="حاسبة كمية العزل المائي لتقدير عدد لفائف العزل أو العازل الاسمنتي"
+                        width="800" height="450"
+                        class="w-full h-64 sm:h-80 object-cover">
+                </div>
+            </header>
+
+            <!-- 3) Introduction (60-90 words) -->
+            <section class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-4">
+                <p class="text-base text-gray-700 leading-relaxed">
+                    حساب كمية مواد العزل المائي قبل الشراء خطوة أساسية لتفادي توقف العمل بسبب نقص المواد أو شراء كميات زائدة عن الحاجة. فبدون تقدير مبدئي يأخذ في الاعتبار أبعاد السطح والأحزمة الجانبية وطريقة تطبيق المادة، يصعب التخطيط السليم لتوريد الموقع.
+                </p>
+                <p class="text-base text-gray-700 leading-relaxed">
+                    توفر هذه الحاسبة تقديراً أولياً يعتمد كلياً على الأبعاد التي تقيسها وبيانات المنتج التي تُدخلها مباشرة من نشرة المنتج الفنية أو تقدير المنفذ.
+                </p>
+            </section>
+
+            <!-- 4) Quick Answer Box -->
+            <section class="bg-blue-50 border-r-4 border-primary rounded-2xl p-6 space-y-2 shadow-sm">
+                <h2 class="text-lg font-extrabold text-primary flex items-center gap-2">
+                    <i class="fas fa-bolt"></i> الإجابة السريعة
+                </h2>
+                <p class="text-sm sm:text-base text-gray-800 leading-relaxed">
+                    مساحة العزل الإجمالية تساوي مساحة الأرضية الأفقية مضافاً إليها مساحة الأجزاء الرأسية (الأحزمة أو الوزرات)، ثم تُضاف نسب التراكب والهدر حسب نشرة المنتج الفنية وتعليمات المنفذ قبل قسمة الناتج على تغطية اللفة أو العبوة.
+                </p>
+            </section>
+
+            <!-- 5) H2: الحاسبة التفاعلية -->
+            <section id="calculator-tool" class="bg-white rounded-2xl border-2 border-primary/20 p-6 sm:p-8 shadow-lg space-y-6">
+                <div class="space-y-2 border-b border-gray-200 pb-4">
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3">
+                        <span class="w-2.5 h-7 bg-primary rounded-full inline-block"></span>
+                        حاسبة تقدير كمية العزل المائي
+                    </h2>
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs sm:text-sm text-amber-900 flex items-start gap-2.5">
+                        <i class="fas fa-info-circle text-amber-600 mt-0.5 shrink-0"></i>
+                        <span>تقدير تقريبي فقط. الكمية النهائية يحددها الفني أو المهندس بعد المعاينة وحسب نشرة المنتج.</span>
+                    </div>
+                </div>
+
+                <!-- Tabs -->
+                <div role="tablist" aria-label="نوع نظام العزل المائي" class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-gray-100 p-1.5 rounded-xl">
+                    <button type="button" id="tab-rolls" role="tab" aria-selected="true" aria-controls="panel-rolls"
+                        class="calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition bg-primary text-white shadow focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i class="fas fa-layer-group ml-2"></i>
+                        لفائف العزل (أغشية ملفوفة)
+                    </button>
+                    <button type="button" id="tab-liquid" role="tab" aria-selected="false" aria-controls="panel-liquid"
+                        class="calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition text-gray-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i class="fas fa-fill-drip ml-2"></i>
+                        عازل اسمنتي أو سائل
+                    </button>
+                </div>
+
+                <form id="wpCalcForm" novalidate class="space-y-6">
+                    <!-- Common Fields -->
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-gray-900 text-base flex items-center gap-2">
+                            <i class="fas fa-ruler-combined text-primary"></i> 1. أبعاد السطح ونسبة الهدر
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calcLength" class="block text-sm font-bold text-gray-700 mb-1.5">طول السطح (م) <span class="text-red-600">*</span></label>
+                                <input id="calcLength" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="من نشرة المنتج / المنفذ"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="calcWidth" class="block text-sm font-bold text-gray-700 mb-1.5">عرض السطح (م) <span class="text-red-600">*</span></label>
+                                <input id="calcWidth" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="من نشرة المنتج / المنفذ"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="calcHeight" class="block text-sm font-bold text-gray-700 mb-1.5">ارتفاع الأحزمة أو الأجزاء الرأسية (م) <span class="text-gray-400 font-normal text-xs">(اختياري)</span></label>
+                                <input id="calcHeight" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="من نشرة المنتج / المنفذ"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="calcSides" class="block text-sm font-bold text-gray-700 mb-1.5">عدد الأضلاع المحيطة <span class="text-gray-400 font-normal text-xs">(اختياري)</span></label>
+                                <input id="calcSides" type="number" step="1" min="1" inputmode="numeric"
+                                    placeholder="من نشرة المنتج / المنفذ"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="calcWaste" class="block text-sm font-bold text-gray-700 mb-1.5">نسبة الهدر (%) <span class="text-red-600">*</span></label>
+                                <input id="calcWaste" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="من نشرة المنتج / المنفذ"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rolls Panel -->
+                    <div id="panel-rolls" role="tabpanel" aria-labelledby="tab-rolls" class="space-y-4 pt-4 border-t border-gray-200">
+                        <h3 class="font-bold text-gray-900 text-base flex items-center gap-2">
+                            <i class="fas fa-scroll text-red-700"></i> 2. بيانات اللفة (من نشرة المنتج)
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="rollWidth" class="block text-sm font-bold text-gray-700 mb-1.5">عرض الرول (م) <span class="text-red-600">*</span></label>
+                                <input id="rollWidth" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="rollLength" class="block text-sm font-bold text-gray-700 mb-1.5">طول الرول (م) <span class="text-red-600">*</span></label>
+                                <input id="rollLength" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="rollOverlap" class="block text-sm font-bold text-gray-700 mb-1.5">عرض التراكب الجانبي (سم) <span class="text-red-600">*</span></label>
+                                <input id="rollOverlap" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                                <span class="block text-xs text-gray-500 mt-1">تُؤخذ قيمة التراكب من نشرة المنتج</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cementitious / Liquid Panel -->
+                    <div id="panel-liquid" role="tabpanel" aria-labelledby="tab-liquid" class="hidden space-y-4 pt-4 border-t border-gray-200">
+                        <h3 class="font-bold text-gray-900 text-base flex items-center gap-2">
+                            <i class="fas fa-bucket text-primary"></i> 2. بيانات العازل الأسمنتي أو السائل (من نشرة المنتج)
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="liqConsumption" class="block text-sm font-bold text-gray-700 mb-1.5">استهلاك الطبقة الواحدة (كجم/م²) <span class="text-red-600">*</span></label>
+                                <input id="liqConsumption" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="liqLayers" class="block text-sm font-bold text-gray-700 mb-1.5">عدد الطبقات الموصى به <span class="text-red-600">*</span></label>
+                                <input id="liqLayers" type="number" step="1" min="1" inputmode="numeric"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                            <div>
+                                <label for="liqPackWeight" class="block text-sm font-bold text-gray-700 mb-1.5">وزن العبوة (كجم) <span class="text-red-600">*</span></label>
+                                <input id="liqPackWeight" type="number" step="any" min="0" inputmode="decimal"
+                                    placeholder="أدخل القيمة من نشرة المنتج"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none text-base">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Error Box -->
+                    <div id="calcError" role="alert" aria-live="assertive" class="hidden bg-red-50 border border-red-200 text-red-800 rounded-xl p-4 text-sm space-y-1"></div>
+
+                    <!-- Actions -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button type="submit" id="calcSubmitBtn" data-event="calc_submit"
+                            class="flex-1 py-3.5 px-6 bg-primary hover:bg-blue-900 text-white font-bold rounded-xl shadow-md transition text-base focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <i class="fas fa-calculator ml-2"></i> احسب الكمية التقريبية
+                        </button>
+                        <button type="button" id="calcResetBtn"
+                            class="py-3.5 px-6 bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold rounded-xl transition text-base focus:outline-none focus:ring-2 focus:ring-gray-400">
+                            <i class="fas fa-eraser ml-2"></i> مسح
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Result Area -->
+                <div id="calcResult" aria-live="polite" class="hidden bg-slate-50 border-2 border-primary/30 rounded-2xl p-6 space-y-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-200 pb-3">
+                        <h3 class="text-lg font-extrabold text-primary">نتيجة التقدير التقريبي</h3>
+                        <span id="resModeBadge" class="inline-block px-3 py-1 bg-blue-100 text-primary text-xs font-bold rounded-full"></span>
+                    </div>
+
+                    <div id="resMetrics" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+
+                    <div class="bg-white rounded-xl border border-gray-200 p-4 space-y-2">
+                        <p class="text-xs font-bold text-gray-500">المدخلات والافتراضات المستخدمة في الحساب:</p>
+                        <ul id="resInputsList" class="text-xs sm:text-sm text-gray-700 grid grid-cols-1 sm:grid-cols-2 gap-1.5"></ul>
+                    </div>
+
+                    <div class="bg-amber-50 border-r-4 border-amber-500 p-4 rounded-xl text-xs sm:text-sm text-amber-900 font-medium">
+                        تقدير تقريبي. الكمية النهائية يحددها الفني أو المهندس بعد المعاينة وحسب نشرة المنتج.
+                    </div>
+
+                    <a id="resWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" data-event="whatsapp_click"
+                        class="w-full inline-flex items-center justify-center gap-3 py-3.5 px-6 bg-green-600 hover:bg-green-700 text-white font-bold rounded-xl shadow-md transition text-base">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        <span>أرسل هذا التقدير عبر واتساب</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 6) Table of Contents -->
+            <nav aria-label="جدول المحتويات" class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm space-y-3">
+                <h2 class="text-lg font-extrabold text-gray-900 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-red-700"></i> محتويات المقال الإرشادي
+                </h2>
+                <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-primary font-medium list-decimal list-inside">
+                    <li><a href="#how-to-measure" class="hover:underline">كيف تحسب مساحة السطح بنفسك؟</a></li>
+                    <li><a href="#overlap-and-waste" class="hover:underline">لماذا تحتاج إلى هامش للتراكب والهدر؟</a></li>
+                    <li><a href="#common-mistakes" class="hover:underline">أخطاء شائعة عند حساب الكمية</a></li>
+                    <li><a href="#which-product" class="hover:underline">أي منتج أستخدم؟</a></li>
+                    <li><a href="#faq-section" class="hover:underline">الأسئلة الشائعة</a></li>
+                </ol>
+            </nav>
+
+            <!-- 7) H2: كيف تحسب مساحة السطح بنفسك؟ -->
+            <section id="how-to-measure" class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-5">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3 border-b pb-3">
+                    <span class="w-2.5 h-7 bg-primary rounded-full inline-block"></span>
+                    كيف تحسب مساحة السطح بنفسك؟
+                </h2>
+                <p class="text-gray-700 leading-relaxed">
+                    للوصول إلى قياس دقيق قبل استخدام الحاسبة أو طلب المواد، ابدأ بحساب مساحة الأرضية الأفقية عبر ضرب الطول في العرض. وإذا كان السطح غير منتظم أو يحتوي على زوايا وبروزات، قسّم المخطط إلى مستطيلات بسيطة، احسب مساحة كل مستطيل على حدة، ثم اجمعها معاً.
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    بعد قياس الأرضية، أضف مساحة الأحزمة والأجزاء الرأسية المحيطة بالسور أو قواعد الخزانات ومجاري التكييف إذا كان العزل سيمتد إليها. ويُحسب الجزء الرأسي بضرب طول الضلع المحيط في ارتفاع العزل المطلوب على الجدار. كما يُستحسن الانتباه لمناطق الفتحات والمزاريب والزوايا الدقيقة عند مراجعة القياس النهائي مع الفني المختص قبل اعتماد الكمية.
+                </p>
+
+                <!-- SVG Diagram: Roof with upstands / parapets -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-6">
+                    <p class="text-xs sm:text-sm font-bold text-primary mb-3 text-center">مخطط توضيحي لمساحة الأرضية الأفقية والأحزمة الرأسية المحيطة</p>
+                    <div class="w-full overflow-x-auto">
+                        <svg viewBox="0 0 740 240" class="w-full h-auto min-w-[500px]" role="img" aria-label="رسم توضيحي للسطح يبين المساحة الأفقية للأرضية والأحزمة الرأسية">
+                            <!-- Left parapet -->
+                            <rect x="40" y="45" width="35" height="140" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+                            <!-- Right parapet -->
+                            <rect x="665" y="45" width="35" height="140" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+                            <!-- Floor slab -->
+                            <rect x="75" y="150" width="590" height="35" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+                            <!-- Waterproofing horizontal -->
+                            <line x1="78" y1="146" x2="662" y2="146" stroke="#1e3a8a" stroke-width="5"/>
+                            <!-- Waterproofing vertical upstands -->
+                            <line x1="78" y1="90" x2="78" y2="146" stroke="#ba1c1c" stroke-width="5"/>
+                            <line x1="662" y1="90" x2="662" y2="146" stroke="#ba1c1c" stroke-width="5"/>
+
+                            <rect x="230" y="106" width="280" height="30" rx="8" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.5"/>
+                            <text x="370" y="126" text-anchor="middle" font-family="Cairo, sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">مساحة الأرضية الأفقية (الطول × العرض)</text>
+
+                            <rect x="92" y="55" width="175" height="28" rx="6" fill="#fef2f2" stroke="#ba1c1c" stroke-width="1.5"/>
+                            <text x="179" y="74" text-anchor="middle" font-family="Cairo, sans-serif" font-size="12" font-weight="700" fill="#ba1c1c">حزام رأسي (المحيط × الارتفاع)</text>
+
+                            <rect x="473" y="55" width="175" height="28" rx="6" fill="#fef2f2" stroke="#ba1c1c" stroke-width="1.5"/>
+                            <text x="560" y="74" text-anchor="middle" font-family="Cairo, sans-serif" font-size="12" font-weight="700" fill="#ba1c1c">حزام رأسي (جزء من المساحة)</text>
+
+                            <text x="370" y="216" text-anchor="middle" font-family="Cairo, sans-serif" font-size="12" fill="#475569">إجمالي مساحة العزل = مساحة الأرضية الأفقية + مساحة الأحزمة والأجزاء الرأسية</text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8) H2: لماذا تحتاج إلى هامش للتراكب والهدر؟ -->
+            <section id="overlap-and-waste" class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-4">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3 border-b pb-3">
+                    <span class="w-2.5 h-7 bg-primary rounded-full inline-block"></span>
+                    لماذا تحتاج إلى هامش للتراكب والهدر؟
+                </h2>
+                <p class="text-gray-700 leading-relaxed">
+                    لا تعني تغطية السطح أن مساحة المادة المشتراة تساوي مساحة السطح الهندسية تماماً؛ ففي أنظمة اللفائف تُركّب كل لفة بتراكب جانبي وطولي فوق اللفة المجاورة لتحقيق استمرارية العزل وعدم ترك فواصل مفتوحة، وهو ما يقلل المساحة الفعلية الصافية التي تغطيها اللفة الواحدة.
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    كما يظهر في كل موقع هامش للهدر ناتج عن القص عند الزوايا والأعمدة والفتحات ومناطق التصريف، أو بقايا المواد داخل العبوات وأدوات التطبيق في العوازل الأسمنتية والسائلة. وتُؤخذ قيم التراكب والاستهلاك ونسبة الهدر المناسبة مباشرة من نشرة المنتج المعتمدة وتقدير المنفذ في الموقع، دون الاعتماد على تخمينات عشوائية أو أرقام غير موثقة.
+                </p>
+            </section>
+
+            <!-- 9) H2: أخطاء شائعة عند حساب الكمية -->
+            <section id="common-mistakes" class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-5">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3 border-b pb-3">
+                    <span class="w-2.5 h-7 bg-red-700 rounded-full inline-block"></span>
+                    أخطاء شائعة عند حساب كمية العزل المائي
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-700">
+                    <div class="bg-red-50/50 p-4 rounded-xl border border-red-100">
+                        <strong>1. نسيان الأحزمة والأجزاء الرأسية:</strong> الاكتفاء بمساحة الأرضية وإغفال الوزرات الجانبية يؤدي لنقص واضح عند تنفيذ الأطراف.
+                    </div>
+                    <div class="bg-red-50/50 p-4 rounded-xl border border-red-100">
+                        <strong>2. تجاهل التراكب بين اللفائف:</strong> حساب مساحة الرول الكاملة دون طرح عرض التراكب الجانبي يعطي عدداً أقل من الحاجة الفعلية.
+                    </div>
+                    <div class="bg-red-50/50 p-4 rounded-xl border border-red-100">
+                        <strong>3. الاعتماد على رقم عام بدل نشرة المنتج:</strong> يختلف معدل الاستهلاك وأبعاد اللفة من صنف لآخر، لذا يجب الرجوع للنشرة الفنية للمنتج المختار.
+                    </div>
+                    <div class="bg-red-50/50 p-4 rounded-xl border border-red-100">
+                        <strong>4. عدم تقريب عدد الرولات والعبوات لأعلى:</strong> تقريب الناتج لأدنى يترك جزءاً من السطح بلا تغطية عند الحاجة لوحدة إضافية كاملة.
+                    </div>
+                    <div class="bg-red-50/50 p-4 rounded-xl border border-red-100 sm:col-span-2">
+                        <strong>5. نسيان الطبقة الثانية أو الأكثر في العازل الأسمنتي:</strong> كثير من الأنظمة الأسمنتية والسائلة تُطبق على أكثر من وجه، وإغفال ضرب المساحة في عدد الطبقات يضاعف الخطأ في الكمية.
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10) H2: أي منتج أستخدم؟ -->
+            <section id="which-product" class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-4">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3 border-b pb-3">
+                    <span class="w-2.5 h-7 bg-primary rounded-full inline-block"></span>
+                    أي منتج عزل مائي أستخدم قبل حساب الكمية؟
+                </h2>
+                <p class="text-gray-700 leading-relaxed">
+                    قبل اعتماد الكمية، من المهم اختيار النظام المناسب لطبيعة السطح أو الخزان في مشروعك. يمكنك استعراض التفاصيل الفنية لكل نظام عبر <a href="/products/insulation/" class="text-primary font-bold hover:underline">قسم مواد العزل المائي والحراري</a> أو تصفح صفحات <a href="/products/insulation/bitumen-membrane/" class="text-primary font-bold hover:underline">لفائف البيتومين</a> و<a href="/products/insulation/cementitious-waterproofing/" class="text-primary font-bold hover:underline">العازل الأسمنتي</a> و<a href="/products/insulation/rubber-waterproofing/" class="text-primary font-bold hover:underline">العازل المطاطي</a>.
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    وللمساعدة في فهم الفروق الهندسية وخطوات التنفيذ، راجع <a href="/blog/waterproofing-materials-guide/" class="text-primary font-bold hover:underline">دليل مواد العزل المائي الشامل</a>، أو اقرأ <a href="/blog/bitumen-vs-cementitious-waterproofing/" class="text-primary font-bold hover:underline">المقارنة بين العزل البيتوميني والأسمنتي</a>، أو خطوات <a href="/blog/how-to-insulate-house-roof-jeddah/" class="text-primary font-bold hover:underline">عزل سطح منزلك في جدة</a>. كما يمكنك الانتقال إلى <a href="/products/" class="text-primary font-bold hover:underline">دليل المنتجات</a> أو <a href="/blog/" class="text-primary font-bold hover:underline">مدونة بيت ورد</a>.
+                </p>
+            </section>
+
+            <!-- 11) H2: الأسئلة الشائعة -->
+            <section id="faq-section" class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm space-y-5">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex items-center gap-3 border-b pb-3">
+                    <span class="w-2.5 h-7 bg-primary rounded-full inline-block"></span>
+                    الأسئلة الشائعة حول حساب كمية العزل المائي
+                </h2>
+                <div class="space-y-3">
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>كيف أحسب مساحة العزل لسطح منزلي؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            تبدأ بقياس طول أرضية السطح وعرضها للحصول على المساحة الأفقية، وإذا كان السطح غير منتظم الشكل يُقسّم إلى مستطيلات أو مربعات ثم تُجمع مساحاتها. بعد ذلك تُضاف مساحة الأحزمة أو الأجزاء الرأسية المحيطة عبر ضرب طولها في ارتفاع التنفيذ المطلوب للوصول إلى إجمالي المساحة.
+                        </p>
+                    </details>
+
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>هل أضيف الأحزمة والجدران الصغيرة حول السطح؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            نعم، يُوصى بإضافة الأجزاء الرأسية والأحزمة المحيطة بالسور أو قواعد الخزانات والمكيفات متى كان العزل سيمتد إليها، لأنها تستهلك جزءاً فعلياً من اللفائف أو العازل السائل. إغفال هذه المساحات الرأسية عند التقدير المبدئي هو من أكثر الأسباب شيوعاً لنقص المواد أثناء التنفيذ.
+                        </p>
+                    </details>
+
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>كم يجب أن أضيف للهدر؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            لا يوجد رقم واحد ثابت يناسب جميع المشاريع؛ فنسبة الهدر والتراكب يحددها المنفذ ونشرة المنتج الفنية بناءً على شكل السطح، وعدد الزوايا والفتحات، وطريقة الفرد أو الدهان. لذلك يُفضل مراجعة نشرة المنتج وتقدير الفني بعد معاينة الموقع قبل اعتماد النسبة.
+                        </p>
+                    </details>
+
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>لماذا نقرّب عدد الرولات والعبوات لأعلى؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            تُباع لفائف العزل والعبوات الأسمنتية أو السائلة كوحدات كاملة وليست بأجزاء مجزأة أو مقطوعة، لذلك فإن وجود أي كسر عشري في الناتج يعني الحاجة العملية إلى وحدة إضافية كاملة لإتمام تغطية السطح دون انقطاع في الطبقات أو نقص مفاجئ في نهاية العمل.
+                        </p>
+                    </details>
+
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>هل تكفي نتيجة الحاسبة للطلب مباشرة؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            لا، فالحاسبة أداة إرشادية مساعدة تُعطي تقديراً تقريبياً فقط بناءً على الأرقام التي تُدخلها من قياساتك. أما الكمية النهائية المعتمدة للشراء والتنفيذ فيجب مراجعتها وتحديدها من قبل الفني أو المهندس المختص بعد المعاينة الميدانية للسطح وحسب مواصفات نشرة المنتج.
+                        </p>
+                    </details>
+
+                    <details class="bg-gray-50 rounded-xl border border-gray-200 p-5">
+                        <summary class="font-bold text-gray-900 cursor-pointer flex items-center justify-between list-none">
+                            <span>كيف أحصل على استشارة أو عرض سعر؟</span>
+                            <i class="fas fa-chevron-down text-primary faq-icon transition-transform"></i>
+                        </summary>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3 pt-3 border-t border-gray-200">
+                            يمكنك إرسال نتيجة الحاسبة مباشرة عبر زر واتساب الموجود أسفل النتيجة أو التواصل مع فريق بيت ورد عبر الاتصال على الرقم 0568524590. سيقوم فريقنا بمراجعة أبعاد مشروعك وطبيعة السطح وتزويدك بالتوجيه الفني وعرض السعر المناسب لاحتياجات موقعك في جدة.
+                        </p>
+                    </details>
+                </div>
+            </section>
+
+            <!-- 12) Closing CTA -->
+            <section class="bg-gradient-to-br from-blue-900 to-slate-900 text-white rounded-2xl p-8 text-center space-y-5 shadow-xl">
+                <h2 class="text-2xl sm:text-3xl font-extrabold">أرسل لنا مساحة سطحك واحصل على استشارة فنية</h2>
+                <p class="text-blue-100 text-sm sm:text-base max-w-2xl mx-auto">
+                    تواصل مع فريق بيت ورد لمراجعة قياسات سطحك واختيار نظام العزل الأنسب قبل اعتماد الكمية النهائية لمشروعك في جدة.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                    <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%81%D9%86%D9%8A%D8%A9%20%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%20%D9%83%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B2%D9%84%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A"
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-green-600 hover:bg-green-700 text-white rounded-xl font-bold shadow-lg transition text-base w-full sm:w-auto"
+                        data-event="whatsapp_click">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        <span>استشارة عبر واتساب</span>
+                    </a>
+                    <a href="tel:+966568524590"
+                        class="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-white text-blue-900 hover:bg-gray-100 rounded-xl font-bold shadow-lg transition text-base w-full sm:w-auto"
+                        data-event="call_click">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>اتصل على 0568524590</span>
+                    </a>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <!-- Floating WhatsApp & Call Buttons -->
+    <div class="fixed bottom-6 left-6 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/966568524590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D9%83%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B2%D9%84%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A"
+            target="_blank" rel="noopener noreferrer"
+            class="flex items-center justify-center w-14 h-14 rounded-full bg-green-500 text-white shadow-2xl hover:scale-110 transition duration-300"
+            aria-label="تواصل فوري عبر واتساب" data-event="whatsapp_click">
+            <i class="fab fa-whatsapp text-3xl"></i>
+        </a>
+        <a href="tel:+966568524590"
+            class="flex items-center justify-center w-14 h-14 rounded-full bg-gray-900 text-white shadow-2xl hover:scale-110 transition duration-300"
+            aria-label="اتصال هاتف مباشر" data-event="call_click">
+            <i class="fas fa-phone-alt text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-12 border-b border-gray-800">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="/img/logo.webp" alt="شعار بيت ورد" class="w-14 h-14 bg-white rounded-lg p-1" width="56" height="56">
+                        <div>
+                            <div class="text-xl font-bold text-[#ba1c1c]">بيت ورد</div>
+                            <div class="text-xs text-[#fabd23]">لمواد البناء والعزل</div>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                        مؤسسة مواد بناء وتشطيب وعزل في جدة، نوفر أنظمة العزل المائي والحراري ومواد إصلاح الخرسانة والكيماويات الإنشائية.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://www.instagram.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@beiiit_ward?lang=ar" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://x.com/beiit_ward" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="إكس"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.snapchat.com/add/beiit_ward?share_id=GfO0r557jkc&locale=ar-EG" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">روابط سريعة</div>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> الرئيسية</a></li>
+                        <li><a href="/about/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> من نحن</a></li>
+                        <li><a href="/services/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خدماتنا</a></li>
+                        <li><a href="/products/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> المنتجات</a></li>
+                        <li><a href="/blog/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> المدونة</a></li>
+                        <li><a href="/contact/" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> تواصل معنا</a></li>
+                        <li><a href="/sitemap.xml" class="hover:text-[#fabd23] transition flex items-center gap-2"><i class="fas fa-chevron-left text-xs text-[#fabd23]"></i> خريطة الموقع</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">مجالات التوريد</div>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="/products/insulation/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-shield-alt text-xs text-[#fabd23]"></i> مواد العزل</a></li>
+                        <li><a href="/products/insulation/rockwool/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-mountain text-xs text-[#fabd23]"></i> الصوف الصخري</a></li>
+                        <li><a href="/products/insulation/polystyrene-insulation-boards/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-th-large text-xs text-[#fabd23]"></i> ألواح البولسترين</a></li>
+                        <li><a href="/products/concrete-repair/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-tools text-xs text-[#fabd23]"></i> مواد الإصلاح</a></li>
+                        <li><a href="/products/construction-chemicals/" class="hover:text-white transition flex items-center gap-2"><i class="fas fa-flask text-xs text-[#fabd23]"></i> الكيماويات الإنشائية</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="text-lg font-bold text-[#ba1c1c] mb-4 pb-2 border-b-2 border-[#fabd23] inline-block">تواصل معنا</div>
+                    <div class="space-y-3 text-xs sm:text-sm text-gray-300">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-[#fabd23] mt-1"></i>
+                            <p>المملكة العربية السعودية، جدة، حي النزهة، طريق المدينة، مجمع مدينة البناء، معرض B50</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-phone text-[#fabd23]"></i>
+                            <a href="tel:+966568524590" class="hover:text-white" dir="ltr" data-event="call_click">+966 56 852 4590</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-green-400"></i>
+                            <a href="https://wa.me/966568524590" target="_blank" rel="noopener noreferrer" class="hover:text-white" dir="ltr" data-event="whatsapp_click">+966 56 852 4590</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-[#fabd23]"></i>
+                            <a href="mailto:sales@baytalward.com" class="hover:text-white">sales@baytalward.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="py-6 text-center text-xs sm:text-sm text-gray-400">
+                © 2026 بيت ورد لمواد البناء والعزل — جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Progress -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <script id="unified-nav-script">
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const closeMobileMenu = document.getElementById('closeMobileMenu');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuOverlay = document.getElementById('menuOverlay');
+
+            function toggleMenu(open) {
+                if (!mobileMenu || !menuOverlay) return;
+                if (open) {
+                    mobileMenu.classList.add('active');
+                    menuOverlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenu.classList.remove('active');
+                    menuOverlay.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            }
+
+            if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', () => toggleMenu(true));
+            if (closeMobileMenu) closeMobileMenu.addEventListener('click', () => toggleMenu(false));
+            if (menuOverlay) menuOverlay.addEventListener('click', () => toggleMenu(false));
+
+            document.querySelectorAll('.mobile-dropdown-btn').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    if (content) content.classList.toggle('hidden');
+                    if (icon) icon.classList.toggle('rotate-180');
+                });
+            });
+
+            const progressBar = document.getElementById('progressBar');
+            window.addEventListener('scroll', function () {
+                if (!progressBar) return;
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+                progressBar.style.width = progress + '%';
+            });
+        });
+    </script>
+
+    <!-- Waterproofing Quantity Calculator Logic (100% Client-Side, No Network Calls) -->
+    <script id="waterproofing-calculator-script">
+        (function () {
+            let activeMode = 'rolls'; // 'rolls' or 'liquid'
+
+            const tabRolls = document.getElementById('tab-rolls');
+            const tabLiquid = document.getElementById('tab-liquid');
+            const panelRolls = document.getElementById('panel-rolls');
+            const panelLiquid = document.getElementById('panel-liquid');
+            const form = document.getElementById('wpCalcForm');
+            const resetBtn = document.getElementById('calcResetBtn');
+            const errorBox = document.getElementById('calcError');
+            const resultBox = document.getElementById('calcResult');
+            const resModeBadge = document.getElementById('resModeBadge');
+            const resMetrics = document.getElementById('resMetrics');
+            const resInputsList = document.getElementById('resInputsList');
+            const resWhatsappBtn = document.getElementById('resWhatsappBtn');
+
+            function switchTab(mode) {
+                activeMode = mode;
+                const isRolls = mode === 'rolls';
+                tabRolls.setAttribute('aria-selected', String(isRolls));
+                tabLiquid.setAttribute('aria-selected', String(!isRolls));
+
+                tabRolls.className = isRolls
+                    ? 'calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition bg-primary text-white shadow focus:outline-none focus:ring-2 focus:ring-blue-500'
+                    : 'calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition text-gray-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500';
+                tabLiquid.className = !isRolls
+                    ? 'calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition bg-primary text-white shadow focus:outline-none focus:ring-2 focus:ring-blue-500'
+                    : 'calc-tab py-3 px-4 rounded-lg font-bold text-sm sm:text-base transition text-gray-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500';
+
+                panelRolls.classList.toggle('hidden', !isRolls);
+                panelLiquid.classList.toggle('hidden', isRolls);
+                errorBox.classList.add('hidden');
+                resultBox.classList.add('hidden');
+            }
+
+            tabRolls.addEventListener('click', () => switchTab('rolls'));
+            tabLiquid.addEventListener('click', () => switchTab('liquid'));
+
+            function parsePositive(id, label, errors, allowZero) {
+                const raw = document.getElementById(id).value.trim();
+                if (raw === '') {
+                    errors.push('يرجى إدخال: ' + label);
+                    return null;
+                }
+                const val = Number(raw);
+                if (!Number.isFinite(val) || (allowZero ? val < 0 : val <= 0)) {
+                    errors.push('يجب أن يكون "' + label + '" ' + (allowZero ? 'رقماً غير سالب' : 'رقماً موجباً أكبر من صفر'));
+                    return null;
+                }
+                return val;
+            }
+
+            function parseOptionalPositive(id, label, errors) {
+                const raw = document.getElementById(id).value.trim();
+                if (raw === '') return null;
+                const val = Number(raw);
+                if (!Number.isFinite(val) || val <= 0) {
+                    errors.push('إذا أُدخل "' + label + '" فيجب أن يكون رقماً موجباً أكبر من صفر');
+                    return null;
+                }
+                return val;
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const errors = [];
+
+                const length = parsePositive('calcLength', 'طول السطح (م)', errors, false);
+                const width = parsePositive('calcWidth', 'عرض السطح (م)', errors, false);
+                const height = parseOptionalPositive('calcHeight', 'ارتفاع الأحزمة (م)', errors);
+                const sides = parseOptionalPositive('calcSides', 'عدد الأضلاع المحيطة', errors);
+                const wastePct = parsePositive('calcWaste', 'نسبة الهدر (%)', errors, true);
+
+                let rollWidth, rollLength, overlapCm;
+                let consumption, layers, packWeight;
+
+                if (activeMode === 'rolls') {
+                    rollWidth = parsePositive('rollWidth', 'عرض الرول (م)', errors, false);
+                    rollLength = parsePositive('rollLength', 'طول الرول (م)', errors, false);
+                    overlapCm = parsePositive('rollOverlap', 'عرض التراكب الجانبي (سم)', errors, true);
+                    if (rollWidth !== null && overlapCm !== null && (rollWidth - overlapCm / 100) <= 0) {
+                        errors.push('يجب أن يكون عرض التراكب الجانبي أقل من عرض الرول');
+                    }
+                } else {
+                    consumption = parsePositive('liqConsumption', 'استهلاك الطبقة الواحدة (كجم/م²)', errors, false);
+                    layers = parsePositive('liqLayers', 'عدد الطبقات الموصى به', errors, false);
+                    packWeight = parsePositive('liqPackWeight', 'وزن العبوة (كجم)', errors, false);
+                }
+
+                if (errors.length > 0) {
+                    errorBox.innerHTML = errors.map(err => '<p><i class="fas fa-exclamation-circle ml-1"></i> ' + err + '</p>').join('');
+                    errorBox.classList.remove('hidden');
+                    resultBox.classList.add('hidden');
+                    return;
+                }
+
+                errorBox.classList.add('hidden');
+
+                // Area calculation
+                const surfaceArea = length * width;
+                const perimeter = sides ? ((length + width) / 2) * sides : 2 * (length + width);
+                const verticalArea = height ? perimeter * height : 0;
+                const totalArea = surfaceArea + verticalArea;
+                const wasteFactor = 1 + (wastePct / 100);
+
+                const inputSummary = [
+                    'طول السطح: ' + length + ' م',
+                    'عرض السطح: ' + width + ' م',
+                    height ? ('ارتفاع الأحزمة: ' + height + ' م') : 'الأحزمة الرأسية: غير مضافة',
+                    sides ? ('عدد الأضلاع المحيطة: ' + sides) : 'المحيط: كامل الأضلاع (4)',
+                    'نسبة الهدر: ' + wastePct + '%'
+                ];
+
+                let waDetails = '';
+
+                if (activeMode === 'rolls') {
+                    const effectiveWidth = rollWidth - (overlapCm / 100);
+                    const rollCoverage = effectiveWidth * rollLength;
+                    const rollsCount = Math.ceil((totalArea * wasteFactor) / rollCoverage);
+
+                    resModeBadge.textContent = 'لفائف العزل (أغشية ملفوفة)';
+                    resMetrics.innerHTML = `
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 text-center">
+                            <span class="block text-xs text-gray-500">إجمالي مساحة العزل</span>
+                            <strong class="text-xl font-black text-gray-900">${totalArea.toFixed(2)} م²</strong>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 text-center">
+                            <span class="block text-xs text-gray-500">التغطية الصافية للرول</span>
+                            <strong class="text-xl font-black text-primary">${rollCoverage.toFixed(2)} م²</strong>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl border border-primary/30 text-center">
+                            <span class="block text-xs text-primary font-bold">العدد التقريبي للرولات</span>
+                            <strong class="text-2xl font-black text-red-700">${rollsCount} لفة</strong>
+                        </div>`;
+
+                    inputSummary.push(
+                        'عرض الرول: ' + rollWidth + ' م',
+                        'طول الرول: ' + rollLength + ' م',
+                        'التراكب الجانبي: ' + overlapCm + ' سم'
+                    );
+
+                    waDetails = 'النوع: لفائف العزل\n'
+                        + 'المساحة الإجمالية: ' + totalArea.toFixed(2) + ' م²\n'
+                        + 'النتيجة التقريبية: ' + rollsCount + ' لفة\n'
+                        + 'المدخلات: ' + inputSummary.join(' | ');
+                } else {
+                    const totalKg = totalArea * consumption * layers * wasteFactor;
+                    const packsCount = Math.ceil(totalKg / packWeight);
+
+                    resModeBadge.textContent = 'عازل اسمنتي أو سائل';
+                    resMetrics.innerHTML = `
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 text-center">
+                            <span class="block text-xs text-gray-500">إجمالي مساحة العزل</span>
+                            <strong class="text-xl font-black text-gray-900">${totalArea.toFixed(2)} م²</strong>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 text-center">
+                            <span class="block text-xs text-gray-500">الكمية التقديرية</span>
+                            <strong class="text-xl font-black text-primary">${totalKg.toFixed(2)} كجم</strong>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl border border-primary/30 text-center">
+                            <span class="block text-xs text-primary font-bold">العدد التقريبي للعبوات</span>
+                            <strong class="text-2xl font-black text-red-700">${packsCount} عبوة</strong>
+                        </div>`;
+
+                    inputSummary.push(
+                        'استهلاك الطبقة: ' + consumption + ' كجم/م²',
+                        'عدد الطبقات: ' + layers,
+                        'وزن العبوة: ' + packWeight + ' كجم'
+                    );
+
+                    waDetails = 'النوع: عازل اسمنتي أو سائل\n'
+                        + 'المساحة الإجمالية: ' + totalArea.toFixed(2) + ' م²\n'
+                        + 'الكمية التقديرية: ' + totalKg.toFixed(2) + ' كجم (' + packsCount + ' عبوة)\n'
+                        + 'المدخلات: ' + inputSummary.join(' | ');
+                }
+
+                resInputsList.innerHTML = inputSummary.map(item => '<li><i class="fas fa-check text-green-600 ml-1"></i> ' + item + '</li>').join('');
+                const waText = 'السلام عليكم، أرغب في مراجعة التقدير التالي لعزل السطح:\n' + waDetails;
+                resWhatsappBtn.href = 'https://wa.me/966568524590?text=' + encodeURIComponent(waText);
+                resultBox.classList.remove('hidden');
+            });
+
+            resetBtn.addEventListener('click', function () {
+                form.reset();
+                errorBox.classList.add('hidden');
+                resultBox.classList.add('hidden');
+            });
+        })();
+    </script>
+</body>
+
+</html>
