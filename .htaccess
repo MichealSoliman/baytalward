@@ -18,6 +18,21 @@ RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
 RewriteRule ^index\.html$ / [R=301,L]
 
+# 3.2. تحويل 301 لصفحة سلك التربيط القديمة إلى الصفحة المعتمدة
+RewriteRule ^products/finishing-materials/binding-wire(/.*)?$ /products/building-materials/binding-wire/ [R=301,L]
+
+# 3.3. تحويل 301 للصفحات المدمجة والروابط القديمة
+RewriteRule ^products/finishing-materials/plastering-mesh-roll(/.*)?$ /products/finishing-materials/fiberglass-mesh/ [R=301,L]
+RewriteRule ^products/building-materials/fosam-products(/.*)?$ /brands/fosam/ [R=301,L]
+RewriteRule ^products/finishing-materials/saveto-finishing-products(/.*)?$ /brands/saveto/ [R=301,L]
+RewriteRule ^blog/fiberglass-mesh-in-plastering(/.*)?$ /blog/how-to-use-plastering-mesh/ [R=301,L]
+RewriteRule ^blog/construction-materials-purchasing-checklist(/.*)?$ /blog/how-to-choose-building-materials-supplier/ [R=301,L]
+RewriteRule ^img/(company-profile(?:-en)?\.pdf)$ /$1 [R=301,L]
+
+# 3.4. منع الوصول إلى ملفات العمل الداخلية
+RewriteRule \.md$ - [F,L,NC]
+RewriteRule "^New Text Document\.txt$" - [F,L,NC]
+
 # 4. منع تصفح المجلدات مباشرة
 Options -Indexes
 
